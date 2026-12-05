@@ -1,0 +1,211 @@
+.review-page {
+  --glass-duration: 380ms;
+  --glass-ease: cubic-bezier(.2, .78, .22, 1);
+  --glass-rim: rgba(255, 255, 255, .86);
+  --glass-shadow: 0 12px 32px #29124b19, 0 2px 5px #2e194b0b;
+  background:
+    radial-gradient(ellipse 52rem 42rem at 5% 4rem, #eadffd 0%, transparent 78%),
+    radial-gradient(ellipse 45rem 42rem at 99% 32rem, #e4eafa 0%, transparent 80%),
+    #f7f5fa;
+}
+.review-page .chapter-bar {
+  background: transparent;
+  border-bottom-color: #44246b12;
+}
+.review-local {
+  top: 8px;
+  margin: 10px auto 0;
+  background: none;
+  border: 0;
+  backdrop-filter: none;
+  pointer-events: none;
+}
+.review-local nav {
+  pointer-events: auto;
+  border: 1px solid var(--glass-rim);
+  border-radius: 999px;
+  padding: 5px 8px;
+  min-height: 54px;
+  gap: clamp(2px, 1vw, 13px);
+  background: linear-gradient(160deg, #fffefcba, #f8f1ffd1);
+  -webkit-backdrop-filter: blur(20px) saturate(1.5);
+  backdrop-filter: blur(20px) saturate(1.5);
+  box-shadow: inset 0 1px 1px #fff, inset 0 -1px 1px #daceed80, var(--glass-shadow);
+}
+.review-local :is(a,button) { padding: 8px clamp(7px, 1.4vw, 15px); white-space: nowrap; }
+.review-local a[aria-current] { box-shadow: none; font-weight: 650; }
+.review-local button {
+  background: linear-gradient(175deg,#fffdf9dd,#f0e4ffb3);
+  border-color: #fff;
+  color: #41266d;
+  font-weight: 650;
+  box-shadow: inset 0 1px 1px #fff, 0 3px 8px #3a235620;
+}
+.glass-track { position: relative; isolation: isolate; }
+.glass-track > :is(a,button) { position: relative; z-index: 1; }
+.glass-indicator {
+  position: absolute;
+  z-index: 0;
+  top: 0;
+  left: 0;
+  width: var(--glass-width, 0px);
+  height: var(--glass-height, 0px);
+  transform: translate3d(var(--glass-left, 0px), var(--glass-top, 0px), 0);
+  pointer-events: none;
+  opacity: 0;
+  border: 1px solid #fff;
+  border-radius: 999px;
+  background: linear-gradient(155deg,#fffcff,#e3d1fdaf);
+  box-shadow: inset 0 1px 1px #fff, inset 0 -2px 4px #8854ca25, 0 3px 11px #50347624;
+}
+.glass-track[data-glass-ready] .glass-indicator {
+  transition: transform var(--glass-duration) var(--glass-ease), opacity 190ms ease,
+    width var(--glass-duration) var(--glass-ease), height var(--glass-duration) var(--glass-ease);
+}
+.glass-track[data-glass-active] .glass-indicator { opacity: 1; }
+.glass-track[data-glass-switching] { z-index: 12; }
+#review-switch-blur {
+  position: fixed;
+  inset: 0;
+  z-index: 11;
+  pointer-events: none;
+}
+.review-filters {
+  padding: 3px;
+  border: 1px solid #fff;
+  border-radius: 25px;
+  background: #fff7;
+  box-shadow: inset 0 1px 2px #fff, 0 3px 12px #3b195016;
+}
+.review-filters button { border-color: transparent; background: transparent; }
+.review-filters[data-glass-active] button[aria-pressed="true"] { color: #43247b; border-color: transparent; background: transparent; }
+.review-index nav a, .worked-example summary {
+  background:
+    radial-gradient(circle at var(--light-x, 35%) var(--light-y, 0%), #fff 0, transparent 58%),
+    linear-gradient(155deg, #fffffff5, #f0e7fb9e);
+  border: 1px solid #fff;
+  box-shadow: inset 0 1px 1px #fff, inset 0 -1px 1px #d2bbea6b, 0 5px 16px #39275f0c;
+}
+.review-index nav a, .worked-example summary, .review-local button, .review-hero-actions a,
+.review-page .resource-actions a {
+  transition: transform 230ms var(--glass-ease), box-shadow 230ms var(--glass-ease), background-color 180ms ease;
+}
+.review-index nav a:active, .review-local button:active, .review-hero-actions a:active,
+.review-page .resource-actions a:active, .worked-example summary:active { transform: scale(.975); }
+@media (hover: hover) and (pointer: fine) {
+  .review-index nav a:hover, .review-index nav a:focus-visible {
+    transform: translateY(-3px);
+    background:
+      radial-gradient(circle at var(--light-x, 35%) var(--light-y, 0%), #fff 0, transparent 63%),
+      linear-gradient(145deg, #fcf7ff, #ead9ffaf);
+    box-shadow: inset 0 1px 1px #fff, 0 12px 22px #46266c21;
+  }
+}
+.review-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  margin-top: 20px;
+  background:
+    radial-gradient(ellipse at var(--light-x, 67%) var(--light-y, 25%), #fffaf5ed, transparent 57%),
+    linear-gradient(129deg, #fbf7ff 3%, #ede1fb 47%, #e0d5f6 72%, #e0e7fb);
+  border-color: #fff;
+  box-shadow: inset 0 1px 2px #fff, inset 0 -2px 2px #bda4df4d, 0 12px 39px #41246d13;
+}
+.review-hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: auto -10% -40% 36%;
+  height: 92%;
+  border-radius: 50%;
+  transform: rotate(-17deg);
+  background: linear-gradient(110deg, #d9acf746, #7d6be42f 53%, #7fd1e945);
+  filter: blur(28px);
+  pointer-events: none;
+}
+.review-hero-art {
+  width: min(100%, 360px);
+  aspect-ratio: 1.08;
+  display: grid;
+  place-items: center;
+  justify-self: center;
+}
+.review-hero-art span {
+  z-index: 2;
+  transform: rotate(-12deg) translate(-7%, -2%);
+  color: #583a88;
+  text-shadow: 0 1px #fffc, 0 10px 32px #4d1f7655;
+}
+.review-hero-art i, .review-hero-art b {
+  position: absolute;
+  pointer-events: none;
+  border-radius: 48% 52% 56% 44% / 48% 45% 55% 52%;
+}
+.review-hero-art i {
+  z-index: 1;
+  inset: 14% 9% 10% 13%;
+  transform: rotate(-26deg);
+  border: 1px solid #fff;
+  background:
+    radial-gradient(ellipse at 28% 20%, #fffdfbbb 0, transparent 57%),
+    conic-gradient(from 190deg, #b094e065, #e6ecff75, #fff8f5b0, #ccbcff9c, #cfb4f785, #b094e065);
+  box-shadow: inset 8px 8px 25px #fff9, inset -6px -8px 24px #7053ad39, 9px 25px 40px #513b902c;
+}
+.review-hero-art b {
+  inset: 20% 7% 9% 12%;
+  border: 1px solid #fff9;
+  transform: translate(13%, 3%) rotate(29deg);
+  background: linear-gradient(115deg, #fff6 10%, #d6c7f960, #acc6f449);
+  box-shadow: inset 0 1px 3px #fff, 0 15px 36px #67509424;
+}
+.review-hero-art i, .review-hero-art span {
+  transition: transform 650ms var(--glass-ease);
+}
+@media (hover: hover) and (pointer: fine) {
+  .review-hero[data-lit] .review-hero-art i { transform: translate(var(--light-dx, 0), var(--light-dy, 0)) rotate(-22deg); }
+  .review-hero[data-lit] .review-hero-art span { transform: translate(-7%, -5%) rotate(-7deg); }
+}
+.review-lab-stage {
+  background: radial-gradient(ellipse at 90% 0, #8167af46, transparent 70%), #3d2c53;
+  border: 1px solid #b29cce63;
+  box-shadow: inset 0 1px 1px #fff4, 0 12px 28px #120d2050;
+}
+.review-endpoints { align-self: start; width: fit-content; max-width: 100%; padding: 3px; border: 1px solid #aa92c563; border-radius: 26px; background: #d1b3ff13; }
+.review-endpoints button { border-color: transparent; }
+.review-endpoints[data-glass-active] button[aria-pressed="true"] { background: transparent; border-color: transparent; color: #362154; }
+.worked-example[open] summary { background: linear-gradient(135deg,#fffdfd,#eaddf8); }
+.worked-example[open] > div { animation: glass-in 220ms var(--glass-ease) both; }
+#review-search {
+  background: linear-gradient(150deg,#fffcfff2,#f2e7fce8);
+  border-color: #fff;
+  -webkit-backdrop-filter: blur(25px) saturate(1.5);
+  backdrop-filter: blur(25px) saturate(1.5);
+  box-shadow: inset 0 1px 1px #fff, 0 32px 96px #1c102b65;
+}
+#review-search[open] { animation: glass-search-in 360ms var(--glass-ease) both; }
+#review-search[open]::backdrop { animation: glass-backdrop-in 260ms ease both; }
+#review-results a { background: #fff8; border: 1px solid #fff; }
+#review-results a:hover { background: #fff; }
+@keyframes glass-in {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes glass-search-in {
+  from { opacity: 0; transform: translateY(12px) scale(.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes glass-backdrop-in { from { opacity: 0; } to { opacity: 1; } }
+@media (max-width: 660px) {
+  .review-local { top: 5px; margin-top: 7px; }
+  .review-local nav { padding-inline: 5px; }
+  .review-hero-art { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .review-page *, .review-page *::before, .review-page *::after, #review-search[open]::backdrop {
+    animation: none !important;
+    transition: none !important;
+  }
+  .review-hero[data-lit] .review-hero-art i { transform: rotate(-26deg); }
+  .review-hero[data-lit] .review-hero-art span { transform: rotate(-12deg) translate(-7%, -2%); }
+}

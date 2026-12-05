@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Stewart 第九版与 UW Seattle MATH 125 的独立复习讲义。">
+<title>Stewart 复习专区 · Integral Lab</title>
+<script defer src="/page-views.js" data-page="stewart-review"></script>
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="chapters.css">
+<link rel="stylesheet" href="review.css">
+<link rel="stylesheet" href="review-glass.css"><script defer src="review.js"></script>
+</head><body class="chapters-page review-page">
+<a class="skip" href="#chapters-main">跳到课程内容</a>
+<header class="chapter-bar"><a href="./">∫ Integral Lab</a><nav aria-label="切换课程"><a href="./">MATH 125</a><a href="chapters.html">配套练习</a></nav></header>
+<div class="review-local">
+  <nav aria-label="复习专区导航" class="glass-track"><span class="glass-indicator" aria-hidden="true"></span>
+    <a href="#contents" data-review-nav="contents">章节</a>
+    <a href="#p-test-lab" data-review-nav="p-test-lab">p 判别法</a>
+    <a href="#improper-integrals-pdfs" data-review-nav="improper-integrals-pdfs">专项 PDF</a>
+    <button type="button" id="open-review-search" aria-haspopup="dialog" hidden>搜索</button>
+  </nav>
+</div>
+<main id="chapters-main">
+<header class="chapter-intro review-hero">
+  <div>
+    <p class="review-kicker">UW Seattle · MATH 125</p>
+    <h1>微积分复习专区</h1>
+    <p>从原函数到微分方程。按课程章节找例题、复习笔记和练习。</p>
+    <div class="review-hero-actions">
+      <a class="review-primary" href="#contents">浏览章节</a>
+      <a class="review-secondary" href="#p-test-lab">试试 p 判别法</a>
+    </div>
+  </div>
+  <div class="review-hero-art" aria-hidden="true"><span>∫</span><i></i><b></b></div>
+</header>
+<section class="chapter-contents review-index" id="contents" aria-labelledby="contents-title">
+  <header><h2 id="contents-title">按章节复习</h2>
+    <div class="review-filters glass-track" role="group" aria-label="筛选章节" id="review-filters" hidden><span class="glass-indicator" aria-hidden="true"></span>
+      <button type="button" data-filter="core" aria-pressed="false">课程重点</button>
+      <button type="button" data-filter="foundation" aria-pressed="false">基础回顾</button>
+      <button type="button" data-filter="all" aria-pressed="true">全部章节</button>
+    </div>
+  </header>
+  <nav aria-label="章节目录">
+    <a href="#ch-1" data-chapter-group="foundation"><strong>函数与模型</strong><small>定义域、图像与函数变换</small></a>
+    <a href="#ch-2" data-chapter-group="foundation"><strong>极限与导数</strong><small>单侧极限、连续性与切线</small></a>
+    <a href="#ch-3" data-chapter-group="core"><strong>指数增长与衰减</strong><small>§3.8</small></a>
+    <a href="#ch-4" data-chapter-group="core"><strong>原函数</strong><small>§4.9</small></a>
+    <a href="#ch-5" data-chapter-group="core"><strong>定积分与换元</strong><small>§5.1–5.5</small></a>
+    <a href="#ch-6" data-chapter-group="core"><strong>积分的应用</strong><small>§6.1–6.5</small></a>
+    <a href="#ch-7" data-chapter-group="core"><strong>积分技巧与反常积分</strong><small>§7.1–7.5、7.7、7.8</small></a>
+    <a href="#ch-8" data-chapter-group="core"><strong>弧长与质心</strong><small>§8.1、8.3</small></a>
+    <a href="#ch-9" data-chapter-group="core"><strong>微分方程</strong><small>§9.1、9.3、9.4 选讲</small></a>
+    <a href="#ch-10" data-chapter-group="extra"><strong>参数方程与极坐标</strong></a>
+    <a href="#ch-11" data-chapter-group="extra"><strong>数列、级数与幂级数</strong></a>
+    <a href="#ch-12" data-chapter-group="extra"><strong>向量与空间几何</strong></a>
+    <a href="#ch-13" data-chapter-group="extra"><strong>向量函数</strong></a>
+    <a href="#ch-14" data-chapter-group="extra"><strong>偏导数</strong></a>
+    <a href="#ch-15" data-chapter-group="extra"><strong>多重积分</strong></a>
+    <a href="#ch-16" data-chapter-group="extra"><strong>向量分析</strong></a>
+    <a href="#ch-17" data-chapter-group="extra"><strong>二阶微分方程</strong></a>
+  </nav>
+</section>
+<section class="review-lab" id="p-test-lab" aria-labelledby="p-lab-title">
+  <div class="review-lab-intro">
+    <p class="review-kicker">§7.8 · 反常积分</p>
+    <h2 id="p-lab-title">为什么两端的 p 条件不同？</h2>
+    <p>观察 <span class="review-equation">f(x) = 1/x<sup>p</sup></span> 的截断面积。改变 p，再向端点推进，看看面积是否继续增长。</p>
+    <a href="#sec-7.8">读完整推导</a>
+  </div>
+  <div id="p-lab-controls" class="review-lab-stage" hidden>
+    <div class="review-endpoints glass-track" role="group" aria-label="选择积分端点"><span class="glass-indicator" aria-hidden="true"></span>
+      <button type="button" data-endpoint="infinity" aria-pressed="true">无穷远</button>
+      <button type="button" data-endpoint="zero" aria-pressed="false">靠近 0</button>
+    </div>
+    <canvas id="p-lab-plot" role="img" aria-label="函数与截断面积图"></canvas>
+    <div class="review-sliders">
+      <label for="p-lab-power"><span>指数 p</span><output id="p-lab-power-value" for="p-lab-power"></output></label>
+      <input type="range" id="p-lab-power" min="0.25" max="2.5" step="0.05" value="0.5">
+      <label for="p-lab-cutoff"><span>向端点推进</span><output id="p-lab-cutoff-value" for="p-lab-cutoff"></output></label>
+      <input type="range" id="p-lab-cutoff" min="1" max="6" step="1" value="2">
+    </div>
+    <div class="review-lab-readout" id="p-lab-readout" role="status"></div>
+  </div>
+  <noscript><p>对 1/xᵖ，无穷远处在 p&gt;1 时收敛，0 右侧在 p&lt;1 时收敛。p=1 时两端分别对数发散。</p></noscript>
+</section>
+<section class="chapter-card" id="improper-integrals-pdfs" aria-labelledby="improper-integrals-pdfs-title">
+  <header class="chapter-heading">
+    <h2 id="improper-integrals-pdfs-title">7.8 反常积分复习资料</h2>
+  </header>
+  <div class="chapter-exercises">
+    <article class="chapter-exercise">
+      <h3>反常积分复习讲义</h3>
+      <p>7 页。逐步讲解极限、p 判别法和比较判别法，附完整例题和常见错误。</p>
+      <div class="resource-actions">
+        <a href="resources/math125/MATH125_7.8_Study_Notes.pdf" aria-label="查看反常积分复习讲义 PDF">查看 PDF</a>
+        <a href="resources/math125/MATH125_7.8_Study_Notes.pdf" download aria-label="下载反常积分复习讲义 PDF">下载 PDF</a>
+      </div>
+    </article>
+    <article class="chapter-exercise">
+      <h3>分级练习与解析</h3>
+      <p>6 页。含六道分级练习及答题留白，第 3 页起提供逐题解析。</p>
+      <div class="resource-actions">
+        <a href="resources/math125/MATH125_7.8_Practice_and_Solutions.pdf" aria-label="查看分级练习与解析 PDF">查看 PDF</a>
+        <a href="resources/math125/MATH125_7.8_Practice_and_Solutions.pdf" download aria-label="下载分级练习与解析 PDF">下载 PDF</a>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="review-route" aria-labelledby="review-route"><h2 id="review-route">按 UW MATH 125 周次学习</h2><ol><li><strong>第 1 周 · 原函数与黎曼和</strong> <a href="#sec-4.9">§4.9</a> <a href="#sec-5.1">§5.1</a></li><li><strong>第 2 周 · 定积分、基本定理与净变化</strong> <a href="#sec-5.2">§5.2</a> <a href="#sec-5.3">§5.3</a> <a href="#sec-5.4">§5.4</a></li><li><strong>第 3 周 · 换元、面积和截面体积</strong> <a href="#sec-5.5">§5.5</a> <a href="#sec-6.1">§6.1</a> <a href="#sec-6.2">§6.2</a></li><li><strong>第 4 周 · 圆柱壳体积</strong> <a href="#sec-6.3">§6.3</a></li><li><strong>第 5 周 · 功、平均值和分部积分</strong> <a href="#sec-6.4">§6.4</a> <a href="#sec-6.5">§6.5</a> <a href="#sec-7.1">§7.1</a></li><li><strong>第 6 周 · 三角积分、代换和部分分式</strong> <a href="#sec-7.2">§7.2</a> <a href="#sec-7.3">§7.3</a> <a href="#sec-7.4">§7.4</a></li><li><strong>第 7 周 · 积分策略和数值近似</strong> <a href="#sec-7.5">§7.5</a> <a href="#sec-7.7">§7.7</a></li><li><strong>第 8 周 · 反常积分和弧长</strong> <a href="#sec-7.8">§7.8</a> <a href="#sec-8.1">§8.1</a></li><li><strong>第 9 周 · 质心与微分方程</strong> <a href="#sec-8.3">§8.3</a> <a href="#sec-9.1">§9.1</a></li><li><strong>第 10 周 · 分离变量与模型</strong> <a href="#sec-9.3">§9.3</a> <a href="#sec-3.8">§3.8</a> <a href="#sec-9.4">§9.4</a></li><li><strong>第 11 周 · 期末复习</strong> <a href="#method-check">解题检查清单</a></li></ol></section><section class="review-route" id="primer"><h2>从零开始：先读懂这些符号</h2>
+<ul><li><strong>函数、斜率与导数。</strong> f(x) 表示把 x 放进规则 f。直线斜率是 (y₂−y₁)/(x₂−x₁)。导数 f′(x) 是曲线在 x 附近的瞬时斜率。第一次遇到求导，可先读第 2、3 章。</li>
+<li><strong>积分记号。</strong> ∫ₐᵇ f(x) dx 表示从 x=a 到 x=b 的累积。dx 标明按 x 方向切小段。写积分前，先说清楚每小段的宽度、每段贡献及起止范围。</li>
+<li><strong>常见代数操作。</strong> 因式分解例：x²−4=(x−2)(x+2)。约分前确认被约去的因子不等于零。等式两边同取对数时，两侧须为正。解边界交点时，把两条边界的表达式设为相等。</li>
+<li><strong>常用求导。</strong> (xⁿ)′=nxⁿ⁻¹、(eˣ)′=eˣ、(ln x)′=1/x（x&gt;0）、(sin x)′=cos x、(cos x)′=−sin x。有复合函数时，外层导数要乘内层导数。</li>
+<li><strong>三角函数。</strong> 微积分的三角角度按弧度计。用 sin²θ+cos²θ=1 消去其中一种平方；除以 cos²θ 可得到 1+tan²θ=sec²θ。读三角代换时，将 θ 视为新变量，结束后回到原变量与原区间。</li></ul></section>
+<p class="chapter-sources">主线节次依据 <a href="https://sites.math.washington.edu/~m125/">UW Seattle 数学系 MATH 125 2026 年秋季课程大纲</a>。第九版小节与第七版教材页码见各章资料表。<a href="https://faculty.cengage.com/works/9781337613927">Stewart 第九版出版社目录</a></p>
+<section class="chapter-card" id="ch-1" aria-labelledby="title-1">
+<header class="chapter-heading"><div class="chapter-num">01</div><div><h2 id="title-1">函数与模型</h2><p lang="en">Functions and Models</p></div></header>
+<div class="chapter-study"><div><h3>知识点</h3><p>函数可用公式、表格、图像和文字表示；模型的定义域受实际情境限制。</p></div><div><h3>重点与易错点</h3><p>掌握平移、伸缩和复合的先后顺序；求反函数前检查一一对应。</p></div></div>
+<p class="review-status">MATH 125 先备知识。</p><section class="review-lessons"><h3>从概念到解题</h3><article class="review-lesson"><h4>读懂函数表达式</h4><p>把函数想成输入一个数、输出一个数的规则。f(3) 表示把 3 代入，f⁻¹ 表示反函数，1/f 表示倒数。</p><h5>演算示范</h5><p>以 f(x)=2x−5 为例，输入 4 得 3。反向给定输出 y，先加 5 再除以 2，得 f⁻¹(y)=(y+5)/2。把 3 放回反函数，得到原输入 4。</p></article></section><section class="chapter-lessons" aria-labelledby="lessons-1"><h3 id="lessons-1">本章知识点速查</h3>
+<ul>
+<li><h4>定义域和值域</h4><p>定义域是允许输入的 x，值域是实际能得到的 y。求定义域时先列限制：分母不为零，偶次根号内非负，对数真数为正，再取交集。例如 √(x−2)/(x−5) 要求 x≥2 且 x≠5。</p></li>
+<li><h4>识别基本模型</h4><p>固定差量常对应线性模型，固定倍数常对应指数模型。若每小时增加 20%，以小时为单位可写 N(t)=N₀(1.2)ᵗ；20% 是增长率，1.2 是增长倍数。</p></li>
+<li><h4>图像变换</h4><p>先看括号内的输入，再看函数外的输出。y=2f(x−3)+1 表示向右移 3、纵向拉伸为两倍、再向上移 1。向左移动 3 写成 f(x+3)。</p></li>
+<li><h4>复合函数</h4><p>(f∘g)(x)=f(g(x))。先计算 g(x)，再检查结果能否作为 f 的输入。例如 f(u)=√u、g(x)=x−4，则复合函数要求 x≥4。</p></li>
+<li><h4>反函数与对数</h4><p>先判断原函数是否一一对应，必要时限制定义域。令 y=f(x)，解出 x，再交换变量名。原函数的值域成为反函数的定义域；指数函数与对应底数的对数互为反函数。</p></li>
+</ul></section>
+<details class="chapter-reference"><summary>第九版小节与资料页码</summary>
+<p>第七版教材本章印刷页 9–80。</p>
+<div class="chapter-table"><table><thead><tr><th scope="col">节</th><th scope="col">第九版小节</th><th scope="col">第七版印刷页</th><th scope="col">解答册 PDF 定位页</th></tr></thead><tbody>
+<tr><th scope="row">1.1</th><td>Four Ways to Represent a Function</td><td>10</td><td>1</td></tr>
+<tr><th scope="row">1.2</th><td>Mathematical Models: A Catalog of Essential Functions</td><td>23</td><td>15</td></tr>
+<tr><th scope="row">1.3</th><td>New Functions from Old Functions</td><td>36</td><td>23</td></tr>
+<tr><th scope="row">1.4</th><td>Exponential Functions</td><td>51</td><td>35</td></tr>
+<tr><th scope="row">1.5</th><td>Inverse Functions and Logarithms</td><td>58</td><td>41</td></tr>
+</tbody></table></div></details>
+<a class="chapter-top" href="#contents">返回章节目录 ↑</a>
+</section><section class="chapter-card" id="ch-2" aria-labelledby="title-2">
+<header class="chapter-heading"><div class="chapter-num">02</div><div><h2 id="title-2">极限与导数</h2><p lang="en">Limits and Derivatives</p></div></header>
+<div class="chapter-study"><div><h3>知识点</h3><p>双侧极限要求左右极限相等；连续还要求极限等于函数值。导数是差商的极限。</p></div><div><h3>重点与易错点</h3><p>先检查是否能直接代入；遇到 0/0 时考虑因式分解、通分或有理化。</p></div></div>
+<p class="review-status">MATH 125 先备知识。</p><section class="review-lessons"><h3>从概念到解题</h3><article class="review-lesson"><h4>从平均斜率过渡到瞬时斜率</h4><p>直线斜率是纵向变化量除以横向变化量。曲线在一个点的瞬时斜率通过让第二个点无限靠近来求。</p><h5>演算示范</h5><p>对 y=x²，在 x=3 与 x=3+h 处的纵向差是 (3+h)²−9=6h+h²。只为 h≠0 的割线约去 h，得到斜率 6+h。让 h→0 得切线斜率 6，因此切线为 y−9=6(x−3)。</p></article></section><section class="chapter-lessons" aria-labelledby="lessons-2"><h3 id="lessons-2">本章知识点速查</h3>
+<ul>
+<li><h4>从左右逼近</h4><p>极限看 x 趋近 a 时函数值的趋势。先分别从左、右靠近；两个单侧极限同为有限值 L 时，双侧极限才等于 L。函数在 a 处的值可以与 L 不同。</p></li>
+<li><h4>计算极限</h4><p>先检查能否直接代入；遇到 0/0 时，尝试因式分解、有理化或通分。例如 (x²−4)/(x−2) 在 x≠2 时等于 x+2，所以 x→2 时极限为 4。</p></li>
+<li><h4>精确定义</h4><p>ε 控制输出误差，δ 控制输入距离。要证 x→a 时 f(x) 的极限为 L，就给每个 ε&gt;0 找到 δ&gt;0，使 0&lt;|x−a|&lt;δ 时 |f(x)−L|&lt;ε。对 f(x)=3x，可取 δ=ε/3。</p></li>
+<li><h4>连续性检查</h4><p>依次确认 f(a) 有定义、双侧极限存在、极限等于 f(a)。分段题先查接缝；介值定理要求闭区间上连续，且目标值夹在两个端点的函数值之间。</p></li>
+<li><h4>无穷远与渐近线</h4><p>有理函数可同除以分母的最高次幂。若 x→∞ 或 x→−∞ 时趋于有限值 L，则 y=L 是相应方向的水平渐近线。分母为零时先约分，再判断是否有竖直渐近线。</p></li>
+<li><h4>从割线到导数</h4><p>平均变化率是 Δy/Δx；让 Δx 趋近零得到瞬时变化率。对 f(x)=x²，在 x=a 的差商为 2a+h，取极限得到 f′(a)=2a。尖点处要分别检查左右导数。</p></li>
+</ul></section>
+<details class="chapter-reference"><summary>第九版小节与资料页码</summary>
+<p>第七版教材本章印刷页 81–172。</p>
+<div class="chapter-table"><table><thead><tr><th scope="col">节</th><th scope="col">第九版小节</th><th scope="col">第七版印刷页</th><th scope="col">解答册 PDF 定位页</th></tr></thead><tbody>
+<tr><th scope="row">2.1</th><td>The Tangent and Velocity Problems</td><td>82</td><td>67</td></tr>
+<tr><th scope="row">2.2</th><td>The Limit of a Function</td><td>87</td><td>70</td></tr>
+<tr><th scope="row">2.3</th><td>Calculating Limits Using the Limit Laws</td><td>99</td><td>79</td></tr>
+<tr><th scope="row">2.4</th><td>The Precise Definition of a Limit</td><td>108</td><td>91</td></tr>
+<tr><th scope="row">2.5</th><td>Continuity</td><td>118</td><td>98</td></tr>
+<tr><th scope="row">2.6</th><td>Limits at Infinity; Horizontal Asymptotes</td><td>130</td><td>111</td></tr>
+<tr><th scope="row">2.7</th><td>Derivatives and Rates of Change</td><td>143</td><td>125</td></tr>
+<tr><th scope="row">2.8</th><td>The Derivative as a Function</td><td>154</td><td>139</td></tr>
+</tbody></table></div></details>
+<a class="chapter-top" href="#contents">返回章节目录 ↑</a>
+</section><section class="chapter-card" id="ch-3" aria-labelledby="title-3">
+<header class="chapter-heading"><div class="chapter-num">03</div><div><h2 id="title-3">求导法则</h2><p lang="en">Differentiation Rules</p></div></header>
+<section class="chapter-exercise chapter-pdf" aria-labelledby="chapter-3-review-pdf">
+  <div>
+    <h3 id="chapter-3-review-pdf">第 3 章复习笔记</h3>
+    <p>指数增长与衰减 · §3.8 · 4 页</p>
+  </div>
+  <div class="resource-actions">
+    <a href="resources/math125/MATH125_Ch03_Review_Notes.pdf" aria-label="查看第 3 章指数增长与衰减复习笔记 PDF">查看 PDF</a>
+    <a href="resources/math125/MATH125_Ch03_Review_Notes.pdf" download aria-label="下载第 3 章指数增长与衰减复习笔记 PDF">下载 PDF</a>
+  </div>
+</section>
+<div class="chapter-study"><div><h3>知识点</h3><p>乘积、商与链式法则可叠加；隐式求导时 y 是 x 的函数。线性化用 L(x)=f(a)+f′(a)(x−a)。</p></div><div><h3>重点与易错点</h3><p>相关变化率先写变量关系，再对时间求导；反三角函数求导要检查定义域。</p></div></div>
+<p class="review-status">UW MATH 125 主线；本章其余内容可按需查阅。</p><section class="review-lessons"><h3>从概念到解题</h3><article class="review-lesson" id="sec-3.8"><h4>§3.8 指数增长、衰减与半衰期</h4><p>若单位时间的变化量与当前数量成正比，模型为 y′=ky。k 的单位是时间的倒数；k&gt;0 增长，k&lt;0 衰减。y=y₀e^(kt) 满足模型，因为求导会乘上 k。</p><details class="worked-example"><summary>完整演算</summary><div><p>某物质初始 80 g，6 小时后剩 40 g，求 9 小时后质量。</p><ol><li>设 y(t)=80e^(kt)，t 以小时计。</li><li>代入 y(6)=40，得到 e^(6k)=1/2。两边取自然对数，得 k=−ln 2/6。</li><li>代入 t=9 得 80e^(−(3/2)ln 2)=80·2^(−3/2)=20√2 g。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 半衰期为 6 小时，9 小时的质量应介于 6 小时的 40 g 和 12 小时的 20 g 之间。</p></article></section><section class="chapter-lessons" aria-labelledby="lessons-3"><h3 id="lessons-3">本章知识点速查</h3>
+<ul>
+<li><h4>选择求导法则</h4><p>先判断最外层是和、积、商还是复合。例如 x²sin x 是乘积，导数为 2x sin x+x²cos x；sin(x²) 是复合，导数为 2x cos(x²)。</p></li>
+<li><h4>隐式求导</h4><p>把 y 当作 y(x)，对等式两边求导。x²+y²=25 给出 2x+2y·y′=0；当 y≠0，斜率为 −x/y。找特定点斜率时最后代入坐标。</p></li>
+<li><h4>对数与反三角函数</h4><p>对 ln u 求导得 u′/u，原式要求 u&gt;0；对 arctan u 求导得 u′/(1+u²)。先写外层导数，再乘内层导数。</p></li>
+<li><h4>增长与衰减</h4><p>当变化率与当前量成正比，可用 y′=ky 建模，解为 y=y₀eᵏᵗ。k&gt;0 表示增长，k&lt;0 表示衰减；用另一个测量值求 k。</p></li>
+<li><h4>相关变化率</h4><p>定义随时间变动的量，写出它们的等式，两边对 t 求导，再代入题目给出的瞬时量。若先把半径代成常数，就会丢掉 dr/dt。</p></li>
+<li><h4>线性近似与双曲函数</h4><p>在 a 附近用 f(a)+f′(a)(x−a) 估算。例如 √4.04≈2+(1/4)·0.04=2.01。双曲函数从指数定义出发，例如 sinh x=(eˣ−e⁻ˣ)/2，求导得 cosh x。</p></li>
+</ul></section>
+<details class="chapter-reference"><summary>第九版小节与资料页码</summary>
+<p>第七版教材本章印刷页 173–272。</p>
+<div class="chapter-table"><table><thead><tr><th scope="col">节</th><th scope="col">第九版小节</th><th scope="col">第七版印刷页</th><th scope="col">解答册 PDF 定位页</th></tr></thead><tbody>
+<tr><th scope="row">3.1</th><td>Derivatives of Polynomials and Exponential Functions</td><td>174</td><td>171</td></tr>
+<tr><th scope="row">3.2</th><td>The Product and Quotient Rules</td><td>184</td><td>185</td></tr>
+<tr><th scope="row">3.3</th><td>Derivatives of Trigonometric Functions</td><td>191</td><td>196</td></tr>
+<tr><th scope="row">3.4</th><td>The Chain Rule</td><td>198</td><td>204</td></tr>
+<tr><th scope="row">3.5</th><td>Implicit Differentiation</td><td>209</td><td>217</td></tr>
+<tr><th scope="row">3.6</th><td>Derivatives of Logarithmic and Inverse Trigonometric Functions</td><td>218、67</td><td>231</td></tr>
+<tr><th scope="row">3.7</th><td>Rates of Change in the Natural and Social Sciences</td><td>224</td><td>241</td></tr>
+<tr><th scope="row">3.8</th><td>Exponential Growth and Decay</td><td>237</td><td>253</td></tr>
+<tr><th scope="row">3.9</th><td>Related Rates</td><td>244</td><td>259</td></tr>
+<tr><th scope="row">3.10</th><td>Linear Approximations and Differentials</td><td>250</td><td>269</td></tr>
+<tr><th scope="row">3.11</th><td>Hyperbolic Functions</td><td>257</td><td>279</td></tr>
+</tbody></table></div></details>
+<a class="chapter-top" href="#contents">返回章节目录 ↑</a>
+</section><section class="chapter-card" id="ch-4" aria-labelledby="title-4">
+<header class="chapter-heading"><div class="chapter-num">04</div><div><h2 id="title-4">导数的应用</h2><p lang="en">Applications of Differentiation</p></div></header>
+<section class="chapter-exercise chapter-pdf" aria-labelledby="chapter-4-review-pdf">
+  <div>
+    <h3 id="chapter-4-review-pdf">第 4 章复习笔记</h3>
+    <p>原函数 · §4.9 · 4 页</p>
+  </div>
+  <div class="resource-actions">
+    <a href="resources/math125/MATH125_Ch04_Review_Notes.pdf" aria-label="查看第 4 章原函数复习笔记 PDF">查看 PDF</a>
+    <a href="resources/math125/MATH125_Ch04_Review_Notes.pdf" download aria-label="下载第 4 章原函数复习笔记 PDF">下载 PDF</a>
+  </div>
+</section>
+<div class="chapter-study"><div><h3>知识点</h3><p>一阶导数给出增减，二阶导数给出凹凸；闭区间最值同时比较临界点和端点。</p></div><div><h3>重点与易错点</h3><p>导数为零只提供候选点；使用洛必达法则前确认是 0/0 或 ∞/∞ 型。</p></div></div>
+<p class="review-status">UW MATH 125 主线；本章其余内容可按需查阅。</p><section class="review-lessons"><h3>从概念到解题</h3><article class="review-lesson" id="sec-4.9"><h4>§4.9 原函数与初值</h4><p>如果 F′(x)=f(x)，则 F 是 f 的原函数。同一连通区间上的全部原函数是 F+C。幂次加 1 再除以新幂次适用于指数 n≠−1；1/x 的原函数用 ln∣x∣。</p><details class="worked-example"><summary>完整演算</summary><div><p>求 F′(x)=6x²−2/x 且 F(1)=4 的 F，规定 x&gt;0。</p><ol><li>分别找原函数：6x² 变成 6x³/3=2x³，−2/x 变成 −2 ln x。</li><li>把两项加起来并加常数：F(x)=2x³−2 ln x+C。</li><li>代入 x=1，ln 1=0，所以 2+C=4，得 C=2。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 把最终式求导，并代回 x=1 核对初值。</p></article></section><section class="chapter-lessons" aria-labelledby="lessons-4"><h3 id="lessons-4">本章知识点速查</h3>
+<ul>
+<li><h4>闭区间最值</h4><p>列出区间内部 f′=0 或 f′ 不存在且 f 有定义的点，再加上两个端点。把这些 x 代回原函数，比较的是函数值。</p></li>
+<li><h4>均值定理</h4><p>先检查在 [a,b] 连续且在 (a,b) 可导。再解 f′(c)=[f(b)−f(a)]/(b−a)，并检查 c 位于开区间内。</p></li>
+<li><h4>画出函数形状</h4><p>用 f′ 的正负判断增减，用 f″ 的正负判断凹凸。f″=0 只给出拐点候选，必须检查凹凸是否改变；最后核对截距和渐近线。</p></li>
+<li><h4>洛必达法则</h4><p>在适用条件下，先确认商为 0/0 或 ∞/∞，再分别求分子、分母的导数。对 0·∞ 一类先改写为商，每次再次使用前重新检查形式。</p></li>
+<li><h4>优化题</h4><p>先写目标函数与约束，再消去多余变量并确定可行区间。比较可行临界点和端点，把最优值带回原问题解释单位与含义。</p></li>
+<li><h4>牛顿法与原函数</h4><p>牛顿法用 xₙ₊₁=xₙ−f(xₙ)/f′(xₙ) 迭代求根，要检查分母及残差。求原函数时反向使用导数规则，并用求导验算；在区间上别漏掉常数 C。</p></li>
+</ul></section>
+<details class="chapter-reference"><summary>第九版小节与资料页码</summary>
+<p>第七版教材本章印刷页 273–358。</p>
+<div class="chapter-table"><table><thead><tr><th scope="col">节</th><th scope="col">第九版小节</th><th scope="col">第七版印刷页</th><th scope="col">解答册 PDF 定位页</th></tr></thead><tbody>
+<tr><th scope="row">4.1</th><td>Maximum and Minimum Values</td><td>274</td><td>317</td></tr>
+<tr><th scope="row">4.2</th><td>The Mean Value Theorem</td><td>284</td><td>331</td></tr>
+<tr><th scope="row">4.3</th><td>What Derivatives Tell Us About the Shape of a Graph</td><td>290</td><td>337</td></tr>
+<tr><th scope="row">4.4</th><td>Indeterminate Forms and l’Hospital’s Rule</td><td>301</td><td>364</td></tr>
+<tr><th scope="row">4.5</th><td>Summary of Curve Sketching</td><td>310</td><td>377</td></tr>
+<tr><th scope="row">4.6</th><td>Graphing with Calculus and Technology</td><td>318</td><td>404</td></tr>
+<tr><th scope="row">4.7</th><td>Optimization Problems</td><td>325</td><td>425</td></tr>
+<tr><th scope="row">4.8</th><td>Newton’s Method</td><td>338</td><td>451</td></tr>
+<tr><th scope="row">4.9</th><td>Antiderivatives</td><td>344</td><td>461</td></tr>
+</tbody></table></div></details>
+<a class="chapter-top" href="#contents">返回章节目录 ↑</a>
+</section><section class="chapter-card" id="ch-5" aria-labelledby="title-5">
+<header class="chapter-heading"><div class="chapter-num">05</div><div><h2 id="title-5">积分</h2><p lang="en">Integrals</p></div></header>
+<section class="chapter-exercise chapter-pdf" aria-labelledby="chapter-5-review-pdf">
+  <div>
+    <h3 id="chapter-5-review-pdf">第 5 章复习笔记</h3>
+    <p>定积分与换元 · §5.1–5.5 · 9 页</p>
+  </div>
+  <div class="resource-actions">
+    <a href="resources/math125/MATH125_Ch05_Review_Notes.pdf" aria-label="查看第 5 章定积分与换元复习笔记 PDF">查看 PDF</a>
+    <a href="resources/math125/MATH125_Ch05_Review_Notes.pdf" download aria-label="下载第 5 章定积分与换元复习笔记 PDF">下载 PDF</a>
+  </div>
+</section>
+<div class="chapter-study"><div><h3>知识点</h3><p>定积分是黎曼和的极限；若 F′=f，则定积分等于 F(b)−F(a)。</p></div><div><h3>重点与易错点</h3><p>对变上限积分求导时乘内层导数；换元时同步更新积分上下限。</p></div></div>
+<p class="review-status">UW MATH 125 主线；本章其余内容可按需查阅。</p><section class="review-lessons"><h3>从概念到解题</h3><article class="review-lesson" id="sec-5.1"><h4>§5.1 分割区间与黎曼和</h4><p>把 [a,b] 等分成 n 段，宽度 Δx=(b−a)/n。右端点为 xᵢ=a+iΔx。每块矩形的带符号面积为 f(xᵢ)Δx；把这些面积相加，再令 n 趋于无穷。</p><details class="worked-example"><summary>完整演算</summary><div><p>用右端点黎曼和求 y=x² 在 0≤x≤1 下方的面积。</p><ol><li>Δx=1/n，右端点 xᵢ=i/n。</li><li>矩形面积为 (i/n)²/n=i²/n³，所以总和为 [1²+…+n²]/n³。</li><li>使用平方和 n(n+1)(2n+1)/6，约去一个 n，得到 (1+1/n)(2+1/n)/6。</li><li>令 n 趋于无穷，得到 1/3。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 检查每项都有宽度因子 1/n。x² 递增，有限 n 的右端点估计应偏大。</p></article><article class="review-lesson" id="sec-5.2"><h4>§5.2 定积分的含义和性质</h4><p>定积分是带符号的累积量，位于横轴下方的贡献为负。交换上下限会变号，同一区间的积分可按系数线性拆分，也可按区间端点切开。</p><details class="worked-example"><summary>完整演算</summary><div><p>根据图形计算 ∫₋₁² x dx，并求曲线与横轴之间的总面积。</p><ol><li>在 [−1,0] 形成底和高各为 1 的三角形，面积 1/2，带符号贡献为 −1/2。</li><li>在 [0,2] 形成底和高各为 2 的三角形，贡献为 2。</li><li>积分相加为 3/2；几何总面积相加为 5/2。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 总面积与积分是两个不同的问题，先找零点再判正负。</p></article><article class="review-lesson" id="sec-5.3"><h4>§5.3 微积分基本定理的两个方向</h4><p>连续函数的累积积分对上限求导，结果是上限处的函数值。若上限为 g(x)，再乘 g′(x)；若上下限都变动，用上限贡献减下限贡献。计算定积分时则选原函数，算 F(b)−F(a)。</p><details class="worked-example"><summary>完整演算</summary><div><p>设 G(x) 为 t² 从 x 到 x² 的定积分，求 G′(x) 与 G(2)。</p><ol><li>上限 x² 的贡献是 (x²)²·2x=2x⁵，下限 x 的贡献是 x²·1=x²。相减得 G′(x)=2x⁵−x²。</li><li>求 G(2) 时积分范围变成 [2,4]，原函数为 t³/3。</li><li>先代上限得 64/3，再减下限 8/3，结果 56/3。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 变上限积分内的 t 是积分变量。求 G′ 和求 G 的数值时用的是基本定理的不同方向。</p></article><article class="review-lesson" id="sec-5.4"><h4>§5.4 净变化、总变化与不定积分</h4><p>当 r(t)=Q′(t)，积分给 Q(b)−Q(a)，因此终值还要加初值。不定积分表示一族原函数。速度积分给位移；总路程对速度取绝对值。</p><details class="worked-example"><summary>完整演算</summary><div><p>速度 v(t)=t−2 m/s，0≤t≤3，初始位置为 5 m。求末位置与总路程。</p><ol><li>速度在 t=2 变号。原函数为 t²/2−2t。</li><li>从 0 到 2 的积分为 −2 m，从 2 到 3 的积分为 1/2 m。</li><li>净位移为 −3/2 m，末位置为 7/2 m；总路程为 2+1/2=5/2 m。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 如果题目问路程，分段将负贡献转成正值；如果问位置，保留符号并加初值。</p></article><article class="review-lesson" id="sec-5.5"><h4>§5.5 换元与改上下限</h4><p>换元把链式法则倒过来。先找内层表达式 u，再写 du=u′(x)dx，把所有 x 与 dx 换干净。定积分若改用 u，则两端也必须改用 u。</p><details class="worked-example"><summary>完整演算</summary><div><p>计算 ∫₀¹ 2x/(1+x²) dx。</p><ol><li>令 u=1+x²，du=2x dx。</li><li>x=0 对应 u=1，x=1 对应 u=2。</li><li>积分变为 ∫₁² du/u=[ln u]₁²=ln 2。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 已用 u 的上下限时，直接代入 ln u。被积函数非负，答案应为正。</p></article></section><section class="chapter-lessons" aria-labelledby="lessons-5"><h3 id="lessons-5">本章知识点速查</h3>
+<ul>
+<li><h4>黎曼和</h4><p>把区间分成小段，每段宽 Δx，取样点 xᵢ，用 f(xᵢ)Δx 估算每段的带符号面积。细分后取极限便得到定积分。</p></li>
+<li><h4>定积分与面积</h4><p>图像在 x 轴下方的部分给出负贡献。求几何面积可先找零点，将每段积分改为非负。例如 ∫₋₁¹ x dx=0，实际两块面积之和为 1。</p></li>
+<li><h4>基本定理</h4><p>如果 F′=f，则 ∫ₐᵇ f(x) dx=F(b)−F(a)。如果 G(x) 是从常数 a 到 x 的 f(t) 的积分，则 G′(x)=f(x)；上限为 g(x) 时还要乘 g′(x)。</p></li>
+<li><h4>净变化</h4><p>累积变化等于变化率的积分。速度积分是位移；求总路程时对速度取绝对值积分，通常要在速度变号处拆区间。</p></li>
+<li><h4>换元法</h4><p>选 u 使被积式出现 du 所需的因子。例如 2x cos(x²) dx 取 u=x²，变为 cos u du。定积分可同步改上下限；若先换回 x，再用原来的 x 上下限。</p></li>
+</ul></section>
+<details class="chapter-reference"><summary>第九版小节与资料页码</summary>
+<p>第七版教材本章印刷页 359–420。</p>
+<div class="chapter-table"><table><thead><tr><th scope="col">节</th><th scope="col">第九版小节</th><th scope="col">第七版印刷页</th><th scope="col">解答册 PDF 定位页</th></tr></thead><tbody>
+<tr><th scope="row">5.1</th><td>The Area and Distance Problems</td><td>360</td><td>507</td></tr>
+<tr><th scope="row">5.2</th><td>The Definite Integral</td><td>371</td><td>519</td></tr>
+<tr><th scope="row">5.3</th><td>The Fundamental Theorem of Calculus</td><td>386</td><td>537</td></tr>
+<tr><th scope="row">5.4</th><td>Indefinite Integrals and the Net Change Theorem</td><td>397</td><td>549</td></tr>
+<tr><th scope="row">5.5</th><td>The Substitution Rule</td><td>407</td><td>557</td></tr>
+</tbody></table></div></details>
+<a class="chapter-top" href="#contents">返回章节目录 ↑</a>
+</section><section class="chapter-card" id="ch-6" aria-labelledby="title-6">
+<header class="chapter-heading"><div class="chapter-num">06</div><div><h2 id="title-6">积分的应用</h2><p lang="en">Applications of Integration</p></div></header>
+<section class="chapter-exercise chapter-pdf" aria-labelledby="chapter-6-review-pdf">
+  <div>
+    <h3 id="chapter-6-review-pdf">第 6 章复习笔记</h3>
+    <p>积分的应用 · §6.1–6.5 · 9 页</p>
+  </div>
+  <div class="resource-actions">
+    <a href="resources/math125/MATH125_Ch06_Review_Notes.pdf" aria-label="查看第 6 章积分的应用复习笔记 PDF">查看 PDF</a>
+    <a href="resources/math125/MATH125_Ch06_Review_Notes.pdf" download aria-label="下载第 6 章积分的应用复习笔记 PDF">下载 PDF</a>
+  </div>
+</section>
+<div class="chapter-study"><div><h3>知识点</h3><p>面积用上减下或右减左；体积可用横截面积积分，也可用圆柱壳。</p></div><div><h3>重点与易错点</h3><p>垫片法的内外半径是到旋转轴的距离；壳法的被积函数是 2π×半径×高度。</p></div></div>
+<p class="review-status">UW MATH 125 主线；本章其余内容可按需查阅。</p><section class="review-lessons"><h3>从概念到解题</h3><article class="review-lesson" id="sec-6.1"><h4>§6.1 曲线之间的面积</h4><p>竖条宽 dx、高为上边界减下边界；横条高 dy、宽为右边界减左边界。先解交点，再检查每段谁在外侧或上方。</p><details class="worked-example"><summary>完整演算</summary><div><p>求 y=x 和 y=x³ 在 x=−1 到 1 之间的面积。</p><ol><li>令 x=x³，因式分解得 x(1−x²)=0，交点横坐标为 −1、0、1。</li><li>在左半区试 x=−1/2，x³=−1/8 在上；在右半区试 x=1/2，x 在上。</li><li>左右面积由对称性相等，所以 A=2∫₀¹(x−x³)dx=2(1/2−1/4)=1/2。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 直接把 x−x³ 从 −1 积到 1 会得到 0，因为符号相互抵消。</p></article><article class="review-lesson" id="sec-6.2"><h4>§6.2 截面、圆盘与垫片</h4><p>体积是截面积 A(x) 乘薄片厚度后的累积。旋转时让切片垂直于轴，圆盘面积 πR²，垫片面积 π(R²−r²)。半径是到轴的距离，外半径对应最远边界。</p><details class="worked-example"><summary>完整演算</summary><div><p>将 y=x² 与 y=1 在 0≤x≤1 围成的区域绕水平轴 y=−1 旋转。</p><ol><li>轴水平，取竖直切片，厚度 dx。</li><li>固定 x：切片上端 y=1 离轴距离 R=1−(−1)=2，下端 y=x² 离轴距离 r=x²+1。</li><li>截面积为 π[4−(x²+1)²]=π(3−2x²−x⁴)。</li><li>积分得 V=π[3x−2x³/3−x⁵/5]₀¹=32π/15。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 必须先平方两个半径再相减。在 x=1 时内外半径相等，截面积确实为零。</p></article><article class="review-lesson" id="sec-6.3"><h4>§6.3 圆柱壳的半径、高度与体积</h4><p>壳法用平行于轴的条带。绕 x=a 取竖条，半径 ∣x−a∣、高度上减下、厚度 dx；绕 y=b 取横条，半径 ∣y−b∣、高度右减左、厚度 dy。薄壳展开后体积约为周长 2πr×高度×厚度。</p><details class="worked-example"><summary>完整演算</summary><div><p>将 x=y² 与 x=2y 围成的区域绕 y=−1 旋转。</p><ol><li>令 y²=2y，得到 y=0 和 y=2。轴水平，取水平条，用 dy。</li><li>从 y 到轴 y=−1 的垂直距离为 ∣y+1∣=y+1。</li><li>取 y=1 检查左右：2y 在右，y² 在左，所以壳高度为 2y−y²。</li><li>列式 V=2π∫₀²(y+1)(2y−y²)dy=2π∫₀²(−y³+y²+2y)dy。</li><li>积分代入得 2π[−y⁴/4+y³/3+y²]₀²=16π/3。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 半径量到旋转轴，高度量的是条带本身的长度。区域跨轴时检查两侧是否扫出重叠的壳。</p></article><article class="review-lesson" id="sec-6.4"><h4>§6.4 变力做功和抽水</h4><p>力恒定时功为力乘距离；力随位置变，则对力积分。抽水时给每层算体积、重量与提升距离，然后积分。若题目给重量密度，直接乘体积得到重量。</p><details class="worked-example"><summary>完整演算</summary><div><p>水装满底面积 2 m²、高 3 m 的直壁水箱，抽到箱顶，水的重量密度取 9800 N/m³。</p><ol><li>从箱底向上量 y；水层厚 dy，体积 2dy，重量 19600dy。</li><li>越靠近箱底需要抬得越高，从 y 到 3 的距离为 3−y。</li><li>W=19600∫₀³(3−y)dy=19600[3y−y²/2]₀³=88200 J。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 箱顶水层提升距离为零。若用质量密度 kg/m³，需再乘重力加速度。</p></article><article class="review-lesson" id="sec-6.5"><h4>§6.5 平均值</h4><p>连续函数在 [a,b] 的平均值是同宽矩形要达到相同带符号面积时的高度，即积分除以 b−a。存在取到平均值的点，但求该点须另解方程。</p><details class="worked-example"><summary>完整演算</summary><div><p>计算 f(x)=x² 在 [0,2] 的平均值并找出对应点。</p><ol><li>积分为 [x³/3]₀²=8/3。</li><li>除以区间长度 2，得到平均值 4/3。</li><li>令 x²=4/3，保留区间内的根 x=2/√3。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 平均值在最小值 0 与最大值 4 之间，单位和 f 相同。</p></article></section><section class="chapter-lessons" aria-labelledby="lessons-6"><h3 id="lessons-6">本章知识点速查</h3>
+<ul>
+<li><h4>面积如何列式</h4><p>先解两条曲线的交点，再在每段选测试点判断哪条在上。竖切用 ∫(上−下) dx；横切用 ∫(右−左) dy。曲线交换上下或左右时分段。</p></li>
+<li><h4>截面、圆盘与垫片</h4><p>切片与旋转轴垂直。半径是边界到轴的垂直距离，横截面积为 π(R²−r²)；切片碰到轴且旋转后无孔时，内半径 r=0。对切片厚度方向积分。</p></li>
+<li id="shell-method"><h4>圆柱壳法：切片和半径</h4><p>壳的切片与旋转轴平行。绕竖直轴 x=a 取竖条，用 dx，半径是 |x−a|；绕水平轴 y=b 取横条，用 dy，半径是 |y−b|。例如绕 x=−1，位于 x≥0 的竖条半径为 x+1。</p></li>
+<li><h4>圆柱壳法：高度和体积</h4><p>竖条高度是同一 x 处的上边界减下边界；横条高度是同一 y 处的右边界减左边界。壳的周长为 2πr，把壳展开，薄壳体积约为 2π×半径×高度×厚度。对条带坐标的范围积分，即 V=2π∫r·h dx 或 V=2π∫r·h dy。</p></li>
+<li><h4>圆柱壳法：绕偏移轴的完整例题</h4><p>将 y=x 与 y=x² 围成的区域绕 x=−1 旋转。</p><ol><li>解 x=x² 得交点 x=0、1。</li><li>旋转轴竖直，选竖条 dx。</li><li>轴在条带左边，半径 r=x+1。</li><li>在 0&lt;x&lt;1 上，y=x 在上，高度 h=x−x²。</li><li>V=2π∫₀¹(x+1)(x−x²) dx=2π∫₀¹(x−x³) dx=π/2 立方单位。</li></ol></li>
+<li><h4>圆柱壳法：选法与验算</h4><p>先在草图上画轴和一条测试切片。轴平行切片对应壳法，轴垂直切片对应垫片法，选边界写起来更简单的一种。检查半径、高度非负；若区域跨轴，两侧的条带可能扫过同一半径和高度范围，直接相加可能重复计数。</p></li>
+<li><h4>功与平均值</h4><p>沿运动方向的力为 F(x) 时，功是 ∫F(x) dx；抽水题可把每层重量乘提升距离再积分。函数在 [a,b] 的平均值为积分除以区间长度 b−a。</p></li>
+</ul></section>
+<details class="chapter-reference"><summary>第九版小节与资料页码</summary>
+<p>第七版教材本章印刷页 421–462。</p>
+<div class="chapter-table"><table><thead><tr><th scope="col">节</th><th scope="col">第九版小节</th><th scope="col">第七版印刷页</th><th scope="col">解答册 PDF 定位页</th></tr></thead><tbody>
+<tr><th scope="row">6.1</th><td>Areas Between Curves</td><td>422</td><td>585</td></tr>
+<tr><th scope="row">6.2</th><td>Volumes</td><td>430</td><td>601</td></tr>
+<tr><th scope="row">6.3</th><td>Volumes by Cylindrical Shells</td><td>441</td><td>621</td></tr>
+<tr><th scope="row">6.4</th><td>Work</td><td>446</td><td>635</td></tr>
+<tr><th scope="row">6.5</th><td>Average Value of a Function</td><td>451</td><td>641</td></tr>
+</tbody></table></div></details>
+<a class="chapter-top" href="#contents">返回章节目录 ↑</a>
+</section><section class="chapter-card" id="ch-7" aria-labelledby="title-7">
+<header class="chapter-heading"><div class="chapter-num">07</div><div><h2 id="title-7">积分技巧</h2><p lang="en">Techniques of Integration</p></div></header>
+<section class="chapter-exercise chapter-pdf" aria-labelledby="chapter-7-review-pdf">
+  <div>
+    <h3 id="chapter-7-review-pdf">第 7 章复习笔记</h3>
+    <p>积分技巧与反常积分 · §7.1–7.5、7.7、7.8 · 13 页</p>
+  </div>
+  <div class="resource-actions">
+    <a href="resources/math125/MATH125_Ch07_Review_Notes.pdf" aria-label="查看第 7 章积分技巧与反常积分复习笔记 PDF">查看 PDF</a>
+    <a href="resources/math125/MATH125_Ch07_Review_Notes.pdf" download aria-label="下载第 7 章积分技巧与反常积分复习笔记 PDF">下载 PDF</a>
+  </div>
+</section>
+<div class="chapter-study"><div><h3>知识点</h3><p>常用方法有分部积分、三角积分、三角代换和部分分式。反常积分用极限定义。</p></div><div><h3>重点与易错点</h3><p>优先识别换元结构，再考虑其他方法；跨过奇点时必须分段，各段分别收敛。</p></div></div>
+<p class="review-status">UW MATH 125 主线；本章其余内容可按需查阅。</p><section class="review-lessons"><h3>从概念到解题</h3><article class="review-lesson" id="sec-7.1"><h4>§7.1 分部积分</h4><p>公式 ∫u dv=uv−∫v du 来自乘积求导。通常选求导后会变简单的 u，其余连同 dx 作为可积分的 dv。</p><details class="worked-example"><summary>完整演算</summary><div><p>计算 ∫₀¹ x eˣ dx。</p><ol><li>选 u=x，dv=eˣdx，所以 du=dx，v=eˣ。</li><li>定积分变成 [xeˣ]₀¹−∫₀¹ eˣdx。</li><li>边界项为 e，剩余积分为 e−1，所以答案为 1。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 易漏边界项或公式里的减号。若算不定积分，用求导核对。</p></article><article class="review-lesson" id="sec-7.2"><h4>§7.2 三角乘积积分</h4><p>sin 或 cos 有奇次幂时，可留一个因子随 dx 作 du，剩下平方用 sin²x+cos²x=1 改写。两者都是偶次时试降幂。tan、sec 的乘积可根据 sec²x 或 sec x tan x 的导数结构配对。</p><details class="worked-example"><summary>完整演算</summary><div><p>计算 ∫sin³x cos²x dx。</p><ol><li>留 sin x dx，将另外 sin²x 写为 1−cos²x。</li><li>令 u=cos x，du=−sin x dx，得到 −∫(u²−u⁴)du。</li><li>积分后换回，结果为 −cos³x/3+cos⁵x/5+C。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 如果留 sin x dx，则代换的是 cos x，负号不可漏。</p></article><article class="review-lesson" id="sec-7.3"><h4>§7.3 三角代换与还原</h4><p>根式含 a²−x² 时取 x=a sin θ；含 a²+x² 时取 x=a tan θ；含 x²−a² 时可在合适分支取 x=a sec θ。先写 dx，再化简根式，最后用三角关系回到 x。</p><details class="worked-example"><summary>完整演算</summary><div><p>计算 ∫dx/(x²+9)^(3/2)。</p><ol><li>取 x=3tan θ，−π/2&lt;θ&lt;π/2，dx=3sec²θ dθ。</li><li>x²+9=9sec²θ，所以上式变为 ∫3sec²θ/(27sec³θ)dθ=(1/9)∫cos θ dθ。</li><li>得到 (sin θ)/9+C。由 tan θ=x/3，得到 sin θ=x/√(x²+9)。</li><li>原函数为 x/[9√(x²+9)]+C。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 角度范围使 sec θ&gt;0，所以根式化简时可以去掉绝对值。</p></article><article class="review-lesson" id="sec-7.4"><h4>§7.4 部分分式</h4><p>先长除法，确保分子次数小于分母。每个线性因子设常数分子；重复因子从一次到最高次各设一项；不可约二次因子用一次式分子。</p><details class="worked-example"><summary>完整演算</summary><div><p>计算 ∫(3x+1)/[x(x+1)] dx。</p><ol><li>设等于 A/x+B/(x+1)。乘共同分母得 3x+1=A(x+1)+Bx。</li><li>比较常数得 A=1；比较一次项得 A+B=3，所以 B=2。</li><li>分项积分得到 ln∣x∣+2ln∣x+1∣+C。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 先把分式通分验证系数；原函数分别在避开 0 和 −1 的区间上使用。</p></article><article class="review-lesson" id="sec-7.5"><h4>§7.5 选积分方法</h4><p>先代数化简，再问是否有内外层导数配对。若是多项式乘指数、对数或三角函数，尝试分部；若是有理式，考虑长除法和部分分式；若有二次根式，检查三角代换。</p><details class="worked-example"><summary>完整演算</summary><div><p>比较 ∫x e^(x²)dx 和 ∫x eˣdx 的起手式。</p><ol><li>第一式里 x dx 与 x² 的导数配对，设 u=x² 则 x dx=du/2，得 ½e^(x²)+C。</li><li>第二式里 eˣ 的内层为 x，换元不能消去外面的 x。设 u=x、dv=eˣdx，得 xeˣ−eˣ+C。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 遇到乘积不要自动选分部，先检查一个因子是否是另一个因子内层的导数。</p></article><article class="review-lesson" id="sec-7.7"><h4>§7.7 梯形法和辛普森法</h4><p>先把区间等分，取节点函数值。梯形法的权重为 1,2,…,2,1，乘 Δx/2；复合辛普森法必须用偶数段，权重为 1,4,2,4,…,1，乘 Δx/3。</p><details class="worked-example"><summary>完整演算</summary><div><p>用 n=2 近似 ∫₀² x² dx。</p><ol><li>Δx=1，节点 0、1、2 的函数值为 0、1、4。</li><li>梯形法得到 (1/2)(0+2·1+4)=3。</li><li>辛普森法得到 (1/3)(0+4·1+4)=8/3。积分的准确值也是 8/3。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 在这个例子中 x² 凹向上，梯形法偏大。看清 n 是小区间数，节点有 n+1 个。</p></article><article class="review-lesson" id="sec-7.8"><h4>§7.8 反常积分与敛散</h4><p><a href="#improper-integrals-pdfs">查看或下载本节讲义与练习 PDF</a></p><p>积分上限无穷或被积函数在边界/内部无界时，先改用极限定义。内部奇点两侧分别取极限，只有两边都收敛才相加。</p><details class="worked-example"><summary>完整演算</summary><div><p>判断 ∫₀¹ 1/√x dx 与 ∫₁∞ 1/x dx。</p><ol><li>第一题令下限 a&gt;0，算 [2√x]ₐ¹=2−2√a。a→0⁺ 得 2，所以收敛。</li><li>第二题令上限 b 有限，算 [ln x]₁ᵇ=ln b。b→∞ 时无界，所以发散。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 区间有限也可能反常。在奇点两侧分别判敛散，不能靠正负抵消。</p></article></section><section class="chapter-lessons" aria-labelledby="lessons-7"><h3 id="lessons-7">本章知识点速查</h3>
+<ul>
+<li><h4>分部积分</h4><p>把乘积的一部分设为 u，另一部分连同 dx 设为 dv。用 ∫u dv=uv−∫v du；选 u 时优先考虑求导后更简单的项，并确认 dv 可积分。</p></li>
+<li><h4>三角积分</h4><p>对 sinᵐx cosⁿx，若有奇次幂，留一因子作 du，再用 sin²x+cos²x=1 化简；两者都是偶次幂时可尝试降幂公式。</p></li>
+<li><h4>三角代换</h4><p>看到 √(a²−x²) 可试 x=a sin θ；√(a²+x²) 可试 x=a tan θ；√(x²−a²) 可试 x=a sec θ。选择适当的角度范围，并把 dx 与根式都代换。</p></li>
+<li><h4>部分分式</h4><p>先确保分子次数低于分母，否则先长除法。把分母因式分解，为每个重复线性因子的各次幂分别设分式，再通分求系数。</p></li>
+<li><h4>积分策略与近似</h4><p>先检查基本公式和换元，再看结构是否适合分部、代换或部分分式。无法方便求原函数时可用梯形法或辛普森法；复合辛普森法要求等分数为偶数。</p></li>
+<li><h4>反常积分</h4><p>把无穷端点换成变量再取极限。若区间内部有奇点，则在该点分两段并分别取极限；两段都收敛时才相加。∫₁∞ x⁻ᵖ dx 在 p&gt;1 时收敛。</p></li>
+</ul></section>
+<details class="chapter-reference"><summary>第九版小节与资料页码</summary>
+<p>第七版教材本章印刷页 463–536。</p>
+<div class="chapter-table"><table><thead><tr><th scope="col">节</th><th scope="col">第九版小节</th><th scope="col">第七版印刷页</th><th scope="col">解答册 PDF 定位页</th></tr></thead><tbody>
+<tr><th scope="row">7.1</th><td>Integration by Parts</td><td>464</td><td>665</td></tr>
+<tr><th scope="row">7.2</th><td>Trigonometric Integrals</td><td>471</td><td>679</td></tr>
+<tr><th scope="row">7.3</th><td>Trigonometric Substitution</td><td>478</td><td>690</td></tr>
+<tr><th scope="row">7.4</th><td>Integration of Rational Functions by Partial Fractions</td><td>484</td><td>702</td></tr>
+<tr><th scope="row">7.5</th><td>Strategy for Integration</td><td>494</td><td>721</td></tr>
+<tr><th scope="row">7.6</th><td>Integration Using Tables and Technology</td><td>500</td><td>737</td></tr>
+<tr><th scope="row">7.7</th><td>Approximate Integration</td><td>506</td><td>747</td></tr>
+<tr><th scope="row">7.8</th><td>Improper Integrals</td><td>519</td><td>762</td></tr>
+</tbody></table></div></details>
+<a class="chapter-top" href="#contents">返回章节目录 ↑</a>
+</section><section class="chapter-card" id="ch-8" aria-labelledby="title-8">
+<header class="chapter-heading"><div class="chapter-num">08</div><div><h2 id="title-8">积分的进一步应用</h2><p lang="en">Further Applications of Integration</p></div></header>
+<section class="chapter-exercise chapter-pdf" aria-labelledby="chapter-8-review-pdf">
+  <div>
+    <h3 id="chapter-8-review-pdf">第 8 章复习笔记</h3>
+    <p>弧长与质心 · §8.1、8.3 · 5 页</p>
+  </div>
+  <div class="resource-actions">
+    <a href="resources/math125/MATH125_Ch08_Review_Notes.pdf" aria-label="查看第 8 章弧长与质心复习笔记 PDF">查看 PDF</a>
+    <a href="resources/math125/MATH125_Ch08_Review_Notes.pdf" download aria-label="下载第 8 章弧长与质心复习笔记 PDF">下载 PDF</a>
+  </div>
+</section>
+<div class="chapter-study"><div><h3>知识点</h3><p>弧长积累微小线段，旋转曲面面积积累圆周长乘弧长元。密度积分可给出质量或概率。</p></div><div><h3>重点与易错点</h3><p>区分曲面面积公式中的弧长元与体积公式中的 dx；概率密度须非负且总积分为 1。</p></div></div>
+<p class="review-status">UW MATH 125 主线；本章其余内容可按需查阅。</p><section class="review-lessons"><h3>从概念到解题</h3><article class="review-lesson" id="sec-8.1"><h4>§8.1 弧长</h4><p>相邻两点的小位移长度近似 √((dx)²+(dy)²)。写成 √(1+(dy/dx)²)dx，累加后得到弧长。积分边界是曲线段的横坐标范围。</p><details class="worked-example"><summary>完整演算</summary><div><p>求 y=(2/3)x^(3/2) 在 0≤x≤3 的弧长。</p><ol><li>求导得到 y′=√x，平方为 x。</li><li>弧长积分为 ∫₀³√(1+x)dx。</li><li>令 u=1+x，界为 1、4；得 [(2/3)u^(3/2)]₁⁴=(2/3)(8−1)=14/3。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 弧长至少等于横向跨度 3；根号内的 1 不能省。</p></article><article class="review-lesson" id="sec-8.3"><h4>§8.3 质心与一阶矩</h4><p>质心是以质量为权重的位置平均值。对均匀平面薄片，先求面积，竖条面积为 (上−下)dx，它的横坐标为 x，纵坐标为 (上+下)/2。分别累加坐标乘条带面积，再除以总面积。</p><details class="worked-example"><summary>完整演算</summary><div><p>求 0≤x≤2、0≤y≤x 所围均匀三角形的质心。</p><ol><li>面积 A=∫₀² x dx=2。</li><li>关于 y 轴的矩为 ∫₀² x·x dx=8/3，所以横坐标为 4/3。</li><li>竖条中心的 y 坐标为 x/2，关于 x 轴的矩为 ∫₀²(x/2)·x dx=4/3，所以纵坐标为 2/3。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 关于哪个轴取矩，就乘到该轴的垂直坐标。也可用三个顶点坐标平均验证。</p></article></section><section class="chapter-lessons" aria-labelledby="lessons-8"><h3 id="lessons-8">本章知识点速查</h3>
+<ul>
+<li><h4>计算弧长</h4><p>曲线 y=f(x) 的微段长度是 √(1+[f′(x)]²) dx。先求导、平方并简化，再对横坐标范围积分。也可根据给定形式改用 y 作变量。</p></li>
+<li><h4>旋转曲面面积</h4><p>取小弧段绕轴旋转，曲面面积元为 2πr ds。r 是弧段到旋转轴的距离，ds 是弧长元。绕 x 轴时 r=|y|；若绕 y=b，则 r=|y−b|。</p></li>
+<li><h4>静水压力与质心</h4><p>水平水层上的压强为重量密度乘深度，薄条受力等于压强乘面积。找质心时用相对于坐标轴的一阶矩除以质量；对称性可先确定部分坐标。</p></li>
+<li><h4>经济、生物与概率</h4><p>先认清积分量的单位。边际量的积分给总量变化；概率密度须非负且总积分为 1，某区间的概率是密度在该区间的积分。</p></li>
+</ul></section>
+<details class="chapter-reference"><summary>第九版小节与资料页码</summary>
+<p>第七版教材本章印刷页 537–578。</p>
+<div class="chapter-table"><table><thead><tr><th scope="col">节</th><th scope="col">第九版小节</th><th scope="col">第七版印刷页</th><th scope="col">解答册 PDF 定位页</th></tr></thead><tbody>
+<tr><th scope="row">8.1</th><td>Arc Length</td><td>538</td><td>801</td></tr>
+<tr><th scope="row">8.2</th><td>Area of a Surface of Revolution</td><td>545</td><td>811</td></tr>
+<tr><th scope="row">8.3</th><td>Applications to Physics and Engineering</td><td>552</td><td>823</td></tr>
+<tr><th scope="row">8.4</th><td>Applications to Economics and Biology</td><td>563</td><td>838</td></tr>
+<tr><th scope="row">8.5</th><td>Probability</td><td>568</td><td>841</td></tr>
+</tbody></table></div></details>
+<a class="chapter-top" href="#contents">返回章节目录 ↑</a>
+</section><section class="chapter-card" id="ch-9" aria-labelledby="title-9">
+<header class="chapter-heading"><div class="chapter-num">09</div><div><h2 id="title-9">微分方程</h2><p lang="en">Differential Equations</p></div></header>
+<section class="chapter-exercise chapter-pdf" aria-labelledby="chapter-9-review-pdf">
+  <div>
+    <h3 id="chapter-9-review-pdf">第 9 章复习笔记</h3>
+    <p>微分方程 · §9.1、9.3、9.4（选讲） · 7 页</p>
+  </div>
+  <div class="resource-actions">
+    <a href="resources/math125/MATH125_Ch09_Review_Notes.pdf" aria-label="查看第 9 章微分方程复习笔记 PDF">查看 PDF</a>
+    <a href="resources/math125/MATH125_Ch09_Review_Notes.pdf" download aria-label="下载第 9 章微分方程复习笔记 PDF">下载 PDF</a>
+  </div>
+</section>
+<div class="chapter-study"><div><h3>知识点</h3><p>方向场显示局部斜率；欧拉法逐步用切线估算。可分离方程和一阶线性方程各有对应方法。</p></div><div><h3>重点与易错点</h3><p>分离变量除以含 y 的表达式之前先检查平衡解；积分常数由初值决定。</p></div></div>
+<p class="review-status">UW MATH 125 主线；本章其余内容可按需查阅。</p><section class="review-lessons"><h3>从概念到解题</h3><article class="review-lesson" id="sec-9.1"><h4>§9.1 识别微分方程与初值</h4><p>微分方程含未知函数的导数；阶数取决于出现的最高阶导数。验证解时先算导数，再把函数与导数一起代入原方程，最后检查初值。</p><details class="worked-example"><summary>完整演算</summary><div><p>验证 y=2e^(−t)+3 是否满足 y′=3−y 且 y(0)=5。</p><ol><li>求 y′=−2e^(−t)。</li><li>右侧 3−y=3−(2e^(−t)+3)=−2e^(−t)，等于左侧。</li><li>t=0 时 y=2+3=5，因此也满足初值。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 常值解可令 y′=0，解右侧等于零。此例常值解为 y=3。</p></article><article class="review-lesson" id="sec-9.3"><h4>§9.3 分离变量与初值</h4><p>形如 y′=g(t)h(y) 时，可把 y 的因子和 dy 放一边，t 的因子和 dt 放另一边。若除以 h(y)，先单独处理 h(y)=0 的平衡解。</p><details class="worked-example"><summary>完整演算</summary><div><p>解 y′=ty，y(0)=2。</p><ol><li>y=0 是常值解，但不符合初值。对 y≠0 分离：dy/y=t dt。</li><li>两边积分，得 ln∣y∣=t²/2+C。</li><li>指数化后 y=Ae^(t²/2)，A 可正可负。代 y(0)=2 得 A=2。</li><li>最终解 y=2e^(t²/2)。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 对答案求导得到 ty，同时验证 t=0 时等于 2。</p></article><article class="review-lesson" id="sec-9.4"><h4>§9.4 应用模型：混合与承载量</h4><p>混合题写盐量变化率＝流入浓度×流入速率−罐内浓度×流出速率。罐内浓度必须用当前盐量除以当前体积。种群受资源限制时，用 P′=kP(1−P/K)，其中 K 是承载量。</p><details class="worked-example"><summary>完整演算</summary><div><p>100 L 罐中初有 20 kg 盐，以 5 L/min 注入清水，同时等速流出。求剩余 10 kg 所需时间。</p><ol><li>进出流量相同，体积恒为 100 L。清水流入带来的盐为零，流出的盐率为 (S/100)·5=S/20。</li><li>模型 S′=−S/20，S(0)=20，可分离为 dS/S=−dt/20。</li><li>积分并代初值得 S(t)=20e^(−t/20)。</li><li>令 S=10，得 e^(−t/20)=1/2，取对数得到 t=20 ln 2 分钟。</li></ol></div></details><p class="review-check"><strong>检查与易错点</strong> 单位要匹配：kg/L 乘 L/min 得 kg/min。若进出流量不等，体积会随时间变化。</p></article></section><section class="chapter-lessons" aria-labelledby="lessons-9"><h3 id="lessons-9">本章知识点速查</h3>
+<ul>
+<li><h4>建模与方向场</h4><p>把变化率写成 y′=f(t,y)，初值给定轨迹起点。方向场中每个点的小线段斜率是 f(t,y)；先找平衡解，再观察上下两侧的走向。</p></li>
+<li><h4>欧拉法</h4><p>从 (tₙ,yₙ) 算斜率 f(tₙ,yₙ)，再更新 yₙ₊₁=yₙ+h·f(tₙ,yₙ)，tₙ₊₁=tₙ+h。每一步用最新的点重新计算斜率。</p></li>
+<li><h4>可分离方程</h4><p>将 y 的因子移到 dy 一侧、t 的因子移到 dt 一侧再积分。若除以 g(y)，先单独检查 g(y)=0 对应的常值解；最后用初值确定常数。</p></li>
+<li><h4>一阶线性方程</h4><p>改写为 y′+p(t)y=q(t)，选积分因子 μ=e^(∫p(t)dt)。乘 μ 后左侧是 (μy)′，两边积分，再除以 μ。</p></li>
+<li><h4>种群模型与捕食关系</h4><p>指数增长假设单位个体增长率固定；逻辑斯蒂模型用 1−y/K 随种群接近承载量 K 而降低净增长。捕食模型需同时跟踪两个相互影响的种群。</p></li>
+</ul></section>
+<details class="chapter-reference"><summary>第九版小节与资料页码</summary>
+<p>第七版教材本章印刷页 579–634。</p>
+<div class="chapter-table"><table><thead><tr><th scope="col">节</th><th scope="col">第九版小节</th><th scope="col">第七版印刷页</th><th scope="col">解答册 PDF 定位页</th></tr></thead><tbody>
+<tr><th scope="row">9.1</th><td>Modeling with Differential Equations</td><td>580</td><td>863</td></tr>
+<tr><th scope="row">9.2</th><td>Direction Fields and Euler’s Method</td><td>585</td><td>868</td></tr>
+<tr><th scope="row">9.3</th><td>Separable Equations</td><td>594</td><td>875</td></tr>
+<tr><th scope="row">9.4</th><td>Models for Population Growth</td><td>605</td><td>889</td></tr>
+<tr><th scope="row">9.5</th><td>Linear Equations</td><td>616</td><td>899</td></tr>
+<tr><th scope="row">9.6</th><td>Predator-Prey Systems</td><td>622</td><td>909</td></tr>
+</tbody></table></div></details>
+<a class="chapter-top" href="#contents">返回章节目录 ↑</a>
+</section><section class="chapter-card" id="ch-10" aria-labelledby="title-10">
+<header class="chapter-heading"><div class="chapter-num">10</div><div><h2 id="title-10">参数方程与极坐标</h2><p lang="en">Parametric Equations and Polar Coordinates</p></div></header>
+<div class="chapter-study"><div><h3>知识点</h3><p>参数曲线给出 x(t)、y(t) 与运动方向；极坐标使用 x=r cos θ、y=r sin θ。</p></div><div><h3>重点与易错点</h3><p>计算 dy/dx 时检查 dx/dt；极坐标面积 ½∫r² dθ 要检查区间是否重复描绘。</p></div></div>
+<p class="review-status">Stewart 全书拓展，超出 UW MATH 125 秋季周纲。</p><section class="review-lessons"><h3>从概念到解题</h3><article class="review-lesson"><h4>从一个参数算斜率与切线</h4><p>先算切点，再求两个坐标对参数的导数，最后用斜率写切线方程。</p><h5>演算示范</h5><p>设 x=t²+1、y=t²+t，在 t=1 时切点为 (2,2)。x′=2t=2，y′=2t+1=3，所以斜率为 3/2，切线为 y−2=(3/2)(x−2)。</p></article></section><section class="chapter-lessons" aria-labelledby="lessons-10"><h3 id="lessons-10">本章知识点速查</h3>
+<ul>
+<li><h4>参数曲线的方向</h4><p>用几个递增的参数值算出 (x,y)，按顺序标箭头。同一几何曲线可有不同走向；消去参数后还要保留坐标范围与原来的走向。</p></li>
+<li><h4>斜率和弧长</h4><p>当 x′(t)≠0 时，dy/dx=y′(t)/x′(t)。若分母为零，单独检查竖直切线或奇点。弧长对 √((x′)²+(y′)²) 关于 t 积分。</p></li>
+<li><h4>极坐标与对称</h4><p>x=r cos θ、y=r sin θ。r&lt;0 时沿 θ 的反方向量取 |r|。画图时可先测试 r=0、极值和对称性，再确定完整描绘所需的区间。</p></li>
+<li><h4>极坐标面积</h4><p>扇形面积元约为 ½r² dθ。两条曲线之间用 ½∫(r外²−r内²)dθ，先验证它们在同一射线上的内外关系，并避免重复描图。</p></li>
+<li><h4>圆锥曲线</h4><p>先确定焦点、准线及离心率 e。用点到焦点的距离与点到准线的距离比来分类：0&lt;e&lt;1 为椭圆、e=1 为抛物线、e&gt;1 为双曲线。</p></li>
+</ul></section>
+<details class="chapter-reference"><summary>第九版小节与资料页码</summary>
+<p>第七版教材本章印刷页 635–688。</p>
+<div class="chapter-table"><table><thead><tr><th scope="col">节</th><th scope="col">第九版小节</th><th scope="col">第七版印刷页</th><th scope="col">解答册 PDF 定位页</th></tr></thead><tbody>
+<tr><th scope="row">10.1</th><td>Curves Defined by Parametric Equations</td><td>636</td><td>927</td></tr>
+<tr><th scope="row">10.2</th><td>Calculus with Parametric Curves</td><td>645</td><td>947</td></tr>
+<tr><th scope="row">10.3</th><td>Polar Coordinates</td><td>654</td><td>964</td></tr>
+<tr><th scope="row">10.4</th><td>Calculus in Polar Coordinates</td><td>665</td><td>980</td></tr>
+<tr><th scope="row">10.5</th><td>Conic Sections</td><td>670</td><td>997</td></tr>
+<tr><th scope="row">10.6</th><td>Conic Sections in Polar Coordinates</td><td>678</td><td>1009</td></tr>
+</tbody></table></div></details>
+<a class="chapter-top" href="#contents">返回章节目录 ↑</a>
+</section><section class="chapter-card" id="ch-11" aria-labelledby="title-11">
+<header class="chapter-heading"><div class="chapter-num">11</div><div><h2 id="title-11">数列、级数与幂级数</h2><p lang="en">Sequences, Series, and Power Series</p></div></header>
+<div class="chapter-study"><div><h3>知识点</h3><p>区分项的极限与部分和的极限；比较、交错、比值和根值判别法适用于不同结构。</p></div><div><h3>重点与易错点</h3><p>幂级数先求收敛半径，再分别检验两个端点；比值极限等于 1 时结论不定。</p></div></div>
+<p class="review-status">Stewart 全书拓展，超出 UW MATH 125 秋季周纲。</p><section class="review-lessons"><h3>从概念到解题</h3><article class="review-lesson"><h4>逐项检查收敛区间</h4><p>比值判别给出开区间，端点要回到原级数单独测试。</p><h5>演算示范</h5><p>考虑从 n=1 起的 Σ(x−2)ⁿ/(n·3ⁿ)。相邻项的绝对比为 |x−2|n/[3(n+1)]，极限为 |x−2|/3。小于 1 给 −1&lt;x&lt;5；x=−1 时成为 Σ(−1)ⁿ/n，交错收敛；x=5 时成为调和级数，发散。区间为 [−1,5)。</p></article></section><section class="chapter-lessons" aria-labelledby="lessons-11"><h3 id="lessons-11">本章知识点速查</h3>
+<ul>
+<li><h4>数列与级数</h4><p>数列检查 aₙ 的趋势，级数检查部分和。若 aₙ 不趋于零，则级数发散；趋于零仍要继续判别，例如调和级数发散。</p></li>
+<li><h4>常用收敛判别</h4><p>几何级数看公比绝对值是否小于 1；p 级数看 p 是否大于 1。积分判别要求对应函数最终正、连续且递减；比较判别先选已知敛散的正项级数。</p></li>
+<li><h4>交错与绝对收敛</h4><p>先尝试判断绝对值级数；若它收敛，则原级数绝对收敛。若绝对值级数发散，交错项的绝对值最终递减并趋零时仍可条件收敛。</p></li>
+<li><h4>比值、根值与幂级数</h4><p>阶乘题常用比值法，形如整体 n 次幂可试根值法。极限小于 1 时绝对收敛，大于 1 时发散，等于 1 时另找方法。幂级数的两个端点分别代入检查。</p></li>
+<li><h4>泰勒级数与误差</h4><p>取中心 a，用 f⁽ⁿ⁾(a)/n! 作 (x−a)ⁿ 的系数。有限项给泰勒多项式；使用无限展开时还要确认收敛到 f。用余项或适用的交错级数误差界估算精度。</p></li>
+</ul></section>
+<details class="chapter-reference"><summary>第九版小节与资料页码</summary>
+<p>第七版教材本章印刷页 689–784。</p>
+<div class="chapter-table"><table><thead><tr><th scope="col">节</th><th scope="col">第九版小节</th><th scope="col">第七版印刷页</th><th scope="col">解答册 PDF 定位页</th></tr></thead><tbody>
+<tr><th scope="row">11.1</th><td>Sequences</td><td>690</td><td>—</td></tr>
+<tr><th scope="row">11.2</th><td>Series</td><td>703</td><td>—</td></tr>
+<tr><th scope="row">11.3</th><td>The Integral Test and Estimates of Sums</td><td>714</td><td>—</td></tr>
+<tr><th scope="row">11.4</th><td>The Comparison Tests</td><td>722</td><td>—</td></tr>
+<tr><th scope="row">11.5</th><td>Alternating Series and Absolute Convergence</td><td>727、732</td><td>—</td></tr>
+<tr><th scope="row">11.6</th><td>The Ratio and Root Tests</td><td>734</td><td>—</td></tr>
+<tr><th scope="row">11.7</th><td>Strategy for Testing Series</td><td>739</td><td>—</td></tr>
+<tr><th scope="row">11.8</th><td>Power Series</td><td>741</td><td>—</td></tr>
+<tr><th scope="row">11.9</th><td>Representations of Functions as Power Series</td><td>746</td><td>—</td></tr>
+<tr><th scope="row">11.10</th><td>Taylor and Maclaurin Series</td><td>753</td><td>—</td></tr>
+<tr><th scope="row">11.11</th><td>Applications of Taylor Polynomials</td><td>768</td><td>—</td></tr>
+</tbody></table></div></details>
+<a class="chapter-top" href="#contents">返回章节目录 ↑</a>
+</section><section class="chapter-card" id="ch-12" aria-labelledby="title-12">
+<header class="chapter-heading"><div class="chapter-num">12</div><div><h2 id="title-12">向量与空间几何</h2><p lang="en">Vectors and the Geometry of Space</p></div></header>
+<div class="chapter-study"><div><h3>知识点</h3><p>点积度量投影与夹角，叉积给出垂直方向和面积；平面可由一点和法向量确定。</p></div><div><h3>重点与易错点</h3><p>叉积有方向，换顺序会变号；直线用方向向量，平面用法向量。</p></div></div>
+<p class="review-status">Stewart 全书拓展，超出 UW MATH 125 秋季周纲。</p><section class="review-lessons"><h3>从概念到解题</h3><article class="review-lesson"><h4>用三个点确定平面</h4><p>从同一点出发构造两条位移，叉积给法向量，再写点法方程。</p><h5>演算示范</h5><p>A=(0,0,1)、B=(1,0,1)、C=(0,1,2)。AB=(1,0,0)，AC=(0,1,1)，叉积为 (0,−1,1)。代点 A 得 −y+(z−1)=0。将 B、C 代入可核对两点也在平面上。</p></article></section><section class="chapter-lessons" aria-labelledby="lessons-12"><h3 id="lessons-12">本章知识点速查</h3>
+<ul>
+<li><h4>从点到向量</h4><p>由 A 指向 B 的位移是 B−A。长度为各分量平方和的平方根；非零向量除以长度即可得到同向单位向量。</p></li>
+<li><h4>点积和投影</h4><p>对应分量相乘再相加得到点积。夹角用 cos θ=(u·v)/(‖u‖‖v‖)；投影到 v 的向量为 [(u·v)/(v·v)]v。</p></li>
+<li><h4>叉积与面积</h4><p>结果垂直于两个向量，方向由右手定则决定。模长是平行四边形面积，三角形面积取一半；交换顺序后方向反转。</p></li>
+<li><h4>直线和平面</h4><p>两点之差可作直线方向向量，参数式为 P+tv。平面的点法式为 n·(X−P)=0；若给出平面上三点，可对两条不平行位移取叉积找法向量。</p></li>
+<li><h4>识别空间曲面</h4><p>令一个变量为常数，观察截痕。若方程缺一个变量，多数常见例子可沿该坐标方向平移生成柱面；例如 x²+y²=1 沿 z 轴延伸。</p></li>
+</ul></section>
+<details class="chapter-reference"><summary>第九版小节与资料页码</summary>
+<p>第七版教材本章印刷页 785–838。</p>
+<div class="chapter-table"><table><thead><tr><th scope="col">节</th><th scope="col">第九版小节</th><th scope="col">第七版印刷页</th><th scope="col">解答册 PDF 定位页</th></tr></thead><tbody>
+<tr><th scope="row">12.1</th><td>Three-Dimensional Coordinate Systems</td><td>786</td><td>1031</td></tr>
+<tr><th scope="row">12.2</th><td>Vectors</td><td>791</td><td>1039</td></tr>
+<tr><th scope="row">12.3</th><td>The Dot Product</td><td>800</td><td>1049</td></tr>
+<tr><th scope="row">12.4</th><td>The Cross Product</td><td>808</td><td>1059</td></tr>
+<tr><th scope="row">12.5</th><td>Equations of Lines and Planes</td><td>816</td><td>1072</td></tr>
+<tr><th scope="row">12.6</th><td>Cylinders and Quadric Surfaces</td><td>827</td><td>1087</td></tr>
+</tbody></table></div></details>
+<a class="chapter-top" href="#contents">返回章节目录 ↑</a>
+</section><section class="chapter-card" id="ch-13" aria-labelledby="title-13">
+<header class="chapter-heading"><div class="chapter-num">13</div><div><h2 id="title-13">向量函数</h2><p lang="en">Vector Functions</p></div></header>
+<div class="chapter-study"><div><h3>知识点</h3><p>速度是位置向量的导数，速率是速度向量的模；弧长是速率的积分。</p></div><div><h3>重点与易错点</h3><p>区分速度与速率；曲率公式 ‖r′×r″‖/‖r′‖³ 要求 r′ 非零。</p></div></div>
+<p class="review-status">Stewart 全书拓展，超出 UW MATH 125 秋季周纲。</p><section class="review-lessons"><h3>从概念到解题</h3><article class="review-lesson"><h4>用速率求空间曲线的路程</h4><p>先对位置各分量求导，再取长度，最后对时间积分。</p><h5>演算示范</h5><p>设 r(t)=(3cos t,3sin t,4t)，0≤t≤2。速度为 (−3sin t,3cos t,4)。利用 sin²t+cos²t=1，速率为 √(9+16)=5。路程是 ∫₀² 5dt=10。</p></article></section><section class="chapter-lessons" aria-labelledby="lessons-13"><h3 id="lessons-13">本章知识点速查</h3>
+<ul>
+<li><h4>空间曲线</h4><p>把三个坐标看成同一参数的函数。在 t 的每个取值处先求三维坐标，再判断轨迹和走向；投影到坐标平面可帮助画图。</p></li>
+<li><h4>向量求导和积分</h4><p>对各分量分别运算。若速度已知，位移变化是速度的向量积分；求行进距离则先取速度的模，再积分。</p></li>
+<li><h4>弧长与单位切向量</h4><p>弧长是 ∫‖r′(t)‖dt；当速度非零时，用 T=r′/‖r′‖ 得运动方向。弧长随参数的变化率就是速率。</p></li>
+<li><h4>曲率与运动</h4><p>曲率 κ=‖r′×r″‖/‖r′‖³，衡量单位弧长上方向的变化。加速度是速度的导数；切向分量改变速率，法向分量改变方向。</p></li>
+</ul></section>
+<details class="chapter-reference"><summary>第九版小节与资料页码</summary>
+<p>第七版教材本章印刷页 839–876。</p>
+<div class="chapter-table"><table><thead><tr><th scope="col">节</th><th scope="col">第九版小节</th><th scope="col">第七版印刷页</th><th scope="col">解答册 PDF 定位页</th></tr></thead><tbody>
+<tr><th scope="row">13.1</th><td>Vector Functions and Space Curves</td><td>840</td><td>1111</td></tr>
+<tr><th scope="row">13.2</th><td>Derivatives and Integrals of Vector Functions</td><td>847</td><td>1125</td></tr>
+<tr><th scope="row">13.3</th><td>Arc Length and Curvature</td><td>853</td><td>1135</td></tr>
+<tr><th scope="row">13.4</th><td>Motion in Space: Velocity and Acceleration</td><td>862</td><td>1155</td></tr>
+</tbody></table></div></details>
+<a class="chapter-top" href="#contents">返回章节目录 ↑</a>
+</section><section class="chapter-card" id="ch-14" aria-labelledby="title-14">
+<header class="chapter-heading"><div class="chapter-num">14</div><div><h2 id="title-14">偏导数</h2><p lang="en">Partial Derivatives</p></div></header>
+<div class="chapter-study"><div><h3>知识点</h3><p>偏导数固定其他自变量；梯度给出最快增长方向；切平面是二元函数的线性化。</p></div><div><h3>重点与易错点</h3><p>方向导数使用单位向量；约束极值应检查边界、奇点和约束梯度为零的点。</p></div></div>
+<p class="review-status">Stewart 全书拓展，超出 UW MATH 125 秋季周纲。</p><section class="review-lessons"><h3>从概念到解题</h3><article class="review-lesson"><h4>求切平面</h4><p>在给定点求函数值及两个偏导数，分别描述沿 x、y 方向的斜率。</p><h5>演算示范</h5><p>设 z=x²+xy，在 (1,2) 的高度为 3。固定 y 求得 fₓ=2x+y，在该点为 4；固定 x 求得 fᵧ=x，在该点为 1。代入切平面式得 z=3+4(x−1)+(y−2)。代回 (1,2) 得 z=3。</p></article></section><section class="chapter-lessons" aria-labelledby="lessons-14"><h3 id="lessons-14">本章知识点速查</h3>
+<ul>
+<li><h4>定义域、等值线与连续</h4><p>找所有能同时满足根式、分母和对数约束的 (x,y)。令 f(x,y)=c 可画等值线；不同路径得到不同极限即可否定极限存在，相同路径结果只能提供线索。</p></li>
+<li><h4>偏导数和切平面</h4><p>求 fₓ 时把 y 固定，求 fᵧ 时把 x 固定。切平面用 z=f(a,b)+fₓ(a,b)(x−a)+fᵧ(a,b)(y−b)，在点附近提供线性近似。</p></li>
+<li><h4>链式法则与梯度</h4><p>若 x、y 都依赖 t，则 dz/dt=fₓx′+fᵧy′。方向导数为 ∇f·u，先把方向向量归一化；梯度非零时它指向最快上升方向。</p></li>
+<li><h4>无约束极值</h4><p>先解 ∇f=0 并检查导数不存在的点。二阶判别用 D=fₓₓfᵧᵧ−(fₓᵧ)²；D&lt;0 为鞍点，D&gt;0 时再看 fₓₓ 正负，D=0 需用其他方法。</p></li>
+<li><h4>约束极值</h4><p>对 g(x,y)=c 的光滑约束，可解 ∇f=λ∇g 和约束方程。比较所有候选值；若有端点、角点或 ∇g=0 的点，需单独检查。</p></li>
+</ul></section>
+<details class="chapter-reference"><summary>第九版小节与资料页码</summary>
+<p>第七版教材本章印刷页 877–972。</p>
+<div class="chapter-table"><table><thead><tr><th scope="col">节</th><th scope="col">第九版小节</th><th scope="col">第七版印刷页</th><th scope="col">解答册 PDF 定位页</th></tr></thead><tbody>
+<tr><th scope="row">14.1</th><td>Functions of Several Variables</td><td>878</td><td>—</td></tr>
+<tr><th scope="row">14.2</th><td>Limits and Continuity</td><td>892</td><td>—</td></tr>
+<tr><th scope="row">14.3</th><td>Partial Derivatives</td><td>900</td><td>—</td></tr>
+<tr><th scope="row">14.4</th><td>Tangent Planes and Linear Approximations</td><td>915</td><td>—</td></tr>
+<tr><th scope="row">14.5</th><td>The Chain Rule</td><td>924</td><td>—</td></tr>
+<tr><th scope="row">14.6</th><td>Directional Derivatives and the Gradient Vector</td><td>933</td><td>—</td></tr>
+<tr><th scope="row">14.7</th><td>Maximum and Minimum Values</td><td>946</td><td>—</td></tr>
+<tr><th scope="row">14.8</th><td>Lagrange Multipliers</td><td>957</td><td>—</td></tr>
+</tbody></table></div></details>
+<a class="chapter-top" href="#contents">返回章节目录 ↑</a>
+</section><section class="chapter-card" id="ch-15" aria-labelledby="title-15">
+<header class="chapter-heading"><div class="chapter-num">15</div><div><h2 id="title-15">多重积分</h2><p lang="en">Multiple Integrals</p></div></header>
+<div class="chapter-study"><div><h3>知识点</h3><p>先画积分区域再定积分次序；极坐标、柱坐标和球坐标各有体积或面积因子。</p></div><div><h3>重点与易错点</h3><p>变量替换带上雅可比行列式的绝对值；调换积分次序时重写整个区域。</p></div></div>
+<p class="review-status">Stewart 全书拓展，超出 UW MATH 125 秋季周纲。</p><section class="review-lessons"><h3>从概念到解题</h3><article class="review-lesson"><h4>把区域写成二重积分</h4><p>内层先走完一条线段；外层移动整条线段覆盖全区域。</p><h5>演算示范</h5><p>区域由 x=0、y=0、x+y=2 围成。固定 x∈[0,2] 后 y 从 0 到 2−x，所以区域面积是 ∫₀²[∫₀^(2−x)1 dy]dx。内层得到 2−x，外层算得 2，与直角三角形底 2、高 2 的面积一致。</p></article></section><section class="chapter-lessons" aria-labelledby="lessons-15"><h3 id="lessons-15">本章知识点速查</h3>
+<ul>
+<li><h4>二重积分先画区域</h4><p>选 dy dx 时，固定 x，沿竖线找 y 的下、上界；x 的范围取区域在横轴的投影。换次序时重新从横线读边界，必要时按边界变化拆分区域。</p></li>
+<li><h4>极坐标和雅可比</h4><p>若区域包含圆或扇形，改写 x、y 并把 dA 换成 r dr dθ。一般变量代换还要重写区域，并乘雅可比行列式的绝对值。</p></li>
+<li><h4>二重积分的应用与曲面面积</h4><p>对密度积分得到质量；把密度乘坐标积分得到一阶矩。图形 z=f(x,y) 的曲面面积需要对 √(1+fₓ²+fᵧ²) 在投影区域积分。</p></li>
+<li><h4>三重积分的上下界</h4><p>例如先对 z 积分，固定 (x,y)，从下表面走到上表面，再对 xy 投影积分。算体积时被积函数为 1，算质量时为密度。</p></li>
+<li><h4>柱坐标和球坐标</h4><p>轴对称常用柱坐标，dV=r dr dθ dz；球形常用球坐标，dV=ρ² sin φ dρ dφ dθ，其中 φ 从正 z 轴量。先写出曲面的坐标方程再定积分范围。</p></li>
+</ul></section>
+<details class="chapter-reference"><summary>第九版小节与资料页码</summary>
+<p>第七版教材本章印刷页 973–1054。</p>
+<div class="chapter-table"><table><thead><tr><th scope="col">节</th><th scope="col">第九版小节</th><th scope="col">第七版印刷页</th><th scope="col">解答册 PDF 定位页</th></tr></thead><tbody>
+<tr><th scope="row">15.1</th><td>Double Integrals over Rectangles</td><td>974、982</td><td>—</td></tr>
+<tr><th scope="row">15.2</th><td>Double Integrals over General Regions</td><td>988</td><td>—</td></tr>
+<tr><th scope="row">15.3</th><td>Double Integrals in Polar Coordinates</td><td>997</td><td>—</td></tr>
+<tr><th scope="row">15.4</th><td>Applications of Double Integrals</td><td>1003</td><td>—</td></tr>
+<tr><th scope="row">15.5</th><td>Surface Area</td><td>1013</td><td>—</td></tr>
+<tr><th scope="row">15.6</th><td>Triple Integrals</td><td>1017</td><td>—</td></tr>
+<tr><th scope="row">15.7</th><td>Triple Integrals in Cylindrical Coordinates</td><td>1027</td><td>—</td></tr>
+<tr><th scope="row">15.8</th><td>Triple Integrals in Spherical Coordinates</td><td>1033</td><td>—</td></tr>
+<tr><th scope="row">15.9</th><td>Change of Variables in Multiple Integrals</td><td>1040</td><td>—</td></tr>
+</tbody></table></div></details>
+<a class="chapter-top" href="#contents">返回章节目录 ↑</a>
+</section><section class="chapter-card" id="ch-16" aria-labelledby="title-16">
+<header class="chapter-heading"><div class="chapter-num">16</div><div><h2 id="title-16">向量分析</h2><p lang="en">Vector Calculus</p></div></header>
+<div class="chapter-study"><div><h3>知识点</h3><p>线积分计算沿路径的功；通量是穿过曲面的流量。格林、斯托克斯与散度定理连接区域和边界。</p></div><div><h3>重点与易错点</h3><p>先核对方向与定理条件；闭曲面的外法向、边界正向及曲面法向要一致。</p></div></div>
+<p class="review-status">Stewart 全书拓展，超出 UW MATH 125 秋季周纲。</p><section class="review-lessons"><h3>从概念到解题</h3><article class="review-lesson"><h4>用格林定理算边界环流</h4><p>检查平面区域及正向，再从 P、Q 计算 Qₓ−Pᵧ。</p><h5>演算示范</h5><p>设 F=(−y,x)，边界为半径 2 的圆逆时针一周。Qₓ=1，Pᵧ=−1，差为 2。格林定理把边界积分变成区域上常数 2 的积分，圆盘面积为 4π，所以结果为 8π。若改成顺时针，结果变号。</p></article></section><section class="chapter-lessons" aria-labelledby="lessons-16"><h3 id="lessons-16">本章知识点速查</h3>
+<ul>
+<li><h4>两类线积分</h4><p>沿曲线累加标量（如密度）用 ∫f ds，参数化后 ds=‖r′(t)‖dt；计算力做的功用 ∫F·dr，参数化后乘 F(r(t))·r′(t)。路径反向时功积分变号。</p></li>
+<li><h4>保守场与端点</h4><p>找到势函数 φ 使 F=∇φ 后，可用 φ(终点)−φ(起点) 算功。在适当的单连通域上可用交叉偏导或旋度检查；存在孔洞时要额外验证。</p></li>
+<li><h4>格林定理</h4><p>平面区域边界取逆时针为正向。可把 ∮P dx+Q dy 转为区域上 Qₓ−Pᵧ 的二重积分；有孔时内边界与外边界方向相反。</p></li>
+<li><h4>曲面参数化和通量</h4><p>用 r(u,v) 描述曲面。rᵤ×rᵥ 给出带方向的面积向量，点乘 F 后积分得到通量；若方向与要求相反，将叉积取负。</p></li>
+<li><h4>斯托克斯与散度定理</h4><p>斯托克斯把空间闭曲线的环流与所围曲面的旋度通量联系起来，方向用右手定则。散度定理把闭曲面向外通量转为体积内散度的三重积分；开放曲面可考虑补面后扣除补面的通量。</p></li>
+</ul></section>
+<details class="chapter-reference"><summary>第九版小节与资料页码</summary>
+<p>第七版教材本章印刷页 1055–1140。</p>
+<div class="chapter-table"><table><thead><tr><th scope="col">节</th><th scope="col">第九版小节</th><th scope="col">第七版印刷页</th><th scope="col">解答册 PDF 定位页</th></tr></thead><tbody>
+<tr><th scope="row">16.1</th><td>Vector Fields</td><td>1056</td><td>—</td></tr>
+<tr><th scope="row">16.2</th><td>Line Integrals</td><td>1063</td><td>—</td></tr>
+<tr><th scope="row">16.3</th><td>The Fundamental Theorem for Line Integrals</td><td>1075</td><td>—</td></tr>
+<tr><th scope="row">16.4</th><td>Green’s Theorem</td><td>1084</td><td>—</td></tr>
+<tr><th scope="row">16.5</th><td>Curl and Divergence</td><td>1091</td><td>—</td></tr>
+<tr><th scope="row">16.6</th><td>Parametric Surfaces and Their Areas</td><td>1099</td><td>—</td></tr>
+<tr><th scope="row">16.7</th><td>Surface Integrals</td><td>1110</td><td>—</td></tr>
+<tr><th scope="row">16.8</th><td>Stokes’ Theorem</td><td>1122</td><td>—</td></tr>
+<tr><th scope="row">16.9</th><td>The Divergence Theorem</td><td>1128</td><td>—</td></tr>
+<tr><th scope="row">16.10</th><td>Summary</td><td>1135</td><td>—</td></tr>
+</tbody></table></div></details>
+<a class="chapter-top" href="#contents">返回章节目录 ↑</a>
+</section><section class="chapter-card" id="ch-17" aria-labelledby="title-17">
+<header class="chapter-heading"><div class="chapter-num">17</div><div><h2 id="title-17">二阶微分方程</h2><p lang="en">Second-Order Differential Equations</p></div></header>
+<div class="chapter-study"><div><h3>知识点</h3><p>常系数齐次方程先解特征方程；非齐次方程的解为齐次通解加一个特解。</p></div><div><h3>重点与易错点</h3><p>重根需要 t eʳᵗ；待定系数试探项和齐次解重合时需乘适当次幂的 t。</p></div></div>
+<p class="review-status">Stewart 全书拓展，超出 UW MATH 125 秋季周纲。</p><section class="review-lessons"><h3>从概念到解题</h3><article class="review-lesson"><h4>从初值求二阶方程的两个常数</h4><p>先求齐次通解，再求导，把两个初始条件分别代入。</p><h5>演算示范</h5><p>解 y″−y=0，y(0)=3、y′(0)=1。特征方程 r²−1=0，得 r=±1，所以 y=Aeˣ+Be⁻ˣ、y′=Aeˣ−Be⁻ˣ。代初值得 A+B=3、A−B=1，解出 A=2、B=1。最终 y=2eˣ+e⁻ˣ，二阶导数等于 y。</p></article></section><section class="chapter-lessons" aria-labelledby="lessons-17"><h3 id="lessons-17">本章知识点速查</h3>
+<ul>
+<li><h4>齐次常系数方程</h4><p>试 y=eʳˣ 得特征方程。不同实根给两个指数解；重根给 eʳˣ 与 xeʳˣ；若根为 α±iβ，则用 eᵅˣcos βx 与 eᵅˣsin βx。</p></li>
+<li><h4>非齐次方程</h4><p>先求齐次通解，再找任一特解。待定系数适用于常见多项式、指数或三角函数右端；试探式若和齐次解重合，乘足够次的 x。</p></li>
+<li><h4>初值和振动模型</h4><p>用 y(x₀) 与 y′(x₀) 联立求两个常数。弹簧方程 m y″+c y′+k y=F(t) 中，m 是质量、c 是阻尼、k 是弹簧常数，先确认位移方向与初值。</p></li>
+<li><h4>幂级数解法</h4><p>令 y=Σaₙ(x−a)ⁿ，逐项求导并代回方程。移动求和下标，使各项幂次一致，再比较系数得到递推；初值给出开头的系数。</p></li>
+</ul></section>
+<details class="chapter-reference"><summary>第九版小节与资料页码</summary>
+<p>第七版教材本章印刷页 1141–1170。</p>
+<div class="chapter-table"><table><thead><tr><th scope="col">节</th><th scope="col">第九版小节</th><th scope="col">第七版印刷页</th><th scope="col">解答册 PDF 定位页</th></tr></thead><tbody>
+<tr><th scope="row">17.1</th><td>Second-Order Linear Equations</td><td>1142</td><td>1181</td></tr>
+<tr><th scope="row">17.2</th><td>Nonhomogeneous Linear Equations</td><td>1148</td><td>1185</td></tr>
+<tr><th scope="row">17.3</th><td>Applications of Second-Order Differential Equations</td><td>1156</td><td>1191</td></tr>
+<tr><th scope="row">17.4</th><td>Series Solutions</td><td>1164</td><td>1195</td></tr>
+</tbody></table></div></details>
+<a class="chapter-top" href="#contents">返回章节目录 ↑</a>
+</section>
+<section class="review-route" id="method-check"><h2>写完一道题，逐项核对</h2><ol>
+<li>题目要求面积、体积、功、路程，还是函数值？先写结果的单位。</li>
+<li>画出区域、边界和轴，标一个测试切片。按所选变量写出每片的面积、体积或重量。</li>
+<li>上下限与微分匹配。换元后，变量与上下限一起换。交点、变号点或奇点可能需要分段。</li>
+<li>求原函数后可用求导验算。定积分用上限值减下限值。反常积分最后才取极限。</li>
+<li>问自己答案是否符合图形和数量级。面积和体积应非负；初值问题把结果代回方程与初值。</li></ol></section></main>
+<dialog id="review-search" aria-labelledby="review-search-title">
+  <header><h2 id="review-search-title">搜索复习内容</h2><button type="button" id="close-review-search" aria-label="关闭搜索">关闭</button></header>
+  <label for="review-query" class="visually-hidden">章节、节号或关键词</label>
+  <input id="review-query" type="search" autocomplete="off" placeholder="例如 7.8、圆柱壳、质心">
+  <p id="review-result-status" role="status"></p>
+  <ul id="review-results"></ul>
+</dialog>
+<div id="review-switch-blur" aria-hidden="true" hidden></div>
+</body></html>
