@@ -55,7 +55,7 @@
   const api={normalize,latex,scan};
   if(typeof module!=='undefined') { module.exports=api;return; }
   root.FormulaDisplay=api;
-  const exclude='header,footer,nav,math, .formula-typeset, .katex, script, style, pre, code, input, textarea, select, button, .syntax-tip, .syntax-help, #modal-body table';
+  const exclude='.study-table, .study-bank-summary, .study-review-tools, .study-retry-progress, .study-status, .study-backup-actions, .hint-progress, .heading-stat, .question-meta, .question-navigation, .progress-summary, .exam-overview, .exam-sticky, .study-exam-pace, header,footer,nav,math, .formula-typeset, .katex, script, style, pre, code, input, textarea, select, button, .syntax-tip, .syntax-help, #modal-body table';
   function render(container) {
     const nodes=[];
     const walk=document.createTreeWalker(container,NodeFilter.SHOW_TEXT);
