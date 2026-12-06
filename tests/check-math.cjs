@@ -1,0 +1,22 @@
+const assert=require('node:assert/strict');
+const M=require('../math-engine.js');const {problems,topics}=require('../problems.js');
+let checks=0;const ok=(v,msg)=>{assert.ok(v,msg);checks++;};
+for(const p of problems){ok(M.check(p,p.answer).ok,`${p.id}: reference answer accepted`);ok(!M.check(p,'0').ok,`${p.id}: wrong zero rejected`);if(!p.type){ok(M.check(p,`(${p.answer}) + 13 + C`).ok,`${p.id}: constant difference accepted`);ok(!M.check(p,`(${p.answer}) + x`).ok,`${p.id}: nonconstant difference rejected`);}ok(!M.integral(p).includes('<code>'),`${p.id}: mathematical rendering`);}
+const get=id=>problems.find(p=>p.id===id);
+ok(M.check(get('s1'),'8*(asin(x/4)+(x/4)*sqrt(1-x^2/16))').ok,'trig-sub equivalent form');
+ok(M.check(get('s4'),'sqrt(x^2-16)-4*atan(sqrt(x^2-16)/4)').ok,'alternative inverse tangent accepted');
+ok(M.check(get('p1'),'e^(2x)*(2x-1)/4').ok,'implicit multiplication');
+ok(M.check(get('t3'),'sec^4(x)/4').ok,'function power notation');
+ok(M.check(get('m2'),'发散').ok,'Chinese divergent answer');
+ok(M.check(get('m3'),'1.10513').ok,'rounded Simpson answer');
+ok(M.check(get('m3'),'1.1051').ok===false,'too-coarse Simpson approximation rejected');
+for(const s of ['','sqrt(','Math.sin(x)','1;alert(1)','x<3','y^2','1/0'])ok(!M.check(get('s1'),s).ok,'unsafe/invalid expressions fail: '+s);
+ok(M.check(get('m1'),'x/4').ok===false,'definite result cannot contain x');
+ok(M.dual(M.parse('-x^2'),3)[0]===-9,'unary precedence');
+ok(M.dual(M.parse('2^3^2'),0)[0]===512,'right associative power');
+ok(topics.every(t=>problems.filter(p=>p.topic===t.id).length===7),'7 questions per topic');
+ok(M.check(get('p1'),'('+get('p1').answer+')+C*x').invalid,'reject nonconstant use of C');
+ok(new Set(problems.map(p=>p.id)).size===35,'unique IDs for all 35 problems');
+ok(problems.filter(p=>p.new).length===15,'15 new questions');
+ok(problems.every(p=>p.hints.length===3&&p.steps.length>=3),'complete hints and solutions');
+console.log(`${checks} math and content checks passed across ${problems.length} problems.`);
