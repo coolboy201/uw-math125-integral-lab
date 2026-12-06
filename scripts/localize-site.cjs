@@ -82,7 +82,7 @@ for (const [name,{source,ranges}] of Object.entries(edits)) {
       .replace('</head>','<script defer src="messages.js"></script></head>')
       .replace('src="language.js"','src="../language.js"')
       .replace('src="page-views.js"','src="../page-views.js"')
-      .replace(/((?:src|href)=")((?:vendor\/|resources\/)[^"]*|[^"\/]+\.css)(")/g,'$1../$2$3')
+      .replace(/((?:src|href)=")((?:vendor\/|resources\/)[^"]*|[^"\/]+\.css(?:\?[^"]*)?)(")/g,'$1../$2$3')
       .replace(/(>)(View PDF|Download PDF)(<)/g,'$1$2 (Chinese)$3');
     result=result.replace(/<a\b([^>]*href="[^"]+\.pdf"[^>]*)>([\s\S]*?)<\/a>/g,(_,attrs,label)=>{
       attrs=attrs.replace(/aria-label="([^"]*)"/g,'aria-label="$1 (Chinese PDF)"');

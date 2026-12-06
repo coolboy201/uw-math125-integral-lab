@@ -3,7 +3,7 @@
   const banks=typeof module!=='undefined'?require('./study-banks.js'):root.StudyBanks;
   const courses=['math124','math125','math126','cse121'];
   const keys=Object.fromEntries(courses.map(c=>[c,c==='cse121'?{practice:'uw-cse121-java-lab-v1'}:{practice:'uw-'+c+'-lab-v1',exams:'uw-'+c+'-exams-v1',selected:'uw-'+c+'-exams-v1-selected'}]));
-  const tags=['sign','coefficient','method','bounds','domain','calculation','constant','format','unclassified','loop','index','reference','input','return'];
+  const tags=['sign','coefficient','method','bounds','domain','calculation','constant','format','unclassified','loop','index','reference','input','return','backsub','convergence'];
   const fail=code=>{throw Error(code);};
   const object=v=>v!==null&&typeof v==='object'&&!Array.isArray(v);
   const own=(v,k)=>Object.prototype.hasOwnProperty.call(v,k);
@@ -17,8 +17,8 @@
   function entry(v){
     if(!object(v))fail('invalid-data');
     for(const k of ['draft','note','lastAnswer','lastError','value'])if(own(v,k)&&typeof v[k]!=='string')fail('invalid-data');
-    for(const k of ['attempts','correct','hints'])if(own(v,k)&&(!Number.isInteger(v[k])||v[k]<0||v[k]>100000))fail('invalid-data');
-    for(const k of ['solution','needsReview','mastered','everWrong','viewed'])if(own(v,k)&&typeof v[k]!=='boolean')fail('invalid-data');
+    for(const k of ['attempts','correct','hints','independentStreak','reviewRound','countedRound'])if(own(v,k)&&(!Number.isInteger(v[k])||v[k]<0||v[k]>100000))fail('invalid-data');
+    for(const k of ['solution','needsReview','mastered','everWrong','viewed','reviewedBefore'])if(own(v,k)&&typeof v[k]!=='boolean')fail('invalid-data');
     if(own(v,'errorTags')&&(!Array.isArray(v.errorTags)||v.errorTags.some(t=>!tags.includes(t))))fail('invalid-data');
     if(own(v,'feedback')&&v.feedback!==null&&(!object(v.feedback)||typeof v.feedback.message!=='string'))fail('invalid-data');
     if(own(v,'result')&&v.result!==null&&typeof v.result!=='boolean'&&v.result!=='manual-wrong'&&!(Number.isInteger(v.result)&&v.result>=0&&v.result<=10000))fail('invalid-data');
@@ -124,6 +124,20 @@
     }catch{}
     return ['unclassified'];
   }
-  const api={banks,courses,keys,tags,parse,validate,snapshot,apply,counts,diagnose,active};
+  // Review mastery counts independent rounds, never repeated clicks on one answer.
+  function markReview(r){r.reviewedBefore=true;r.needsReview=true;r.mastered=false;r.independentStreak=0;r.retryStatus='ready';delete r.countedRound;}
+  function startRound(r){r.reviewRound=(r.reviewRound||0)+1;Object.assign(r,{draft:'',hints:0,solution:false,feedback:null,retryStatus:'in-progress'});}
+  function recordAttempt(r,result){
+    if(result.invalid)return;
+    r.attempts=(r.attempts||0)+1;
+    if(!result.ok){markReview(r);r.everWrong=true;return;}
+    r.correct=(r.correct||0)+1;
+    if(r.hints||r.solution){markReview(r);return;}
+    if(!r.needsReview){r.mastered=true;r.retryStatus='cleared';return;}
+    const round=r.reviewRound||0;
+    if(r.countedRound!==round){r.independentStreak=Math.min(2,(r.independentStreak||0)+1);r.countedRound=round;}
+    r.mastered=r.independentStreak>=2;r.needsReview=!r.mastered;r.retryStatus=r.mastered?'cleared':'first-pass';
+  }
+  const api={banks,courses,keys,tags,parse,validate,snapshot,apply,counts,diagnose,active,markReview,startRound,recordAttempt};
   if(typeof module!=='undefined')module.exports=api;else root.StudyState=api;
 })(typeof window!=='undefined'?window:globalThis);

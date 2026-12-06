@@ -29,7 +29,7 @@ Open `http://localhost:8000/`. Keep the `en/`, `vendor/`, and `resources/` folde
 - Answers, drafts, notes, review history, and exam deadlines are saved in the visitor’s browser using localStorage. Both languages share records. Clearing browser data removes them; there is no cross-device sync.
 - Use **备份 / 导入 / Backup / import** on any page to export all four courses as JSON. Import previews the courses and record counts, validates course/question IDs, then offers merge (keep local work) or replacement of the included courses. A recovery backup downloads before applying. Backups contain private answers and drafts; keep them safe. Existing exam deadlines are preserved. Old single-course mathematical backups are supported when their course is identifiable.
 - Each course and exam module uses its own storage key. Languages share the same course records.
-- Wrong answers support cause tags, independent retry status, and related-topic challenges. Only opposite-sign and constant-factor errors are automatically diagnosed; other causes are self-assessed. Omitting + C in the input is accepted.
+- Wrong answers support cause tags, filtering and training by cause, independent retry status, and related-topic challenges. Pending math reviews require two consecutive independent rounds. Rechecking the same round cannot advance the streak; a mistake or assistance resets it. Existing mastered records are preserved. Only opposite-sign and constant-factor errors are automatically diagnosed; other causes are self-assessed. Omitting + C in the input is accepted.
 - Exam reports group answer-based scores by topic and Stewart section. These exclude written partial credit; CSE test checks do not represent UW E / S / N grades.
 - Login is not implemented. Account access would need an OAuth/OIDC identity provider and a server that validates identity tokens.
 - Cloud progress would need an authenticated API plus a database with per-user access controls.
@@ -42,10 +42,13 @@ No user records, credentials, or production secrets are included.
 
 Root HTML/JS/CSS files are the Chinese source; `en/` contains generated English files. Translations are prebuilt in `scripts/english-catalog.json`; visitors do not send text to a translation service. PDFs remain Chinese and are labeled in English pages.
 
+The math-course header keeps the current course and review notes visible; other courses and the full Stewart bank live under the native More courses menu. The sidebar has separate export/import controls, and the bank overview derives counts, difficulty distribution, and time estimates from live course data. Formula cards use vendored KaTeX with MathML output.
+
 After editing source JavaScript, refresh translation ranges with Acorn 8.19.0:
 
 ```sh
 ACORN_PATH=/absolute/path/to/acorn/dist/acorn.js node scripts/localize-site.cjs --extract
+node scripts/version-study-assets.cjs
 node scripts/localize-site.cjs
 ```
 
