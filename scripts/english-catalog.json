@@ -2521,5 +2521,7 @@
   "Stewart 全册练习": "Full Stewart practice bank",
   "答错、用过提示或看过解答的题，需要连续两轮独立答对才能移出待巩固列表。": "Problems answered incorrectly or solved with help need two consecutive independent rounds to leave the pending queue.",
   "每题连续两轮独立答对后，会留下你的攻克记录。": "Two consecutive independent rounds record a problem as mastered.",
-  "使用提示后，需连续两轮独立答对才计为已攻克。": "After help, complete two consecutive independent rounds to master the problem."
+  "使用提示后，需连续两轮独立答对才计为已攻克。": "After help, complete two consecutive independent rounds to master the problem.",
+  "使用过提示，需要连续两轮独立完成": "Used help; complete two consecutive independent rounds",
+  "答案正确，继续完成独立重练": "Correct answer — continue your independent retry rounds"
 }

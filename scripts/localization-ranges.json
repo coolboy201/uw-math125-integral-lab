@@ -278,337 +278,337 @@
     },
     {
       "start": 10140,
-      "end": 10153,
-      "value": "答案正确，再独立做一次",
+      "end": 10155,
+      "value": "答案正确，继续完成独立重练",
       "type": "string"
     },
     {
-      "start": 10174,
-      "end": 10182,
+      "start": 10176,
+      "end": 10184,
       "value": "检查输入格式",
       "type": "string"
     },
     {
-      "start": 10183,
-      "end": 10194,
+      "start": 10185,
+      "end": 10196,
       "value": "还差一点，再试一次",
       "type": "string"
     },
     {
-      "start": 10382,
-      "end": 10398,
+      "start": 10384,
+      "end": 10400,
       "value": "先输入你的答案，再点击检查。",
       "type": "string"
     },
     {
-      "start": 10663,
-      "end": 10681,
+      "start": 10665,
+      "end": 10683,
       "value": "借助提示或解答完成，需要独立重做",
       "type": "string"
     },
     {
-      "start": 11047,
-      "end": 11128,
+      "start": 11049,
+      "end": 11130,
       "value": "<div class=\"solution-content\"><div class=\"small-label\">完整解答 · 先理解，再合上重做</div><ol>",
       "type": "template"
     },
     {
-      "start": 11177,
-      "end": 11188,
+      "start": 11179,
+      "end": 11190,
       "value": "</ol><p>答案：",
       "type": "template"
     },
     {
-      "start": 11495,
-      "end": 11519,
+      "start": 11497,
+      "end": 11521,
       "value": "错题回顾 <i>/</i> 把卡住的地方练熟",
       "type": "string"
     },
     {
-      "start": 12454,
-      "end": 12470,
-      "value": "使用过提示，需要独立完成一次",
+      "start": 12456,
+      "end": 12474,
+      "value": "使用过提示，需要连续两轮独立完成",
       "type": "string"
     },
     {
-      "start": 12492,
-      "end": 12523,
+      "start": 12496,
+      "end": 12527,
       "value": "<div class=\"last-answer\">上次的答案 ",
       "type": "template"
     },
     {
-      "start": 12555,
-      "end": 12598,
+      "start": 12559,
+      "end": 12602,
       "value": "</div><div class=\"review-action\"><span>已检查 ",
       "type": "template"
     },
     {
-      "start": 12611,
-      "end": 12656,
+      "start": 12615,
+      "end": 12660,
       "value": " 次</span><button class=\"primary\" data-retry=\"",
       "type": "template"
     },
     {
-      "start": 12663,
-      "end": 12696,
+      "start": 12667,
+      "end": 12700,
       "value": "\">独立重做 ↗</button></div></article>",
       "type": "template"
     },
     {
-      "start": 12789,
-      "end": 12801,
+      "start": 12793,
+      "end": 12805,
       "value": "这里还没有待巩固的题",
       "type": "string"
     },
     {
-      "start": 12802,
-      "end": 12814,
+      "start": 12806,
+      "end": 12818,
       "value": "攻克记录，会慢慢积累",
       "type": "string"
     },
     {
-      "start": 12850,
-      "end": 12872,
+      "start": 12854,
+      "end": 12876,
       "value": "继续独立练习。卡住的题会自动收集在这里。",
       "type": "string"
     },
     {
-      "start": 12873,
-      "end": 12897,
+      "start": 12877,
+      "end": 12901,
       "value": "每题连续两轮独立答对后，会留下你的攻克记录。",
       "type": "string"
     },
     {
-      "start": 12898,
-      "end": 12967,
+      "start": 12902,
+      "end": 12971,
       "value": "</p><button class=\"primary\" id=\"empty-practice\">回练习室 →</button></div>",
       "type": "template"
     },
     {
-      "start": 11542,
-      "end": 11742,
+      "start": 11544,
+      "end": 11744,
       "value": "<section class=\"page-heading\"><div><div class=\"eyebrow\">LEARN FROM EVERY ATTEMPT</div><h1>错过一次，弄懂一次<span>。</span></h1><p>答错、用过提示或看过解答的题，需要连续两轮独立答对才能移出待巩固列表。</p></div><div class=\"heading-stat\"><strong>",
       "type": "template"
     },
     {
-      "start": 11755,
-      "end": 11899,
+      "start": 11757,
+      "end": 11901,
       "value": "<span> 道</span></strong><small>等你重新攻克</small></div></section><div class=\"review-toolbar\"><div class=\"tabs\"><button data-filter=\"pending\" class=\"",
       "type": "template"
     },
     {
-      "start": 11938,
-      "end": 11950,
+      "start": 11940,
+      "end": 11952,
       "value": "\">待巩固 <span>",
       "type": "template"
     },
     {
-      "start": 12057,
-      "end": 12109,
+      "start": 12059,
+      "end": 12111,
       "value": "\">已攻克</button></div><span>重做时会清空本题答案与提示</span></div>",
       "type": "template"
     },
     {
-      "start": 13267,
-      "end": 13296,
+      "start": 13271,
+      "end": 13300,
       "value": "分部积分 · Integration by parts",
       "type": "string"
     },
     {
-      "start": 13318,
-      "end": 13395,
+      "start": 13322,
+      "end": 13399,
       "value": "u 通常选求导后变简单的部分，例如 ln(x)、反三角函数、多项式。dv 要能直接积分。遇到 e^x 与三角函数的乘积，留意第二次分部后原积分会回来。",
       "type": "string"
     },
     {
-      "start": 13408,
-      "end": 13442,
+      "start": 13412,
+      "end": 13446,
       "value": "三角函数积分 · Trigonometric integrals",
       "type": "string"
     },
     {
-      "start": 13443,
-      "end": 13455,
+      "start": 13447,
+      "end": 13459,
       "value": "先看幂次，再选恒等式",
       "type": "string"
     },
     {
-      "start": 13456,
-      "end": 13539,
+      "start": 13460,
+      "end": 13543,
       "value": "sin 或 cos 有奇数次幂时，保留一个因子给 du。两者都是偶数次幂时，用降幂公式。tan/sec 的组合可留 sec²(x) 或 sec(x)tan(x)。",
       "type": "string"
     },
     {
-      "start": 13551,
-      "end": 13586,
+      "start": 13555,
+      "end": 13590,
       "value": "三角代换 · Trigonometric substitution",
       "type": "string"
     },
     {
-      "start": 13587,
-      "end": 13600,
+      "start": 13591,
+      "end": 13604,
       "value": "根式结构，决定代换方向",
       "type": "string"
     },
     {
-      "start": 13601,
-      "end": 13710,
+      "start": 13605,
+      "end": 13714,
       "value": "√(a² − x²)：x = a sin(θ)；√(a² + x²)：x = a tan(θ)；√(x² − a²)：x = a sec(θ)。a > 0。总是写出 dx，选择 θ 区间处理符号，最后用三角形回代。",
       "type": "string"
     },
     {
-      "start": 13721,
-      "end": 13747,
+      "start": 13725,
+      "end": 13751,
       "value": "部分分式 · Partial fractions",
       "type": "string"
     },
     {
-      "start": 13748,
-      "end": 13761,
+      "start": 13752,
+      "end": 13765,
       "value": "先做长除法，再完整列项",
       "type": "string"
     },
     {
-      "start": 13762,
-      "end": 13824,
+      "start": 13766,
+      "end": 13828,
       "value": "只有分子次数低于分母，才能直接分解。重复因子每一次幂都要列项；不可约二次因子的分子写 Bx + D。对数积分记得绝对值。",
       "type": "string"
     },
     {
-      "start": 13841,
-      "end": 13863,
+      "start": 13845,
+      "end": 13867,
       "value": "综合题 · Mixed practice",
       "type": "string"
     },
     {
-      "start": 13864,
-      "end": 13877,
+      "start": 13868,
+      "end": 13881,
       "value": "设式正确，才有后续计算",
       "type": "string"
     },
     {
-      "start": 13878,
-      "end": 13969,
+      "start": 13882,
+      "end": 13973,
       "value": "反常积分先写极限，不能直接把 ∞ 代进原函数。Simpson’s rule 要用偶数 n，权重为 1、4、2、4、…、2、4、1，外乘 Δx/3。Work 题先确定微小力和距离。",
       "type": "string"
     },
     {
-      "start": 14032,
-      "end": 14052,
+      "start": 14036,
+      "end": 14056,
       "value": "方法速查 <i>/</i> 随用随看",
       "type": "string"
     },
     {
-      "start": 14475,
-      "end": 14507,
+      "start": 14479,
+      "end": 14511,
       "value": "\">练一道这个主题的题 ↗</button></article>",
       "type": "template"
     },
     {
-      "start": 14075,
-      "end": 14261,
+      "start": 14079,
+      "end": 14265,
       "value": "<section class=\"page-heading\"><div><div class=\"eyebrow\">YOUR INTEGRATION TOOLKIT</div><h1>先识别，再动手<span>。</span></h1><p>不确定从哪一步开始时，先辨认被积函数的结构。</p></div></section><div class=\"method-grid\">",
       "type": "template"
     },
     {
-      "start": 14519,
-      "end": 14742,
+      "start": 14523,
+      "end": 14746,
       "value": "</div><div class=\"source-banner\"><span>↗</span><div><strong>以官方资料校准，用原创变式练习</strong><p>已参考 UW 2025 Winter / 2024 Autumn Midterm 2；你的具体考试范围以本节课老师通知为准。</p></div><button id=\"guide-sources\" class=\"secondary\">查看资料</button></div>",
       "type": "template"
     },
     {
-      "start": 14972,
-      "end": 14981,
+      "start": 14976,
+      "end": 14985,
       "value": "答案怎么输入？",
       "type": "string"
     },
     {
-      "start": 15092,
-      "end": 15096,
+      "start": 15096,
+      "end": 15100,
       "value": "乘法",
       "type": "string"
     },
     {
-      "start": 15097,
-      "end": 15107,
+      "start": 15101,
+      "end": 15111,
       "value": "2*x 或 2x",
       "type": "string"
     },
     {
-      "start": 15110,
-      "end": 15114,
+      "start": 15114,
+      "end": 15118,
       "value": "分数",
       "type": "string"
     },
     {
-      "start": 15131,
-      "end": 15135,
+      "start": 15135,
+      "end": 15139,
       "value": "次幂",
       "type": "string"
     },
     {
-      "start": 15153,
-      "end": 15158,
+      "start": 15157,
+      "end": 15162,
       "value": "平方根",
       "type": "string"
     },
     {
-      "start": 15175,
-      "end": 15185,
+      "start": 15179,
+      "end": 15189,
       "value": "自然对数与绝对值",
       "type": "string"
     },
     {
-      "start": 15201,
-      "end": 15208,
+      "start": 15205,
+      "end": 15212,
       "value": "反三角函数",
       "type": "string"
     },
     {
-      "start": 15237,
-      "end": 15245,
+      "start": 15241,
+      "end": 15249,
       "value": "指数与圆周率",
       "type": "string"
     },
     {
-      "start": 15270,
-      "end": 15276,
+      "start": 15274,
+      "end": 15280,
       "value": "积分常数",
       "type": "string"
     },
     {
-      "start": 15277,
-      "end": 15287,
+      "start": 15281,
+      "end": 15291,
       "value": "+ C（可省略）",
       "type": "string"
     },
     {
-      "start": 14983,
-      "end": 15088,
+      "start": 14987,
+      "end": 15092,
       "value": "<p>支持常见的等价写法。所有三角函数使用弧度。先看输入框下方的公式预览。</p><table><thead><tr><th>数学含义</th><th>输入方式</th></tr></thead><tbody>",
       "type": "template"
     },
     {
-      "start": 15370,
-      "end": 15482,
+      "start": 15374,
+      "end": 15486,
       "value": "</tbody></table><p>不定积分用多点导数检查，允许相差常数的答案。定积分检查数值，微分方程的初值解检查函数值和导数。此检查是练习反馈，不能验证完整证明，也不能代替老师对过程的评分。错误格式不计入错题。</p>",
       "type": "template"
     },
     {
-      "start": 15514,
-      "end": 15525,
+      "start": 15518,
+      "end": 15529,
       "value": "题库说明与官方资料",
       "type": "string"
     },
     {
-      "start": 15527,
-      "end": 15555,
+      "start": 15531,
+      "end": 15559,
       "value": "<p>这是个人学习练习工具，非 UW 官方产品。当前共 ",
       "type": "template"
     },
     {
-      "start": 15573,
-      "end": 16560,
+      "start": 15577,
+      "end": 16564,
       "value": " 道原创练习，并附 Midterm 2 和 Final 模拟卷。题型、分值与步骤数参考以下官方材料。</p><ul><li><a target=\"_blank\" rel=\"noopener\" href=\"https://sites.math.washington.edu/~m125/Quizzes/Q8.php\">UW MATH 125 · Midterm 2 官方试卷档案 ↗</a></li><li><a target=\"_blank\" rel=\"noopener\" href=\"https://sites.math.washington.edu/~m125/Quizzes/week8/win25_Camacho_mid2.pdf\">Winter 2025 · Camacho Midterm 2 ↗</a></li><li><a target=\"_blank\" rel=\"noopener\" href=\"https://sites.math.washington.edu/~m125/Quizzes/week8/aut24_pezzoli_mid2.pdf\">Autumn 2024 · Pezzoli Midterm 2 ↗</a></li><li><a target=\"_blank\" rel=\"noopener\" href=\"https://sites.math.washington.edu/~m125/Quizzes/Q10.php\">UW MATH 125 · Final 官方试卷档案 ↗</a></li><li><a target=\"_blank\" rel=\"noopener\" href=\"https://sites.math.washington.edu/~m125/index.php\">Autumn 2026 官方课程安排 ↗</a></li></ul><p>不同教师与学期的范围可能不同。考试范围以你所在班级的公告为准。</p><p>练习进度、草稿和错题只保存在当前浏览器，不会同步到其他设备。清除浏览器数据会删除这些记录。公开链接可供任何人使用。</p><div class=\"data-controls\"><button class=\"secondary\" id=\"export-data\">导出练习记录</button></div>",
       "type": "template"
     }
@@ -6090,313 +6090,313 @@
     },
     {
       "start": 10138,
-      "end": 10151,
-      "value": "答案正确，再独立做一次",
+      "end": 10153,
+      "value": "答案正确，继续完成独立重练",
       "type": "string"
     },
     {
-      "start": 10172,
-      "end": 10180,
+      "start": 10174,
+      "end": 10182,
       "value": "检查输入格式",
       "type": "string"
     },
     {
-      "start": 10181,
-      "end": 10192,
+      "start": 10183,
+      "end": 10194,
       "value": "还差一点，再试一次",
       "type": "string"
     },
     {
-      "start": 10380,
-      "end": 10396,
+      "start": 10382,
+      "end": 10398,
       "value": "先输入你的答案，再点击检查。",
       "type": "string"
     },
     {
-      "start": 10661,
-      "end": 10679,
+      "start": 10663,
+      "end": 10681,
       "value": "借助提示或解答完成，需要独立重做",
       "type": "string"
     },
     {
-      "start": 11045,
-      "end": 11126,
+      "start": 11047,
+      "end": 11128,
       "value": "<div class=\"solution-content\"><div class=\"small-label\">完整解答 · 先理解，再合上重做</div><ol>",
       "type": "template"
     },
     {
-      "start": 11175,
-      "end": 11186,
+      "start": 11177,
+      "end": 11188,
       "value": "</ol><p>答案：",
       "type": "template"
     },
     {
-      "start": 11493,
-      "end": 11517,
+      "start": 11495,
+      "end": 11519,
       "value": "错题回顾 <i>/</i> 把卡住的地方练熟",
       "type": "string"
     },
     {
-      "start": 12452,
-      "end": 12468,
-      "value": "使用过提示，需要独立完成一次",
+      "start": 12454,
+      "end": 12472,
+      "value": "使用过提示，需要连续两轮独立完成",
       "type": "string"
     },
     {
-      "start": 12490,
-      "end": 12521,
+      "start": 12494,
+      "end": 12525,
       "value": "<div class=\"last-answer\">上次的答案 ",
       "type": "template"
     },
     {
-      "start": 12553,
-      "end": 12596,
+      "start": 12557,
+      "end": 12600,
       "value": "</div><div class=\"review-action\"><span>已检查 ",
       "type": "template"
     },
     {
-      "start": 12609,
-      "end": 12654,
+      "start": 12613,
+      "end": 12658,
       "value": " 次</span><button class=\"primary\" data-retry=\"",
       "type": "template"
     },
     {
-      "start": 12661,
-      "end": 12694,
+      "start": 12665,
+      "end": 12698,
       "value": "\">独立重做 ↗</button></div></article>",
       "type": "template"
     },
     {
-      "start": 12787,
-      "end": 12799,
+      "start": 12791,
+      "end": 12803,
       "value": "这里还没有待巩固的题",
       "type": "string"
     },
     {
-      "start": 12800,
-      "end": 12812,
+      "start": 12804,
+      "end": 12816,
       "value": "攻克记录，会慢慢积累",
       "type": "string"
     },
     {
-      "start": 12848,
-      "end": 12870,
+      "start": 12852,
+      "end": 12874,
       "value": "继续独立练习。卡住的题会自动收集在这里。",
       "type": "string"
     },
     {
-      "start": 12871,
-      "end": 12895,
+      "start": 12875,
+      "end": 12899,
       "value": "每题连续两轮独立答对后，会留下你的攻克记录。",
       "type": "string"
     },
     {
-      "start": 12896,
-      "end": 12965,
+      "start": 12900,
+      "end": 12969,
       "value": "</p><button class=\"primary\" id=\"empty-practice\">回练习室 →</button></div>",
       "type": "template"
     },
     {
-      "start": 11540,
-      "end": 11740,
+      "start": 11542,
+      "end": 11742,
       "value": "<section class=\"page-heading\"><div><div class=\"eyebrow\">LEARN FROM EVERY ATTEMPT</div><h1>错过一次，弄懂一次<span>。</span></h1><p>答错、用过提示或看过解答的题，需要连续两轮独立答对才能移出待巩固列表。</p></div><div class=\"heading-stat\"><strong>",
       "type": "template"
     },
     {
-      "start": 11753,
-      "end": 11897,
+      "start": 11755,
+      "end": 11899,
       "value": "<span> 道</span></strong><small>等你重新攻克</small></div></section><div class=\"review-toolbar\"><div class=\"tabs\"><button data-filter=\"pending\" class=\"",
       "type": "template"
     },
     {
-      "start": 11936,
-      "end": 11948,
+      "start": 11938,
+      "end": 11950,
       "value": "\">待巩固 <span>",
       "type": "template"
     },
     {
-      "start": 12055,
-      "end": 12107,
+      "start": 12057,
+      "end": 12109,
       "value": "\">已攻克</button></div><span>重做时会清空本题答案与提示</span></div>",
       "type": "template"
     },
     {
-      "start": 13265,
-      "end": 13294,
+      "start": 13269,
+      "end": 13298,
       "value": "分部积分 · Integration by parts",
       "type": "string"
     },
     {
-      "start": 13316,
-      "end": 13393,
+      "start": 13320,
+      "end": 13397,
       "value": "u 通常选求导后变简单的部分，例如 ln(x)、反三角函数、多项式。dv 要能直接积分。遇到 e^x 与三角函数的乘积，留意第二次分部后原积分会回来。",
       "type": "string"
     },
     {
-      "start": 13406,
-      "end": 13440,
+      "start": 13410,
+      "end": 13444,
       "value": "三角函数积分 · Trigonometric integrals",
       "type": "string"
     },
     {
-      "start": 13441,
-      "end": 13453,
+      "start": 13445,
+      "end": 13457,
       "value": "先看幂次，再选恒等式",
       "type": "string"
     },
     {
-      "start": 13454,
-      "end": 13537,
+      "start": 13458,
+      "end": 13541,
       "value": "sin 或 cos 有奇数次幂时，保留一个因子给 du。两者都是偶数次幂时，用降幂公式。tan/sec 的组合可留 sec²(x) 或 sec(x)tan(x)。",
       "type": "string"
     },
     {
-      "start": 13549,
-      "end": 13584,
+      "start": 13553,
+      "end": 13588,
       "value": "三角代换 · Trigonometric substitution",
       "type": "string"
     },
     {
-      "start": 13585,
-      "end": 13598,
+      "start": 13589,
+      "end": 13602,
       "value": "根式结构，决定代换方向",
       "type": "string"
     },
     {
-      "start": 13599,
-      "end": 13708,
+      "start": 13603,
+      "end": 13712,
       "value": "√(a² − x²)：x = a sin(θ)；√(a² + x²)：x = a tan(θ)；√(x² − a²)：x = a sec(θ)。a > 0。总是写出 dx，选择 θ 区间处理符号，最后用三角形回代。",
       "type": "string"
     },
     {
-      "start": 13719,
-      "end": 13745,
+      "start": 13723,
+      "end": 13749,
       "value": "部分分式 · Partial fractions",
       "type": "string"
     },
     {
-      "start": 13746,
-      "end": 13759,
+      "start": 13750,
+      "end": 13763,
       "value": "先做长除法，再完整列项",
       "type": "string"
     },
     {
-      "start": 13760,
-      "end": 13822,
+      "start": 13764,
+      "end": 13826,
       "value": "只有分子次数低于分母，才能直接分解。重复因子每一次幂都要列项；不可约二次因子的分子写 Bx + D。对数积分记得绝对值。",
       "type": "string"
     },
     {
-      "start": 13839,
-      "end": 13861,
+      "start": 13843,
+      "end": 13865,
       "value": "综合题 · Mixed practice",
       "type": "string"
     },
     {
-      "start": 13862,
-      "end": 13875,
+      "start": 13866,
+      "end": 13879,
       "value": "设式正确，才有后续计算",
       "type": "string"
     },
     {
-      "start": 13876,
-      "end": 13967,
+      "start": 13880,
+      "end": 13971,
       "value": "反常积分先写极限，不能直接把 ∞ 代进原函数。Simpson’s rule 要用偶数 n，权重为 1、4、2、4、…、2、4、1，外乘 Δx/3。Work 题先确定微小力和距离。",
       "type": "string"
     },
     {
-      "start": 14025,
-      "end": 14040,
+      "start": 14029,
+      "end": 14044,
       "value": "<h1>方法速查</h1>",
       "type": "string"
     },
     {
-      "start": 14468,
-      "end": 14477,
+      "start": 14472,
+      "end": 14481,
       "value": "答案怎么输入？",
       "type": "string"
     },
     {
-      "start": 14588,
-      "end": 14592,
+      "start": 14592,
+      "end": 14596,
       "value": "乘法",
       "type": "string"
     },
     {
-      "start": 14593,
-      "end": 14603,
+      "start": 14597,
+      "end": 14607,
       "value": "2*x 或 2x",
       "type": "string"
     },
     {
-      "start": 14606,
-      "end": 14610,
+      "start": 14610,
+      "end": 14614,
       "value": "分数",
       "type": "string"
     },
     {
-      "start": 14627,
-      "end": 14631,
+      "start": 14631,
+      "end": 14635,
       "value": "次幂",
       "type": "string"
     },
     {
-      "start": 14649,
-      "end": 14654,
+      "start": 14653,
+      "end": 14658,
       "value": "平方根",
       "type": "string"
     },
     {
-      "start": 14671,
-      "end": 14681,
+      "start": 14675,
+      "end": 14685,
       "value": "自然对数与绝对值",
       "type": "string"
     },
     {
-      "start": 14697,
-      "end": 14704,
+      "start": 14701,
+      "end": 14708,
       "value": "反三角函数",
       "type": "string"
     },
     {
-      "start": 14733,
-      "end": 14741,
+      "start": 14737,
+      "end": 14745,
       "value": "指数与圆周率",
       "type": "string"
     },
     {
-      "start": 14766,
-      "end": 14772,
+      "start": 14770,
+      "end": 14776,
       "value": "积分常数",
       "type": "string"
     },
     {
-      "start": 14773,
-      "end": 14783,
+      "start": 14777,
+      "end": 14787,
       "value": "+ C（可省略）",
       "type": "string"
     },
     {
-      "start": 14479,
-      "end": 14584,
+      "start": 14483,
+      "end": 14588,
       "value": "<p>支持常见的等价写法。所有三角函数使用弧度。先看输入框下方的公式预览。</p><table><thead><tr><th>数学含义</th><th>输入方式</th></tr></thead><tbody>",
       "type": "template"
     },
     {
-      "start": 14866,
-      "end": 14978,
+      "start": 14870,
+      "end": 14982,
       "value": "</tbody></table><p>不定积分用多点导数检查，允许相差常数的答案。定积分检查数值，微分方程的初值解检查函数值和导数。此检查是练习反馈，不能验证完整证明，也不能代替老师对过程的评分。错误格式不计入错题。</p>",
       "type": "template"
     },
     {
-      "start": 15010,
-      "end": 15019,
+      "start": 15014,
+      "end": 15023,
       "value": "课程与题库说明",
       "type": "string"
     },
     {
-      "start": 15020,
-      "end": 15200,
+      "start": 15024,
+      "end": 15204,
       "value": "<p>MATH 124 原创练习。分主题题库和模拟卷依据 UW 课程范围编排，具体考试范围以任课教师公告为准。</p><p>进度、草稿与错题保存在当前浏览器。</p><a href=\"https://sites.math.washington.edu/~m124/\" target=\"_blank\" rel=\"noopener\">UW 官方课程资料</a>",
       "type": "string"
     }
@@ -8760,313 +8760,313 @@
     },
     {
       "start": 10138,
-      "end": 10151,
-      "value": "答案正确，再独立做一次",
+      "end": 10153,
+      "value": "答案正确，继续完成独立重练",
       "type": "string"
     },
     {
-      "start": 10172,
-      "end": 10180,
+      "start": 10174,
+      "end": 10182,
       "value": "检查输入格式",
       "type": "string"
     },
     {
-      "start": 10181,
-      "end": 10192,
+      "start": 10183,
+      "end": 10194,
       "value": "还差一点，再试一次",
       "type": "string"
     },
     {
-      "start": 10380,
-      "end": 10396,
+      "start": 10382,
+      "end": 10398,
       "value": "先输入你的答案，再点击检查。",
       "type": "string"
     },
     {
-      "start": 10661,
-      "end": 10679,
+      "start": 10663,
+      "end": 10681,
       "value": "借助提示或解答完成，需要独立重做",
       "type": "string"
     },
     {
-      "start": 11045,
-      "end": 11126,
+      "start": 11047,
+      "end": 11128,
       "value": "<div class=\"solution-content\"><div class=\"small-label\">完整解答 · 先理解，再合上重做</div><ol>",
       "type": "template"
     },
     {
-      "start": 11175,
-      "end": 11186,
+      "start": 11177,
+      "end": 11188,
       "value": "</ol><p>答案：",
       "type": "template"
     },
     {
-      "start": 11493,
-      "end": 11517,
+      "start": 11495,
+      "end": 11519,
       "value": "错题回顾 <i>/</i> 把卡住的地方练熟",
       "type": "string"
     },
     {
-      "start": 12452,
-      "end": 12468,
-      "value": "使用过提示，需要独立完成一次",
+      "start": 12454,
+      "end": 12472,
+      "value": "使用过提示，需要连续两轮独立完成",
       "type": "string"
     },
     {
-      "start": 12490,
-      "end": 12521,
+      "start": 12494,
+      "end": 12525,
       "value": "<div class=\"last-answer\">上次的答案 ",
       "type": "template"
     },
     {
-      "start": 12553,
-      "end": 12596,
+      "start": 12557,
+      "end": 12600,
       "value": "</div><div class=\"review-action\"><span>已检查 ",
       "type": "template"
     },
     {
-      "start": 12609,
-      "end": 12654,
+      "start": 12613,
+      "end": 12658,
       "value": " 次</span><button class=\"primary\" data-retry=\"",
       "type": "template"
     },
     {
-      "start": 12661,
-      "end": 12694,
+      "start": 12665,
+      "end": 12698,
       "value": "\">独立重做 ↗</button></div></article>",
       "type": "template"
     },
     {
-      "start": 12787,
-      "end": 12799,
+      "start": 12791,
+      "end": 12803,
       "value": "这里还没有待巩固的题",
       "type": "string"
     },
     {
-      "start": 12800,
-      "end": 12812,
+      "start": 12804,
+      "end": 12816,
       "value": "攻克记录，会慢慢积累",
       "type": "string"
     },
     {
-      "start": 12848,
-      "end": 12870,
+      "start": 12852,
+      "end": 12874,
       "value": "继续独立练习。卡住的题会自动收集在这里。",
       "type": "string"
     },
     {
-      "start": 12871,
-      "end": 12895,
+      "start": 12875,
+      "end": 12899,
       "value": "每题连续两轮独立答对后，会留下你的攻克记录。",
       "type": "string"
     },
     {
-      "start": 12896,
-      "end": 12965,
+      "start": 12900,
+      "end": 12969,
       "value": "</p><button class=\"primary\" id=\"empty-practice\">回练习室 →</button></div>",
       "type": "template"
     },
     {
-      "start": 11540,
-      "end": 11740,
+      "start": 11542,
+      "end": 11742,
       "value": "<section class=\"page-heading\"><div><div class=\"eyebrow\">LEARN FROM EVERY ATTEMPT</div><h1>错过一次，弄懂一次<span>。</span></h1><p>答错、用过提示或看过解答的题，需要连续两轮独立答对才能移出待巩固列表。</p></div><div class=\"heading-stat\"><strong>",
       "type": "template"
     },
     {
-      "start": 11753,
-      "end": 11897,
+      "start": 11755,
+      "end": 11899,
       "value": "<span> 道</span></strong><small>等你重新攻克</small></div></section><div class=\"review-toolbar\"><div class=\"tabs\"><button data-filter=\"pending\" class=\"",
       "type": "template"
     },
     {
-      "start": 11936,
-      "end": 11948,
+      "start": 11938,
+      "end": 11950,
       "value": "\">待巩固 <span>",
       "type": "template"
     },
     {
-      "start": 12055,
-      "end": 12107,
+      "start": 12057,
+      "end": 12109,
       "value": "\">已攻克</button></div><span>重做时会清空本题答案与提示</span></div>",
       "type": "template"
     },
     {
-      "start": 13265,
-      "end": 13294,
+      "start": 13269,
+      "end": 13298,
       "value": "分部积分 · Integration by parts",
       "type": "string"
     },
     {
-      "start": 13316,
-      "end": 13393,
+      "start": 13320,
+      "end": 13397,
       "value": "u 通常选求导后变简单的部分，例如 ln(x)、反三角函数、多项式。dv 要能直接积分。遇到 e^x 与三角函数的乘积，留意第二次分部后原积分会回来。",
       "type": "string"
     },
     {
-      "start": 13406,
-      "end": 13440,
+      "start": 13410,
+      "end": 13444,
       "value": "三角函数积分 · Trigonometric integrals",
       "type": "string"
     },
     {
-      "start": 13441,
-      "end": 13453,
+      "start": 13445,
+      "end": 13457,
       "value": "先看幂次，再选恒等式",
       "type": "string"
     },
     {
-      "start": 13454,
-      "end": 13537,
+      "start": 13458,
+      "end": 13541,
       "value": "sin 或 cos 有奇数次幂时，保留一个因子给 du。两者都是偶数次幂时，用降幂公式。tan/sec 的组合可留 sec²(x) 或 sec(x)tan(x)。",
       "type": "string"
     },
     {
-      "start": 13549,
-      "end": 13584,
+      "start": 13553,
+      "end": 13588,
       "value": "三角代换 · Trigonometric substitution",
       "type": "string"
     },
     {
-      "start": 13585,
-      "end": 13598,
+      "start": 13589,
+      "end": 13602,
       "value": "根式结构，决定代换方向",
       "type": "string"
     },
     {
-      "start": 13599,
-      "end": 13708,
+      "start": 13603,
+      "end": 13712,
       "value": "√(a² − x²)：x = a sin(θ)；√(a² + x²)：x = a tan(θ)；√(x² − a²)：x = a sec(θ)。a > 0。总是写出 dx，选择 θ 区间处理符号，最后用三角形回代。",
       "type": "string"
     },
     {
-      "start": 13719,
-      "end": 13745,
+      "start": 13723,
+      "end": 13749,
       "value": "部分分式 · Partial fractions",
       "type": "string"
     },
     {
-      "start": 13746,
-      "end": 13759,
+      "start": 13750,
+      "end": 13763,
       "value": "先做长除法，再完整列项",
       "type": "string"
     },
     {
-      "start": 13760,
-      "end": 13822,
+      "start": 13764,
+      "end": 13826,
       "value": "只有分子次数低于分母，才能直接分解。重复因子每一次幂都要列项；不可约二次因子的分子写 Bx + D。对数积分记得绝对值。",
       "type": "string"
     },
     {
-      "start": 13839,
-      "end": 13861,
+      "start": 13843,
+      "end": 13865,
       "value": "综合题 · Mixed practice",
       "type": "string"
     },
     {
-      "start": 13862,
-      "end": 13875,
+      "start": 13866,
+      "end": 13879,
       "value": "设式正确，才有后续计算",
       "type": "string"
     },
     {
-      "start": 13876,
-      "end": 13967,
+      "start": 13880,
+      "end": 13971,
       "value": "反常积分先写极限，不能直接把 ∞ 代进原函数。Simpson’s rule 要用偶数 n，权重为 1、4、2、4、…、2、4、1，外乘 Δx/3。Work 题先确定微小力和距离。",
       "type": "string"
     },
     {
-      "start": 14025,
-      "end": 14040,
+      "start": 14029,
+      "end": 14044,
       "value": "<h1>方法速查</h1>",
       "type": "string"
     },
     {
-      "start": 14468,
-      "end": 14477,
+      "start": 14472,
+      "end": 14481,
       "value": "答案怎么输入？",
       "type": "string"
     },
     {
-      "start": 14588,
-      "end": 14592,
+      "start": 14592,
+      "end": 14596,
       "value": "乘法",
       "type": "string"
     },
     {
-      "start": 14593,
-      "end": 14603,
+      "start": 14597,
+      "end": 14607,
       "value": "2*x 或 2x",
       "type": "string"
     },
     {
-      "start": 14606,
-      "end": 14610,
+      "start": 14610,
+      "end": 14614,
       "value": "分数",
       "type": "string"
     },
     {
-      "start": 14627,
-      "end": 14631,
+      "start": 14631,
+      "end": 14635,
       "value": "次幂",
       "type": "string"
     },
     {
-      "start": 14649,
-      "end": 14654,
+      "start": 14653,
+      "end": 14658,
       "value": "平方根",
       "type": "string"
     },
     {
-      "start": 14671,
-      "end": 14681,
+      "start": 14675,
+      "end": 14685,
       "value": "自然对数与绝对值",
       "type": "string"
     },
     {
-      "start": 14697,
-      "end": 14704,
+      "start": 14701,
+      "end": 14708,
       "value": "反三角函数",
       "type": "string"
     },
     {
-      "start": 14733,
-      "end": 14741,
+      "start": 14737,
+      "end": 14745,
       "value": "指数与圆周率",
       "type": "string"
     },
     {
-      "start": 14766,
-      "end": 14772,
+      "start": 14770,
+      "end": 14776,
       "value": "积分常数",
       "type": "string"
     },
     {
-      "start": 14773,
-      "end": 14783,
+      "start": 14777,
+      "end": 14787,
       "value": "+ C（可省略）",
       "type": "string"
     },
     {
-      "start": 14479,
-      "end": 14584,
+      "start": 14483,
+      "end": 14588,
       "value": "<p>支持常见的等价写法。所有三角函数使用弧度。先看输入框下方的公式预览。</p><table><thead><tr><th>数学含义</th><th>输入方式</th></tr></thead><tbody>",
       "type": "template"
     },
     {
-      "start": 14866,
-      "end": 14978,
+      "start": 14870,
+      "end": 14982,
       "value": "</tbody></table><p>不定积分用多点导数检查，允许相差常数的答案。定积分检查数值，微分方程的初值解检查函数值和导数。此检查是练习反馈，不能验证完整证明，也不能代替老师对过程的评分。错误格式不计入错题。</p>",
       "type": "template"
     },
     {
-      "start": 15010,
-      "end": 15019,
+      "start": 15014,
+      "end": 15023,
       "value": "课程与题库说明",
       "type": "string"
     },
     {
-      "start": 15020,
-      "end": 15200,
+      "start": 15024,
+      "end": 15204,
       "value": "<p>MATH 126 原创练习。分主题题库和模拟卷依据 UW 课程范围编排，具体考试范围以任课教师公告为准。</p><p>进度、草稿与错题保存在当前浏览器。</p><a href=\"https://sites.math.washington.edu/~m126/\" target=\"_blank\" rel=\"noopener\">UW 官方课程资料</a>",
       "type": "string"
     }
