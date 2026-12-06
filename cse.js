@@ -131,6 +131,7 @@
   }
   function submit(exam, run) {
     run.submitted = true;
+    run.finishedAt = Math.min(Date.now(), run.deadline);
     for (const id of exam[3]) {
       const q = questions[id];
       const entry = run.answers[id] ??= {};
@@ -158,6 +159,7 @@
     return intro + (run.submitted ?
       `<section class="cse-card"><h2>已交卷 · ${correct} / ${ids.length} 题通过</h2><p>填写 ${ready} 题${pending ? " · " + pending + " 道编程题待回填测试结果" : ""}。</p>${button("重新计时做一遍", "restart", id)}</section>` :
       `<section class="cse-card cse-clock"><strong>剩余 <span id="cse-time" role="timer"></span></strong><span id="cse-filled">已填写 ${ready} / ${ids.length}</span>${button("交卷并查看解析", "submit", id, true)}</section>`) +
+      (run.submitted ? StudyTools.cseExamReport(exam,run,questions,topics,isCorrect) : "") +
       ids.map((qid, i) => card(questions[qid], run.answers[qid] ?? {}, run.submitted ? "submitted" : "timed", i)).join("");
   }
   function reviewPage() {
@@ -174,6 +176,8 @@
       else a.removeAttribute("aria-current");
     });
     main.innerHTML = view.page === "practice" ? practicePage(view) : view.page === "exams" ? examPage(view.exam) : reviewPage();
+    if(view.page === "practice" && view.q) StudyTools.cseCard(view.q,practiceEntry(view.q.id),save);
+    if(view.page === "review") StudyTools.cseReview(questions,state);
     save();
     tick();
     if (focusId) document.getElementById(focusId)?.focus({ preventScroll: true });
@@ -243,7 +247,7 @@
     if (run && !run.submitted && run.deadline <= Date.now()) { tick(); return; }
     if (action === "start" || action === "restart") {
       if (action === "restart" && !confirm("要用新的 45 分钟模拟替换这套卷的答卷吗？")) return;
-      state.exams[id] = { deadline: Date.now() + 45 * 60000, answers: {} };
+      state.exams[id] = { startedAt: Date.now(), deadline: Date.now() + 45 * 60000, answers: {} };
       render();
       return;
     }

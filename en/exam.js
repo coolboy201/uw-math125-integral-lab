@@ -1,4 +1,5 @@
 'use strict';
+const EXAM_COURSE='math125';
 
 const EXAM_KEY = 'uw-math125-exams-v1';
 let examAttempts = {};
@@ -31,6 +32,7 @@ function renderExams() {
   const attempt = examAttempts[exam.id];
   if (attempt && !attempt.submitted && Date.now() >= attempt.deadline) {
     attempt.submitted = true;
+    attempt.finishedAt = Math.min(Date.now(), attempt.deadline);
     saveExams();
   }
   const total = exam.questions.reduce((sum, question) => sum + question.points, 0);
@@ -53,7 +55,7 @@ function renderExams() {
     </div>
     <section class="exam-overview">
       <div><h2>${exam.title}</h2><p>${groupCount} question groups · ${exam.questions.length} answer fields · ${total} points · ${exam.minutes} minutes</p>
-      <p>${exam.reference}</p></div>
+      <p>${exam.reference}</p>${StudyTools.examSetup(EXAM_COURSE,exam)}</div>
       ${!attempt ? "<button id=\"start-exam\" class=\"primary\">Start timing →</button>" : ''}
     </section>
     ${attempt ? `
@@ -62,6 +64,7 @@ function renderExams() {
         ${results ? "<button id=\"restart-exam\" class=\"secondary\">Clear this attempt and retry</button>" : "<button id=\"submit-exam\" class=\"primary\">Submit and view solutions</button>"}
       </div>
       <p class="exam-help">${results ? "The final correct answer to the question will be awarded full marks. Use step-by-step analysis to check the equations, calculations and reasons on the paper." : "Papers will be handed in automatically when the countdown ends. Progress is saved in the current browser."}</p>
+      ${results ? StudyTools.examReport(EXAM_COURSE,exam,results,attempt) : ''}
       <div class="exam-questions">${exam.questions.map((question, index) => {
         const result = results?.[index];
         return `<article class="question-card exam-question">
@@ -91,7 +94,7 @@ function renderExams() {
   const start = $('#start-exam');
   if (start) {
     start.onclick = () => {
-      examAttempts[exam.id] = {deadline: Date.now() + exam.minutes * 60000, answers:{}, submitted:false};
+      examAttempts[exam.id] = {startedAt: Date.now(), deadline: Date.now() + exam.minutes * 60000, answers:{}, submitted:false};
       saveExams();
       renderExams();
     };
@@ -109,6 +112,7 @@ function renderExams() {
 
   function finish() {
     attempt.submitted = true;
+    attempt.finishedAt = Math.min(Date.now(), attempt.deadline);
     saveExams();
     renderExams();
     $('#main').scrollIntoView();
