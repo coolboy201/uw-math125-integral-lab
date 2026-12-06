@@ -65,11 +65,11 @@
     }
     return validate(b);
   }
-  function snapshot(storage){
+  function snapshot(storage,validateLocal=true){
     const data={};
     for(const c of courses){const v={};for(const [mode,key]of Object.entries(keys[c])){const raw=storage.getItem(key);if(raw!==null){try{v[mode]=mode==='selected'?raw:JSON.parse(raw);}catch{fail('invalid-local');}}}if(Object.keys(v).length)data[c]=v;}
     const b={format:'integral-lab-backup',version:2,exportedAt:new Date().toISOString(),courses:data};
-    if(Object.keys(data).length)validate(b);
+    if(validateLocal&&Object.keys(data).length)validate(b);
     return b;
   }
   function active(e){return Boolean(e&&(e.draft||e.note||e.value||e.attempts||e.hints||e.solution||e.viewed||e.mastered||e.needsReview||e.errorTags?.length||e.result!==undefined));}
