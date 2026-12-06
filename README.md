@@ -27,6 +27,10 @@ Open `http://localhost:8000/`. Keep the `en/`, `vendor/`, and `resources/` folde
 ## Learning records and backend services
 
 - Answers, drafts, notes, review history, and exam deadlines are saved in the visitor’s browser using localStorage. Both languages share records. Clearing browser data removes them; there is no cross-device sync.
+- Use **备份 / 导入 / Backup / import** on any page to export all four courses as JSON. Import previews the courses and record counts, validates course/question IDs, then offers merge (keep local work) or replacement of the included courses. A recovery backup downloads before applying. Backups contain private answers and drafts; keep them safe. Existing exam deadlines are preserved. Old single-course mathematical backups are supported when their course is identifiable.
+- Each course and exam module uses its own storage key. Languages share the same course records.
+- Wrong answers support cause tags, independent retry status, and related-topic challenges. Only opposite-sign and constant-factor errors are automatically diagnosed; other causes are self-assessed. Omitting + C in the input is accepted.
+- Exam reports group answer-based scores by topic and Stewart section. These exclude written partial credit; CSE test checks do not represent UW E / S / N grades.
 - Login is not implemented. Account access would need an OAuth/OIDC identity provider and a server that validates identity tokens.
 - Cloud progress would need an authenticated API plus a database with per-user access controls.
 - Anonymous server analytics are disabled on GitHub Pages. To enable them, host an aggregate-count API separately, allow the Pages origin through CORS, and explicitly configure an `integral-analytics-endpoint` HTML meta tag. The browser honors Do Not Track and Global Privacy Control. It never sends drafts or answers to that endpoint.
@@ -52,6 +56,7 @@ node tests/check-math.cjs
 node tests/check-exams.cjs
 node tests/check-quadrature.cjs
 node tests/check-localization.cjs
+node tests/check-study-state.cjs
 ```
 
 ## Scope and attribution
@@ -59,3 +64,5 @@ node tests/check-localization.cjs
 An independent study tool, not an official UW product. Actual exam coverage depends on the instructor. The answer checker uses numerical differentiation and evaluation; it does not prove equivalence or grade written reasoning.
 
 PDFs are original review notes and exercises; official UW examinations are linked as references. Third-party rendering licenses are preserved in `vendor/`.
+
+Regenerate stable question ID validation after changing question banks: `node scripts/build-study-banks.cjs`. Then refresh translations and run the checks above. Shared study UI lives in `study-tools.js`, validation/merging in `study-state.js`. No backend or cloud sync is enabled by these features.

@@ -1,4 +1,5 @@
 'use strict';
+const EXAM_COURSE='math124';
 
 const EXAM_KEY = 'uw-math124-exams-v1';
 let examAttempts = {};
@@ -31,6 +32,7 @@ function renderExams() {
   const attempt = examAttempts[exam.id];
   if (attempt && !attempt.submitted && Date.now() >= attempt.deadline) {
     attempt.submitted = true;
+    attempt.finishedAt = Math.min(Date.now(), attempt.deadline);
     saveExams();
   }
   const total = exam.questions.reduce((sum, question) => sum + question.points, 0);
@@ -53,7 +55,7 @@ function renderExams() {
     </div>
     <section class="exam-overview">
       <div><h2>${exam.title}</h2><p>${groupCount} 组题 · ${exam.questions.length} 个答题栏 · ${total} 分 · ${exam.minutes} 分钟</p>
-      <p>${exam.reference}</p></div>
+      <p>${exam.reference}</p>${StudyTools.examSetup(EXAM_COURSE,exam)}</div>
       ${!attempt ? '<button id="start-exam" class="primary">开始计时 →</button>' : ''}
     </section>
     ${attempt ? `
@@ -62,6 +64,7 @@ function renderExams() {
         ${results ? '<button id="restart-exam" class="secondary">清空本卷并重做</button>' : '<button id="submit-exam" class="primary">交卷并看解析</button>'}
       </div>
       <p class="exam-help">${results ? '最终答案正确的小题计满分。用逐步解析核对纸上的设式、计算和理由。' : '倒计时结束会自动交卷。进度保存在当前浏览器。'}</p>
+      ${results ? StudyTools.examReport(EXAM_COURSE,exam,results,attempt) : ''}
       <div class="exam-questions">${exam.questions.map((question, index) => {
         const result = results?.[index];
         return `<article class="question-card exam-question">
@@ -91,7 +94,7 @@ function renderExams() {
   const start = $('#start-exam');
   if (start) {
     start.onclick = () => {
-      examAttempts[exam.id] = {deadline: Date.now() + exam.minutes * 60000, answers:{}, submitted:false};
+      examAttempts[exam.id] = {startedAt: Date.now(), deadline: Date.now() + exam.minutes * 60000, answers:{}, submitted:false};
       saveExams();
       renderExams();
     };
@@ -109,6 +112,7 @@ function renderExams() {
 
   function finish() {
     attempt.submitted = true;
+    attempt.finishedAt = Math.min(Date.now(), attempt.deadline);
     saveExams();
     renderExams();
     $('#main').scrollIntoView();
