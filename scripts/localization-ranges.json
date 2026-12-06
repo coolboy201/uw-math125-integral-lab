@@ -14162,320 +14162,320 @@
       "type": "string"
     },
     {
-      "start": 5435,
-      "end": 5465,
+      "start": 5441,
+      "end": 5471,
       "value": "已导出。请将文件保存到可靠位置；其中包含你的答案和草稿。",
       "type": "string"
     },
     {
-      "start": 5864,
-      "end": 5870,
+      "start": 5889,
+      "end": 5895,
       "value": "导入预览",
       "type": "string"
     },
     {
-      "start": 5979,
-      "end": 5987,
+      "start": 6004,
+      "end": 6012,
       "value": "条练习记录，",
       "type": "string"
     },
     {
-      "start": 6026,
-      "end": 6033,
+      "start": 6051,
+      "end": 6058,
       "value": "套考试记录",
       "type": "string"
     },
     {
-      "start": 6110,
-      "end": 6119,
+      "start": 6135,
+      "end": 6144,
       "value": "遇到已有记录时",
       "type": "string"
     },
     {
-      "start": 6206,
-      "end": 6229,
+      "start": 6231,
+      "end": 6254,
       "value": "合并：保留本机已有作答，补入缺失或空白记录",
       "type": "string"
     },
     {
-      "start": 6324,
-      "end": 6341,
+      "start": 6349,
+      "end": 6366,
       "value": "替换：覆盖文件中课程的本机记录",
       "type": "string"
     },
     {
-      "start": 6425,
-      "end": 6454,
+      "start": 6450,
+      "end": 6479,
       "value": "应用前会下载一份当前记录作为恢复备份。应用后刷新页面。",
       "type": "string"
     },
     {
-      "start": 6604,
-      "end": 6610,
+      "start": 6629,
+      "end": 6635,
       "value": "应用导入",
       "type": "string"
     },
     {
-      "start": 7188,
-      "end": 7200,
+      "start": 7213,
+      "end": 7225,
       "value": "错因复盘 / 可多选",
       "type": "string"
     },
     {
-      "start": 7269,
-      "end": 7291,
+      "start": 7294,
+      "end": 7316,
       "value": "对照代码追踪或测试结果，自评卡住的原因。",
       "type": "string"
     },
     {
-      "start": 7355,
-      "end": 7416,
+      "start": 7380,
+      "end": 7441,
       "value": "只有反号或固定系数差能从答案中自动核对；方法、上下限和运算步骤需结合纸上过程自评。输入框允许省略 + C，纸上仍要写。",
       "type": "string"
     },
     {
-      "start": 8587,
-      "end": 8595,
+      "start": 8612,
+      "end": 8620,
       "value": "本题方法速查",
       "type": "string"
     },
     {
-      "start": 8700,
-      "end": 8714,
+      "start": 8725,
+      "end": 8739,
       "value": "章节 / 难度 / 题源",
       "type": "string"
     },
     {
-      "start": 8914,
-      "end": 8929,
+      "start": 8939,
+      "end": 8954,
       "value": "方法路线：先选方法，再换元",
       "type": "string"
     },
     {
-      "start": 9048,
-      "end": 9068,
+      "start": 9073,
+      "end": 9093,
       "value": "先判断题型与目标，暂时不看最终答案。",
       "type": "string"
     },
     {
-      "start": 9154,
-      "end": 9187,
+      "start": 9179,
+      "end": 9212,
       "value": "回到题目，逐次点击提示：方法线索 → 关键关系 → 运算检查。",
       "type": "string"
     },
     {
-      "start": 9306,
-      "end": 9335,
+      "start": 9331,
+      "end": 9360,
       "value": "独立完成后，用求导、量纲或初值检验；最后核对完整过程。",
       "type": "string"
     },
     {
-      "start": 9573,
-      "end": 9585,
+      "start": 9598,
+      "end": 9610,
       "value": "回到本题的下一步提示",
       "type": "string"
     },
     {
-      "start": 9965,
-      "end": 10001,
+      "start": 9990,
+      "end": 10026,
       "value": "渐进路线：方法选择 → 关键关系 → 计算与回代。每次只展开下一步。",
       "type": "string"
     },
     {
-      "start": 10398,
-      "end": 10407,
+      "start": 10423,
+      "end": 10432,
       "value": "答案核对发现：",
       "type": "string"
     },
     {
-      "start": 10645,
-      "end": 10654,
+      "start": 10670,
+      "end": 10679,
       "value": "重新挑战已完成",
       "type": "string"
     },
     {
-      "start": 10720,
-      "end": 10729,
+      "start": 10745,
+      "end": 10754,
       "value": "重新挑战进行中",
       "type": "string"
     },
     {
-      "start": 10753,
-      "end": 10761,
+      "start": 10778,
+      "end": 10786,
       "value": "等待重新挑战",
       "type": "string"
     },
     {
-      "start": 10907,
-      "end": 10962,
+      "start": 10932,
+      "end": 10987,
       "value": "快捷键：Ctrl / ⌘ + Enter 检查答案；Ctrl / ⌘ + Shift + H 下一步提示。",
       "type": "string"
     },
     {
-      "start": 12007,
-      "end": 12014,
+      "start": 12032,
+      "end": 12039,
       "value": "同类题挑战",
       "type": "string"
     },
     {
-      "start": 12276,
-      "end": 12288,
+      "start": 12301,
+      "end": 12313,
       "value": "课程映射、难度与题源",
       "type": "string"
     },
     {
-      "start": 12340,
-      "end": 12423,
+      "start": 12365,
+      "end": 12448,
       "value": "教材对应 Stewart《Calculus: Early Transcendentals》第 9 版。下表标明本题库覆盖的主题，具体课表和考试范围以任课教师为准。",
       "type": "string"
     },
     {
-      "start": 12665,
-      "end": 12669,
+      "start": 12690,
+      "end": 12694,
       "value": "主题",
       "type": "string"
     },
     {
-      "start": 12870,
-      "end": 12876,
+      "start": 12895,
+      "end": 12901,
       "value": "难度说明",
       "type": "string"
     },
     {
-      "start": 12904,
-      "end": 12980,
+      "start": 12929,
+      "end": 13005,
       "value": "基础题用于识别概念和方法；期中 / 期末标准题要求多步计算或设式；进阶题包含组合方法、分段或边界分析。这些分级是本站编辑标注，不是 UW 官方评级。",
       "type": "string"
     },
     {
-      "start": 13239,
-      "end": 13246,
+      "start": 13264,
+      "end": 13271,
       "value": "原创与引用",
       "type": "string"
     },
     {
-      "start": 13292,
-      "end": 13365,
+      "start": 13317,
+      "end": 13390,
       "value": "本站题目和 PDF 讲义为原创学习材料；官方往年试卷仅作为格式和节奏参考并提供链接，未将其整卷复制进题库。最终答案核对不等于 UW 过程评分。",
       "type": "string"
     },
     {
-      "start": 13705,
-      "end": 13721,
+      "start": 13730,
+      "end": 13746,
       "value": "UW 官方课程大纲与考试档案",
       "type": "string"
     },
     {
-      "start": 13780,
-      "end": 13860,
+      "start": 13805,
+      "end": 13885,
       "value": "MATH 124 / 126 的基础阶段卷仅覆盖当前题库的前两个主题，不代表完整 Midterm 2；期末卷为选题练习卷，不保证与任何一学期真题同卷同难度。",
       "type": "string"
     },
     {
-      "start": 14708,
-      "end": 14720,
+      "start": 14733,
+      "end": 14745,
       "value": "按题型 / 章节复盘",
       "type": "string"
     },
     {
-      "start": 14765,
-      "end": 14769,
+      "start": 14790,
+      "end": 14794,
       "value": "用时",
       "type": "string"
     },
     {
-      "start": 14838,
-      "end": 14843,
+      "start": 14863,
+      "end": 14868,
       "value": "已作答",
       "type": "string"
     },
     {
-      "start": 14973,
-      "end": 14977,
+      "start": 14998,
+      "end": 15002,
       "value": "题型",
       "type": "string"
     },
     {
-      "start": 15020,
-      "end": 15027,
+      "start": 15045,
+      "end": 15052,
       "value": "答案得分率",
       "type": "string"
     },
     {
-      "start": 15064,
-      "end": 15068,
+      "start": 15089,
+      "end": 15093,
       "value": "作答",
       "type": "string"
     },
     {
-      "start": 15347,
-      "end": 15399,
+      "start": 15372,
+      "end": 15424,
       "value": "此处只按最终答案计分，不计算纸上步骤的部分分；空白题计 0 分。旧记录缺少交卷时间时，用时仅为估算。",
       "type": "string"
     },
     {
-      "start": 15751,
-      "end": 15765,
+      "start": 15776,
+      "end": 15790,
       "value": "建议节奏：平均每个答题栏",
       "type": "string"
     },
     {
-      "start": 15865,
-      "end": 15869,
+      "start": 15890,
+      "end": 15894,
       "value": "覆盖",
       "type": "string"
     },
     {
-      "start": 15919,
-      "end": 15951,
+      "start": 15944,
+      "end": 15976,
       "value": "用纸写过程；开始后持续计时，切换语言或课程不会重置截止时间。",
       "type": "string"
     },
     {
-      "start": 16973,
-      "end": 16980,
+      "start": 16998,
+      "end": 17005,
       "value": "同类题挑战",
       "type": "string"
     },
     {
-      "start": 17600,
-      "end": 17607,
+      "start": 17625,
+      "end": 17632,
       "value": "分主题复盘",
       "type": "string"
     },
     {
-      "start": 17640,
-      "end": 17644,
+      "start": 17665,
+      "end": 17669,
       "value": "用时",
       "type": "string"
     },
     {
-      "start": 17747,
-      "end": 17751,
+      "start": 17772,
+      "end": 17776,
       "value": "主题",
       "type": "string"
     },
     {
-      "start": 17775,
-      "end": 17787,
+      "start": 17800,
+      "end": 17812,
       "value": "通过题数 / 总题数",
       "type": "string"
     },
     {
-      "start": 17820,
-      "end": 17825,
+      "start": 17845,
+      "end": 17850,
       "value": "待验证",
       "type": "string"
     },
     {
-      "start": 18064,
-      "end": 18127,
+      "start": 18089,
+      "end": 18152,
       "value": "这是练习通过情况，不是 UW 的 E / S / N 评级。编程题需回填完整测试结果；未验证不等于答错。旧记录用时为估算。",
       "type": "string"
     },
     {
-      "start": 18625,
-      "end": 18634,
+      "start": 18650,
+      "end": 18659,
       "value": "备份 / 导入",
       "type": "string"
     }
