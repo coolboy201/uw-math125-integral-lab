@@ -69,7 +69,7 @@ function renderExams() {
           <p>${rich(question.description)}</p>
           ${results ? `
             <p class="exam-result ${result.correct ? 'right' : ''}"><strong>${result.correct ? '正确' : result.answer ? '待订正' : '未作答'}</strong>
-              ${result.answer ? `<span>你的答案 <code>${esc(result.answer)}</code></span>` : ''}</p>
+              ${result.answer ? `<span>你的答案 ${math(result.answer)}</span>` : ''}</p>
             <details class="exam-solution"><summary>展开逐步解析</summary>${solutionHTML(question)}</details>
           ` : `
             <label for="exam-${question.number}">${examInputHint(question)}</label>
