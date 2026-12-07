@@ -115,7 +115,7 @@
       d.querySelector('#study-guide-card').onclick=()=>{d.close();ctx.openGuide(p.topic);};
     };
     block.querySelector('[data-source-open]').onclick=()=>coverage(course,ctx.topics);
-    const heading=main.querySelector('.page-heading'),summary=document.createElement('section');summary.className='study-bank-summary';
+    const heading=main.querySelector('.page-heading, .practice-head'),summary=document.createElement('section');summary.className='study-bank-summary';
     const minutes=ctx.problems.map(q=>q.minutes);summary.innerHTML='<strong>'+ctx.problems.length+' '+T('题','problems')+' · '+ctx.topics.length+' '+T('个主题','topics')+' · '+Math.min(...minutes)+'–'+Math.max(...minutes)+' min / '+T('题','problem')+'</strong><button class="secondary">'+T('题库分布与模考用时','Bank distribution and exam timing')+'</button>';summary.querySelector('button').onclick=()=>bankOverview(ctx);heading?.after(summary);
     const levelButton=document.getElementById('hint-btn');if(levelButton)levelButton.textContent=[T('第 1 级：选法提示','Level 1: choose a method'),T('第 2 级：关键代换 / 拆分','Level 2: key substitution / decomposition'),T('第 3 级：展开完整步骤','Level 3: show full steps'),T('完整步骤已展开','Full steps revealed')][Math.min(3,r.hints)];
     if(r.needsReview){const progress=document.createElement('p');progress.className='study-retry-progress';progress.textContent=T('独立重练进度：','Independent retry progress: ')+(r.independentStreak||0)+'/2 · '+T('第一轮答对后，点击重新独立做开始第二轮；重复检查不累计。','After the first pass, start a fresh round. Repeated checks do not count.');block.append(progress);}

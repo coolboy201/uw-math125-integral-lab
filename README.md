@@ -69,3 +69,9 @@ An independent study tool, not an official UW product. Actual exam coverage depe
 PDFs are original review notes and exercises; official UW examinations are linked as references. Third-party rendering licenses are preserved in `vendor/`.
 
 Regenerate stable question ID validation after changing question banks: `node scripts/build-study-banks.cjs`. Then refresh translations and run the checks above. Shared study UI lives in `study-tools.js`, validation/merging in `study-state.js`. No backend or cloud sync is enabled by these features.
+
+## MATH 125 redesign integration
+
+The uploaded redesign is applied only to the Chinese and English MATH 125 home pages. Its local stylesheet is `math125-redesign.css`; MATH 124, MATH 126, CSE 121 and PDF/review pages keep their existing styles and content. The redesigned course menu links to the live MATH 124 and 126 sections, rather than the upload’s placeholder items. Current grading data, two-round review progression, backups, source notices, language switching, formula cards and MathML rendering are retained. Desktop and mobile drawers provide backup/import access. The original Worker/backend files from the upload are not required by GitHub Pages and are not installed.
+
+Optional redesign DOM checks (LinkeDOM 0.18.12 in a separate development install): `LINKEDOM_PATH=/absolute/path/to/linkedom node tests/check-redesign.cjs`. These verify navigation wiring, example insertion, retained two-round review state, formula-card navigation, exam reports, drawer controls, and style isolation; they do not emulate browser layout.
