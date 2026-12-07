@@ -115,7 +115,7 @@
       d.querySelector('#study-guide-card').onclick=()=>{d.close();ctx.openGuide(p.topic);};
     };
     block.querySelector('[data-source-open]').onclick=()=>coverage(course,ctx.topics);
-    const heading=main.querySelector('.page-heading'),summary=document.createElement('section');summary.className='study-bank-summary';
+    const heading=main.querySelector('.page-heading, .practice-head'),summary=document.createElement('section');summary.className='study-bank-summary';
     const minutes=ctx.problems.map(q=>q.minutes);summary.innerHTML='<strong>'+ctx.problems.length+' '+T("problem",'problems')+' · '+ctx.topics.length+' '+T("topics",'topics')+' · '+Math.min(...minutes)+'–'+Math.max(...minutes)+' min / '+T("problem",'problem')+'</strong><button class="secondary">'+T("Bank distribution and exam timing",'Bank distribution and exam timing')+'</button>';summary.querySelector('button').onclick=()=>bankOverview(ctx);heading?.after(summary);
     const levelButton=document.getElementById('hint-btn');if(levelButton)levelButton.textContent=[T("Level 1: choose a method",'Level 1: choose a method'),T("Level 2: key substitution / decomposition",'Level 2: key substitution / decomposition'),T("Level 3: show full steps",'Level 3: show full steps'),T("Full steps revealed",'Full steps revealed')][Math.min(3,r.hints)];
     if(r.needsReview){const progress=document.createElement('p');progress.className='study-retry-progress';progress.textContent=T("Independent retry progress: ",'Independent retry progress: ')+(r.independentStreak||0)+'/2 · '+T("After the first pass, start a fresh round. Repeated checks do not count.",'After the first pass, start a fresh round. Repeated checks do not count.');block.append(progress);}
