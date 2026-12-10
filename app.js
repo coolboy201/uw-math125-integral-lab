@@ -101,6 +101,7 @@ function renderSidebar() {
     '<nav class="drawer-topics" aria-label="选择积分主题">' + topicListHTML() + '</nav>' +
     '<div class="drawer-label">本课资源</div>' +
     '<a class="resource-link" href="stewart-review.html">复习专区<span>讲义与复习 PDF</span></a>' +
+    '<a class="resource-link" href="math125-materials.html">官方资料库<span>讲义、考前练习与答案</span></a>' +
     '<a class="resource-link" href="chapters.html">全册练习<span>Stewart 章节配套练习</span></a>' +
     '<div class="drawer-foot"><button id="drawer-about" class="text-button" type="button">题库说明与官方资料 ↗</button>' +
     '<button id="drawer-export" class="secondary" type="button">'+StudyTools.t('导出进度（JSON）','Export progress (JSON)')+'</button><button id="drawer-import" class="secondary" type="button">'+StudyTools.t('导入进度','Import progress')+'</button><small>'+StudyTools.t('记录保存在此浏览器，请定期备份。','Records stay in this browser; back up regularly.')+'</small></div>';
