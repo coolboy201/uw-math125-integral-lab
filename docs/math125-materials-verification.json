@@ -1,0 +1,376 @@
+{
+  "checked": "2026-12-09",
+  "source": "https://sites.math.washington.edu/~aloveles/Math125Materials/",
+  "files": [
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/exponentrules.pdf",
+      "pages": 2,
+      "sha256": "6fc87d65f853943c58ccb1a03411537c10c6fa2bb3133f95ad8eb0b46075cd8b"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/Trig Facts.pdf",
+      "pages": 1,
+      "sha256": "48c170af1803a2416b0bf2755673db76cbd71607ae62ccf7e644cefba3a0dabe"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/Calc1Review.pdf",
+      "pages": 2,
+      "sha256": "b85e09445d7dc800b22bf598eef9850bdd4609a6f1531e519174d04dd3c292b1"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/CalculusFactSheet2.pdf",
+      "pages": 1,
+      "sha256": "d8218076466a504d1ff5e992a6d4ba1e5995ea91d375454a641222b6001bfb68"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/4-9Lecture.pdf",
+      "pages": 8,
+      "sha256": "bf23338b4ee45d504baa727f86b73516afb6105de4963e9235f19de599a3dc9b"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/5-1Lecture.pdf",
+      "pages": 12,
+      "sha256": "df127cbf50f85bf7ad7106a335c40813d37acb6f9a9ba709413349ee1999c109"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/5-2Lecture.pdf",
+      "pages": 9,
+      "sha256": "196e5d2f72b10cd721435879e95d08051cd5751d7dd6c57f9f5415ad008bc78c"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/TestPrep1on4-9.pdf",
+      "pages": 2,
+      "sha256": "d61338da33b5395c56c0a54d10cb2b8abf27bd8334bcef8b5afa48d89542c7ab"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/TestPrep2on5-123.pdf",
+      "pages": 2,
+      "sha256": "518ae20770e366d1cdf359e49ea5de108d7de0cdf125f87d222ff86c24d359e6"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/4-9BasicAntiderivatives.pdf",
+      "pages": 1,
+      "sha256": "6b55890ef63fa5d01d7f9c256212560df8b3197c5140910aeac31058e06e8ccf"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/RiemannSums.pdf",
+      "pages": 2,
+      "sha256": "1a53822ab5fbe005385ba6c1aee3590a8059491705f86dc60094b7e9952aea8e"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/5-1RiemannApproximationStepsOverhead.pdf",
+      "pages": 2,
+      "sha256": "22a21a9e1100d4b99666ef19cb68eace2c21fe91fe8eb8b4471919757c165af8"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/5-34Lecture.pdf",
+      "pages": 10,
+      "sha256": "25da5ac0ba0ec784a92284f1c7a1c99db80622e22730485dd7f27f01a2d3a3de"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/5-45Lecture.pdf",
+      "pages": 10,
+      "sha256": "9589f053692a343448f31f2feb924a6e82980c4dea26cb3a5d5bce5d4f4ab6b1"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/TestPrep3on5-345.pdf",
+      "pages": 4,
+      "sha256": "13535f82abee4c0443a72d47fe24a493a79235b5a7374b75d4a0d231e8510839"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/w12m125substitution.pdf",
+      "pages": 1,
+      "sha256": "54d459d4038a07d8e8a154e9781b3c1234bead2d68a0e8168ed1822db5d14f18"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/BasicIntegralPage.pdf",
+      "pages": 3,
+      "sha256": "b4573fd2acb6aa6dd9c61fa472fa555e6900f49ed1b83c9c9e805392315bb228"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/BasicIntegralPageSolutions.pdf",
+      "pages": 3,
+      "sha256": "8a44e51b9f0b5e74fc0f41ae87325dbef78cc913598d37ae7856c2f7f8d5a2a8"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/uSubstitutionQuiz.pdf",
+      "pages": 1,
+      "sha256": "9bf20baac48d0f146c3778cb827559ed1598fb4bd0f6c2e670b8aeb144528ae6"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/uSubstitutionQuizSolns.pdf",
+      "pages": 1,
+      "sha256": "fb01c9749e0e664fb4c1dfd4d9957e3804fdac6c24b3292099d425fb6045049c"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/Chapter5.pdf",
+      "pages": 3,
+      "sha256": "db9cbd88561792aa9c56f1bc704bd49385ca16661d9bcd7899646e826fde2ef6"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/6-1Lecture.pdf",
+      "pages": 6,
+      "sha256": "0fc1de6aa8ae5eb47e31e3dcb2eeb5958d047d43c8087a88169461c8e5dd9718"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/6-2Lecture.pdf",
+      "pages": 7,
+      "sha256": "879829363562178621ac53b9c11ee151f73723b188663e3c4da909a78cc67b9d"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/6-3Lecture.pdf",
+      "pages": 8,
+      "sha256": "353dc74641170592d5afe1273bd6dd98722942b54b22ae002d5a079b441af827"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/TestPrep6-1to6-3.pdf",
+      "pages": 3,
+      "sha256": "7edbc38614ef781d74dedd73a6b03aaf0adeaa7a25b4ca31d90996d1542cad5a"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/Chapter6.pdf",
+      "pages": 2,
+      "sha256": "07afc2dc707a293da209a58886d3da80eb6a0dbb24cab41d2c8447e5eeaa72f0"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/AreaBetween.pdf",
+      "pages": 1,
+      "sha256": "e2835722ff8bc9bcf7fcdbfb0830285ea52191b35803f04f399c9ca12385992b"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/AreaBetweenSolutions.pdf",
+      "pages": 1,
+      "sha256": "bf4b5b9ac844bbb1fd353c1bc3cfbc4a5a545faef4ba486b2bd4ab37172076c3"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/6-4Lecture.pdf",
+      "pages": 6,
+      "sha256": "a89001a6c925062496a99fe1f0ab4e7f66fb99aff3a4b46865d47d87db649dfa"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/6-4 and 6-5 Lecture.pdf",
+      "pages": 8,
+      "sha256": "cbe12856a674ec5a68c2274ce8d2b8ce2a0455f5405bf14a46373992695d3ced"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/6-4 Fact Sheet.pdf",
+      "pages": 2,
+      "sha256": "4a9cb1d486178b79535f49d04bba3ecd6f30f41b31c657d0dbe605418cfee08d"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/m125WorkReview.pdf",
+      "pages": 3,
+      "sha256": "634cb7a9e617350646a39c55769a4a297cbea95f44590efa8f39667e0e6fb334"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/m125WorkReviewSolns.pdf",
+      "pages": 6,
+      "sha256": "faf94a2bfc8c29ca84b49e51bbde3ecd4bca3cbe9a5e4c7b8c6ae6d4729000c0"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/OldExamWorkProblems.pdf",
+      "pages": 6,
+      "sha256": "5aa1c0cf35735eda8cea70de97bdb8281b8e9626d2d7afb2becb465ef0ad7b20"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/OldExamWorkProblemsSolns.pdf",
+      "pages": 6,
+      "sha256": "e555e477c35f5151218c2406335a4c8ba7496f3817308f70d08e97b98d739d07"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/sp13m125WorkExamples.pdf",
+      "pages": 3,
+      "sha256": "0f9edc0e9feb2e0117c0dc01b39288e8cc2899142cefa5a2314d9862de90c00f"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/sp13m125WorkExamplesSolns.pdf",
+      "pages": 6,
+      "sha256": "6a3051474391666004131966f7fdb09a343f29ab97e93f49d053136b8b035dff"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/TestPrep6-4to6-5.pdf",
+      "pages": 3,
+      "sha256": "fc8da1993f33eb5f10204f5ecfa0e585c745ae782b7b63de40b0b44ce7ab7f2a"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/7-1Lecture.pdf",
+      "pages": 8,
+      "sha256": "b2e0f39cccb20681ce87ea9ff3eee864eaf73ae23cb5be471e32b72edab9cc01"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/7-2Lecture.pdf",
+      "pages": 9,
+      "sha256": "e461e052b3fffc60115d7fe7e3605798285f9145eff0fe03835a1853dd069aec"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/IntegrationByPartsPractice.pdf",
+      "pages": 1,
+      "sha256": "8c9324d39d49fb89b045883a61d007e3d6f30b9553887b4bfb58433294526def"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/m125bypartspracticesolutions.pdf",
+      "pages": 4,
+      "sha256": "b1db452423ef756674177d83feed1e6a7e6aeb43122c5d13e905f541f413839c"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/m125IntegrationByPartsChallenge.pdf",
+      "pages": 2,
+      "sha256": "0ace3f612140e3d51f931c66d75dcb030b7ee062350e26a47e21ced3eabd0da7"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/7-2Review.pdf",
+      "pages": 1,
+      "sha256": "2e9643615acefa0b2a23e79fe10b041ebe70dd15bcada2390715d57f4e49b106"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/TestPrep7-1to7-3.pdf",
+      "pages": 3,
+      "sha256": "431292dbe7a6ea964269187587ab3eea1dc6e65d5e71f1a0da4c8f06e819d613"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/7-2&7-3Lecture.pdf",
+      "pages": 9,
+      "sha256": "6b2d99ba049ead322f412079099c85c39a0ab5dfcbd1b4655ae6adc401c71ddf"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/7-3Lecture.pdf",
+      "pages": 5,
+      "sha256": "6261ede31dc5d10333e21f347cc0648687312c14fc336284c76ac2fa44d3722b"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/7-4Lecture.pdf",
+      "pages": 13,
+      "sha256": "9327d12e7903e86223b43dee2b914f05143670066ee4b589e88f44f88f7294ba"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/7-3Review.pdf",
+      "pages": 1,
+      "sha256": "b33d17ebeb27a68646cca7b468b72464e344f084956cca4545f28c842097e28e"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/7-2EssentialTrigIdentities.pdf",
+      "pages": 1,
+      "sha256": "8135fdcc24745dc4d2cd191175e84221648eefedf89de85d08658b339a8d224a"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/30RandomIntegralsFromOldSecondMidterms.pdf",
+      "pages": 3,
+      "sha256": "ad5e7e5f20ec2895f189b7b63bb4eb4828bf5bba919cf6e8be0b6ca711babe54"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/30RandomIntegralsSolns.pdf",
+      "pages": 3,
+      "sha256": "0154b256afd290dbba7ba696e2e67c4181e5c121a7100258844e7c0154fbbb2f"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/TestPrep7-4to7-5.pdf",
+      "pages": 4,
+      "sha256": "1e9eddbb3056ffbff627fc619d636f6f3ff33d95cc153084ea6f70d27593c726"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/7-5Lecture.pdf",
+      "pages": 6,
+      "sha256": "024b7b7133d811bfa8447605ba4618b3d3a2b29db618f0885b897254de14afc9"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/7-7Lecture.pdf",
+      "pages": 9,
+      "sha256": "f1f0529c791c33c38784a82cb5f11074c0aa4024f99dfe82baf34043ff4f4d0b"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/7-8Lecture.pdf",
+      "pages": 7,
+      "sha256": "10d3742a3df5d4ce65727e75c3c4b724f31e0f5a7db9e117017d29a7681be79f"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/7-5IntegralsReview.pdf",
+      "pages": 1,
+      "sha256": "3b073df65d226d97915b813b310eced9d78ffc379323f0a014db91b6f0459bdc"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/7-5IntegralsReviewSolns.pdf",
+      "pages": 3,
+      "sha256": "c3818aec2337bf798ad8239141d7249ac943dc50fa7536b8529eafb1dd9fcbd9"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/12IntegralexamplesFirstPage.pdf",
+      "pages": 1,
+      "sha256": "1a2e0bf24489d07a971265868264ec880d6bbe0e68532987cdd6608f6cd7e525"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/12integralexamplesSolns.pdf",
+      "pages": 3,
+      "sha256": "a3530d5cb61415150ba516769aaecbb12478422b1d38ba144f9508bc6a18dbaa"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/IntegrationTechniques.pdf",
+      "pages": 4,
+      "sha256": "36bd819a824c1802ce58acb03fdc0ab1ea96ffaffc915ebae89c1bd5e0681d06"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/Integration Methods Flowchart.pdf",
+      "pages": 2,
+      "sha256": "baaa54cf9759e412b7f1a79af3b38ecab2549924e24a34ad19808558ae5a97cd"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/EndOfChapter7.pdf",
+      "pages": 1,
+      "sha256": "d7fcaa8980f17f4cd39cf50b03865b0cc609d96ac625afa18bec817fa9b3cb52"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/8-1Lecture.pdf",
+      "pages": 9,
+      "sha256": "58e4c9691de28f16d8b410ca1ef22427e6b889c1c86b20cea88fda624a05c637"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/AfterExam2Material.pdf",
+      "pages": 2,
+      "sha256": "3c89e61754faa86468e3935dbadb7792e9f12b4e367ebbf12c233735b7fb75a5"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/TestPrep8-1to8-3.pdf",
+      "pages": 3,
+      "sha256": "ecad6f9cb422af430ca9c72bb4a5f8f71f61a7501fb2f942be1bf3e813d517e0"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/9-1Lecture.pdf",
+      "pages": 9,
+      "sha256": "eadce8b1e7d431aa63195d45b6b6ef6efb58429d4ca6f226eed4be0aa84f5966"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/9-3Lecture.pdf",
+      "pages": 6,
+      "sha256": "29f0db2957f02895925a664d437652f188196793c169104500720ac3a6c787f3"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/9-4Lecture.pdf",
+      "pages": 13,
+      "sha256": "ac1deb8da7de75f032876a3aac80c3b02725f0ea7989f46c144cb1cbc0f5a009"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/9-4Lecture2.pdf",
+      "pages": 4,
+      "sha256": "b2ff070efcbc579dd08e38d07452ceb60bfcd5616cb68fd89464b52b142970ac"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/TestPrepCh9.pdf",
+      "pages": 4,
+      "sha256": "37493ba91d5efd3d80bfb331e72bf4b739c66d61b6e3c9f168138a6ea0345fde"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/Exam1Review.pdf",
+      "pages": 2,
+      "sha256": "49cbe23d6d9d52899bff3e64a3815b722579722615d37130339f64a0e373725d"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/Exam2ReviewNotes - w19.pdf",
+      "pages": 8,
+      "sha256": "4887b656db88b2c46a70a98cc7fe6bc14ace1c08670402ad14bd04504618e8a0"
+    },
+    {
+      "url": "https://sites.math.washington.edu/~aloveles/Math125Materials/FinalReview.pdf",
+      "pages": 1,
+      "sha256": "2eafe5b7dcb0ecda79ffdb65e26c4216d5740fb95fffaa23ce2f09b5555535cf"
+    }
+  ]
+}

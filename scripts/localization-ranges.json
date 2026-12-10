@@ -116,697 +116,703 @@
     },
     {
       "start": 4463,
-      "end": 4546,
+      "end": 4552,
+      "value": "<a class=\"resource-link\" href=\"math125-materials.html\">官方资料库<span>讲义、考前练习与答案</span></a>",
+      "type": "string"
+    },
+    {
+      "start": 4559,
+      "end": 4642,
       "value": "<a class=\"resource-link\" href=\"chapters.html\">全册练习<span>Stewart 章节配套练习</span></a>",
       "type": "string"
     },
     {
-      "start": 4553,
-      "end": 4660,
+      "start": 4649,
+      "end": 4756,
       "value": "<div class=\"drawer-foot\"><button id=\"drawer-about\" class=\"text-button\" type=\"button\">题库说明与官方资料 ↗</button>",
       "type": "string"
     },
     {
-      "start": 4742,
-      "end": 4754,
+      "start": 4838,
+      "end": 4850,
       "value": "导出进度（JSON）",
       "type": "string"
     },
     {
-      "start": 4865,
-      "end": 4871,
+      "start": 4961,
+      "end": 4967,
       "value": "导入进度",
       "type": "string"
     },
     {
-      "start": 4923,
-      "end": 4941,
+      "start": 5019,
+      "end": 5037,
       "value": "记录保存在此浏览器，请定期备份。",
       "type": "string"
     },
     {
-      "start": 6558,
-      "end": 6573,
+      "start": 6654,
+      "end": 6669,
       "value": "练习室 <i>/</i> ",
       "type": "string"
     },
     {
-      "start": 6602,
-      "end": 6636,
+      "start": 6698,
+      "end": 6732,
       "value": "<span class=\"context-step\">第 <b>",
       "type": "string"
     },
     {
-      "start": 6677,
-      "end": 6688,
+      "start": 6773,
+      "end": 6784,
       "value": " 题</span>",
       "type": "string"
     },
     {
-      "start": 6825,
-      "end": 6858,
+      "start": 6921,
+      "end": 6954,
       "value": "<span class=\"context-note\">本主题 ",
       "type": "string"
     },
     {
-      "start": 6888,
-      "end": 6903,
+      "start": 6984,
+      "end": 6999,
       "value": " 已独立完成</span>",
       "type": "string"
     },
     {
-      "start": 7387,
-      "end": 7401,
+      "start": 7483,
+      "end": 7497,
       "value": "Midterm 2 加练",
       "type": "string"
     },
     {
-      "start": 7404,
-      "end": 7410,
+      "start": 7500,
+      "end": 7506,
       "value": "新增加练",
       "type": "string"
     },
     {
-      "start": 7848,
-      "end": 7877,
+      "start": 7944,
+      "end": 7973,
       "value": "<b class=\"new-badge\">新增</b>",
       "type": "string"
     },
     {
-      "start": 7938,
-      "end": 7942,
+      "start": 8034,
+      "end": 8038,
       "value": "进阶",
       "type": "string"
     },
     {
-      "start": 8205,
-      "end": 8224,
+      "start": 8301,
+      "end": 8320,
       "value": "计算下面的积分，写出你的最终答案。",
       "type": "string"
     },
     {
-      "start": 8273,
-      "end": 8402,
+      "start": 8369,
+      "end": 8498,
       "value": "<div class=\"formula\"><div class=\"formula-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"题目公式，可左右滑动\"><div class=\"formula-inner\">",
       "type": "string"
     },
     {
-      "start": 8461,
-      "end": 8484,
+      "start": 8557,
+      "end": 8580,
       "value": "<p class=\"domain\">区间：",
       "type": "string"
     },
     {
-      "start": 8710,
-      "end": 8795,
+      "start": 8806,
+      "end": 8891,
       "value": "<div class=\"answer-head\"><label for=\"answer\">你的答案</label><span class=\"answer-kind\">",
       "type": "string"
     },
     {
-      "start": 9238,
-      "end": 9312,
+      "start": 9334,
+      "end": 9408,
       "value": "<div class=\"answer-preview\" id=\"answer-preview\" aria-label=\"输入预览\"></div>",
       "type": "string"
     },
     {
-      "start": 9382,
-      "end": 9423,
+      "start": 9478,
+      "end": 9519,
       "value": "<span class=\"syntax-label\">可以这样写</span>",
       "type": "string"
     },
     {
-      "start": 9602,
-      "end": 9678,
+      "start": 9698,
+      "end": 9774,
       "value": "<button type=\"button\" class=\"syntax-help\" id=\"syntax-help\">输入说明 ?</button>",
       "type": "string"
     },
     {
-      "start": 9757,
-      "end": 9825,
+      "start": 9853,
+      "end": 9921,
       "value": "<button type=\"submit\" class=\"primary\">提交答案 <span>↵</span></button>",
       "type": "string"
     },
     {
-      "start": 9887,
-      "end": 9893,
+      "start": 9983,
+      "end": 9989,
       "value": "已检查 ",
       "type": "string"
     },
     {
-      "start": 9909,
-      "end": 9913,
+      "start": 10005,
+      "end": 10009,
       "value": " 次",
       "type": "string"
     },
     {
-      "start": 9916,
-      "end": 9932,
+      "start": 10012,
+      "end": 10028,
       "value": "先在纸上独立完成，再核对答案",
       "type": "string"
     },
     {
-      "start": 10235,
-      "end": 10327,
+      "start": 10331,
+      "end": 10423,
       "value": "<summary><span class=\"hint-summary-title\"><span aria-hidden=\"true\">✧</span>卡住了？一点提示</span>",
       "type": "string"
     },
     {
-      "start": 10396,
-      "end": 10404,
+      "start": 10492,
+      "end": 10500,
       "value": "/3 已展开",
       "type": "string"
     },
     {
-      "start": 10407,
-      "end": 10413,
+      "start": 10503,
+      "end": 10509,
       "value": "默认收起",
       "type": "string"
     },
     {
-      "start": 10485,
-      "end": 10537,
+      "start": 10581,
+      "end": 10633,
       "value": "<p class=\"hint-intro\">不必一次看完整个解法。先拿一个线索，继续自己试。</p>",
       "type": "string"
     },
     {
-      "start": 11034,
-      "end": 11043,
+      "start": 11130,
+      "end": 11139,
       "value": "给我第一个提示",
       "type": "string"
     },
     {
-      "start": 11062,
-      "end": 11071,
+      "start": 11158,
+      "end": 11167,
       "value": "提示已全部展开",
       "type": "string"
     },
     {
-      "start": 11074,
-      "end": 11082,
+      "start": 11170,
+      "end": 11178,
       "value": "再看一步提示",
       "type": "string"
     },
     {
-      "start": 11125,
-      "end": 11186,
+      "start": 11221,
+      "end": 11282,
       "value": "<small class=\"hint-footnote\">使用提示后，需连续两轮独立答对才计为已攻克。</small>",
       "type": "string"
     },
     {
-      "start": 11359,
-      "end": 11367,
+      "start": 11455,
+      "end": 11463,
       "value": "收起完整解答",
       "type": "string"
     },
     {
-      "start": 11370,
-      "end": 11378,
+      "start": 11466,
+      "end": 11474,
       "value": "查看完整解答",
       "type": "string"
     },
     {
-      "start": 11450,
-      "end": 11525,
+      "start": 11546,
+      "end": 11621,
       "value": "<button class=\"text-button\" type=\"button\" id=\"retry-btn\">↺ 重新独立做</button>",
       "type": "string"
     },
     {
-      "start": 11664,
-      "end": 11782,
+      "start": 11760,
+      "end": 11878,
       "value": "<section class=\"scratch-card\"><div><h3>解题草稿 <span>SCRATCHPAD</span></h3><span class=\"autosave-dot\">自动保存</span></div>",
       "type": "string"
     },
     {
-      "start": 11791,
-      "end": 11902,
+      "start": 11887,
+      "end": 11998,
       "value": "<textarea id=\"scratch\" rows=\"4\" aria-label=\"本题解题草稿\" placeholder=\"记下你的代换、u 和 dv，或卡住的那一步……\n也可以在纸上解题，这里留一句复盘。\">",
       "type": "string"
     },
     {
-      "start": 12084,
-      "end": 12101,
+      "start": 12180,
+      "end": 12197,
       "value": ">← 上一题</button>",
       "type": "string"
     },
     {
-      "start": 12110,
-      "end": 12159,
+      "start": 12206,
+      "end": 12255,
       "value": "<div class=\"problem-dots\" aria-label=\"当前主题的题目\">",
       "type": "string"
     },
     {
-      "start": 12324,
-      "end": 12342,
+      "start": 12420,
+      "end": 12438,
       "value": "\" aria-label=\"第 ",
       "type": "string"
     },
     {
-      "start": 12355,
-      "end": 12360,
+      "start": 12451,
+      "end": 12456,
       "value": " 题：",
       "type": "string"
     },
     {
-      "start": 12630,
-      "end": 12636,
+      "start": 12726,
+      "end": 12732,
       "value": "下一主题",
       "type": "string"
     },
     {
-      "start": 12639,
-      "end": 12644,
+      "start": 12735,
+      "end": 12740,
       "value": "下一题",
       "type": "string"
     },
     {
-      "start": 12731,
-      "end": 12803,
+      "start": 12827,
+      "end": 12899,
       "value": "<section class=\"progress-card\"><div class=\"small-label\">慢慢来，也在向前</div>",
       "type": "string"
     },
     {
-      "start": 13068,
-      "end": 13114,
+      "start": 13164,
+      "end": 13210,
       "value": " 道题</strong><small>已独立完成</small></div></div>",
       "type": "string"
     },
     {
-      "start": 13177,
-      "end": 13258,
+      "start": 13273,
+      "end": 13354,
       "value": " 道待巩固</span><button type=\"button\" id=\"go-review\">去回顾 ↗</button></div></section>",
       "type": "string"
     },
     {
-      "start": 13265,
-      "end": 13395,
+      "start": 13361,
+      "end": 13491,
       "value": "<div class=\"study-note\"><span aria-hidden=\"true\">✎</span><p>期中考试要展示过程。<br>答案对了，再问自己一句：<br><strong>“我为什么这样代换？”</strong></p></div>",
       "type": "string"
     },
     {
-      "start": 13402,
-      "end": 13457,
+      "start": 13498,
+      "end": 13553,
       "value": "<p class=\"check-note\">答案检查采用多点导数或数值核对，不能替代书面过程评分。</p>",
       "type": "string"
     },
     {
-      "start": 14566,
-      "end": 14580,
+      "start": 14662,
+      "end": 14676,
       "value": "查看了解答，需要独立重做",
       "type": "string"
     },
     {
-      "start": 15405,
-      "end": 15419,
+      "start": 15501,
+      "end": 15515,
       "value": "查看了解答，需要独立重做",
       "type": "string"
     },
     {
-      "start": 17176,
-      "end": 17206,
+      "start": 17272,
+      "end": 17302,
       "value": "<span>完整输入后，这里会显示公式预览</span>",
       "type": "string"
     },
     {
-      "start": 17510,
-      "end": 17517,
+      "start": 17606,
+      "end": 17613,
       "value": "独立完成！",
       "type": "string"
     },
     {
-      "start": 17520,
-      "end": 17535,
+      "start": 17616,
+      "end": 17631,
       "value": "答案正确，继续完成独立重练",
       "type": "string"
     },
     {
-      "start": 17549,
-      "end": 17557,
+      "start": 17645,
+      "end": 17653,
       "value": "检查输入格式",
       "type": "string"
     },
     {
-      "start": 17560,
-      "end": 17571,
+      "start": 17656,
+      "end": 17667,
       "value": "还差一点，再试一次",
       "type": "string"
     },
     {
-      "start": 17608,
-      "end": 17662,
+      "start": 17704,
+      "end": 17758,
       "value": "<p class=\"feedback-note\">错题需连续两轮独立答对；重复检查同一轮不累计。</p>",
       "type": "string"
     },
     {
-      "start": 17702,
-      "end": 17776,
+      "start": 17798,
+      "end": 17872,
       "value": "<a class=\"feedback-link\" href=\"#review\" data-view=\"review\">已记入错题回顾 →</a>",
       "type": "string"
     },
     {
-      "start": 18256,
-      "end": 18291,
+      "start": 18352,
+      "end": 18387,
       "value": "\" data-action=\"retry\">重试</button>",
       "type": "string"
     },
     {
-      "start": 18298,
-      "end": 18376,
+      "start": 18394,
+      "end": 18472,
       "value": "<button type=\"button\" class=\"secondary\" data-action=\"solution\">查看解析</button>",
       "type": "string"
     },
     {
-      "start": 18450,
-      "end": 18487,
+      "start": 18546,
+      "end": 18583,
       "value": "\" data-action=\"next\">下一题 →</button>",
       "type": "string"
     },
     {
-      "start": 18630,
-      "end": 18646,
+      "start": 18726,
+      "end": 18742,
       "value": "先输入你的答案，再点击检查。",
       "type": "string"
     },
     {
-      "start": 18911,
-      "end": 18929,
+      "start": 19007,
+      "end": 19025,
       "value": "借助提示或解答完成，需要独立重做",
       "type": "string"
     },
     {
-      "start": 19298,
-      "end": 19381,
+      "start": 19394,
+      "end": 19477,
       "value": "<div class=\"solution-content\"><div class=\"small-label\">完整解答 · 先理解，再合上重做</div><ol>",
       "type": "string"
     },
     {
-      "start": 19458,
-      "end": 19474,
+      "start": 19554,
+      "end": 19570,
       "value": "<p>输入参考：<code>",
       "type": "string"
     },
     {
-      "start": 19837,
-      "end": 19861,
+      "start": 19933,
+      "end": 19957,
       "value": "错题回顾 <i>/</i> 把卡住的地方练熟",
       "type": "string"
     },
     {
-      "start": 20796,
-      "end": 20814,
+      "start": 20892,
+      "end": 20910,
       "value": "使用过提示，需要连续两轮独立完成",
       "type": "string"
     },
     {
-      "start": 20836,
-      "end": 20867,
+      "start": 20932,
+      "end": 20963,
       "value": "<div class=\"last-answer\">上次的答案 ",
       "type": "template"
     },
     {
-      "start": 20899,
-      "end": 20942,
+      "start": 20995,
+      "end": 21038,
       "value": "</div><div class=\"review-action\"><span>已检查 ",
       "type": "template"
     },
     {
-      "start": 20955,
-      "end": 21000,
+      "start": 21051,
+      "end": 21096,
       "value": " 次</span><button class=\"primary\" data-retry=\"",
       "type": "template"
     },
     {
-      "start": 21007,
-      "end": 21040,
+      "start": 21103,
+      "end": 21136,
       "value": "\">独立重做 ↗</button></div></article>",
       "type": "template"
     },
     {
-      "start": 21133,
-      "end": 21145,
+      "start": 21229,
+      "end": 21241,
       "value": "这里还没有待巩固的题",
       "type": "string"
     },
     {
-      "start": 21146,
-      "end": 21158,
+      "start": 21242,
+      "end": 21254,
       "value": "攻克记录，会慢慢积累",
       "type": "string"
     },
     {
-      "start": 21194,
-      "end": 21216,
+      "start": 21290,
+      "end": 21312,
       "value": "继续独立练习。卡住的题会自动收集在这里。",
       "type": "string"
     },
     {
-      "start": 21217,
-      "end": 21241,
+      "start": 21313,
+      "end": 21337,
       "value": "每题连续两轮独立答对后，会留下你的攻克记录。",
       "type": "string"
     },
     {
-      "start": 21242,
-      "end": 21311,
+      "start": 21338,
+      "end": 21407,
       "value": "</p><button class=\"primary\" id=\"empty-practice\">回练习室 →</button></div>",
       "type": "template"
     },
     {
-      "start": 19884,
-      "end": 20084,
+      "start": 19980,
+      "end": 20180,
       "value": "<section class=\"page-heading\"><div><div class=\"eyebrow\">LEARN FROM EVERY ATTEMPT</div><h1>错过一次，弄懂一次<span>。</span></h1><p>答错、用过提示或看过解答的题，需要连续两轮独立答对才能移出待巩固列表。</p></div><div class=\"heading-stat\"><strong>",
       "type": "template"
     },
     {
-      "start": 20097,
-      "end": 20241,
+      "start": 20193,
+      "end": 20337,
       "value": "<span> 道</span></strong><small>等你重新攻克</small></div></section><div class=\"review-toolbar\"><div class=\"tabs\"><button data-filter=\"pending\" class=\"",
       "type": "template"
     },
     {
-      "start": 20280,
-      "end": 20292,
+      "start": 20376,
+      "end": 20388,
       "value": "\">待巩固 <span>",
       "type": "template"
     },
     {
-      "start": 20399,
-      "end": 20451,
+      "start": 20495,
+      "end": 20547,
       "value": "\">已攻克</button></div><span>重做时会清空本题答案与提示</span></div>",
       "type": "template"
     },
     {
-      "start": 21649,
-      "end": 21678,
+      "start": 21745,
+      "end": 21774,
       "value": "分部积分 · Integration by parts",
       "type": "string"
     },
     {
-      "start": 21702,
-      "end": 21779,
+      "start": 21798,
+      "end": 21875,
       "value": "u 通常选求导后变简单的部分，例如 ln(x)、反三角函数、多项式。dv 要能直接积分。遇到 e^x 与三角函数的乘积，留意第二次分部后原积分会回来。",
       "type": "string"
     },
     {
-      "start": 21794,
-      "end": 21828,
+      "start": 21890,
+      "end": 21924,
       "value": "三角函数积分 · Trigonometric integrals",
       "type": "string"
     },
     {
-      "start": 21830,
-      "end": 21842,
+      "start": 21926,
+      "end": 21938,
       "value": "先看幂次，再选恒等式",
       "type": "string"
     },
     {
-      "start": 21844,
-      "end": 21927,
+      "start": 21940,
+      "end": 22023,
       "value": "sin 或 cos 有奇数次幂时，保留一个因子给 du。两者都是偶数次幂时，用降幂公式。tan/sec 的组合可留 sec²(x) 或 sec(x)tan(x)。",
       "type": "string"
     },
     {
-      "start": 21941,
-      "end": 21976,
+      "start": 22037,
+      "end": 22072,
       "value": "三角代换 · Trigonometric substitution",
       "type": "string"
     },
     {
-      "start": 21978,
-      "end": 21991,
+      "start": 22074,
+      "end": 22087,
       "value": "根式结构，决定代换方向",
       "type": "string"
     },
     {
-      "start": 21993,
-      "end": 22102,
+      "start": 22089,
+      "end": 22198,
       "value": "√(a² − x²)：x = a sin(θ)；√(a² + x²)：x = a tan(θ)；√(x² − a²)：x = a sec(θ)。a > 0。总是写出 dx，选择 θ 区间处理符号，最后用三角形回代。",
       "type": "string"
     },
     {
-      "start": 22115,
-      "end": 22141,
+      "start": 22211,
+      "end": 22237,
       "value": "部分分式 · Partial fractions",
       "type": "string"
     },
     {
-      "start": 22143,
-      "end": 22156,
+      "start": 22239,
+      "end": 22252,
       "value": "先做长除法，再完整列项",
       "type": "string"
     },
     {
-      "start": 22158,
-      "end": 22220,
+      "start": 22254,
+      "end": 22316,
       "value": "只有分子次数低于分母，才能直接分解。重复因子每一次幂都要列项；不可约二次因子的分子写 Bx + D。对数积分记得绝对值。",
       "type": "string"
     },
     {
-      "start": 22239,
-      "end": 22261,
+      "start": 22335,
+      "end": 22357,
       "value": "综合题 · Mixed practice",
       "type": "string"
     },
     {
-      "start": 22263,
-      "end": 22276,
+      "start": 22359,
+      "end": 22372,
       "value": "设式正确，才有后续计算",
       "type": "string"
     },
     {
-      "start": 22278,
-      "end": 22369,
+      "start": 22374,
+      "end": 22465,
       "value": "反常积分先写极限，不能直接把 ∞ 代进原函数。Simpson’s rule 要用偶数 n，权重为 1、4、2、4、…、2、4、1，外乘 Δx/3。Work 题先确定微小力和距离。",
       "type": "string"
     },
     {
-      "start": 22433,
-      "end": 22453,
+      "start": 22529,
+      "end": 22549,
       "value": "方法速查 <i>/</i> 随用随看",
       "type": "string"
     },
     {
-      "start": 22876,
-      "end": 22908,
+      "start": 22972,
+      "end": 23004,
       "value": "\">练一道这个主题的题 ↗</button></article>",
       "type": "template"
     },
     {
-      "start": 22476,
-      "end": 22662,
+      "start": 22572,
+      "end": 22758,
       "value": "<section class=\"page-heading\"><div><div class=\"eyebrow\">YOUR INTEGRATION TOOLKIT</div><h1>先识别，再动手<span>。</span></h1><p>不确定从哪一步开始时，先辨认被积函数的结构。</p></div></section><div class=\"method-grid\">",
       "type": "template"
     },
     {
-      "start": 22920,
-      "end": 23143,
+      "start": 23016,
+      "end": 23239,
       "value": "</div><div class=\"source-banner\"><span>↗</span><div><strong>以官方资料校准，用原创变式练习</strong><p>已参考 UW 2025 Winter / 2024 Autumn Midterm 2；你的具体考试范围以本节课老师通知为准。</p></div><button id=\"guide-sources\" class=\"secondary\">查看资料</button></div>",
       "type": "template"
     },
     {
-      "start": 23426,
-      "end": 23435,
+      "start": 23522,
+      "end": 23531,
       "value": "答案怎么输入？",
       "type": "string"
     },
     {
-      "start": 23437,
-      "end": 23480,
+      "start": 23533,
+      "end": 23576,
       "value": "<p>支持常见的等价写法。所有三角函数使用弧度。先看输入框下方的公式预览。</p>",
       "type": "string"
     },
     {
-      "start": 23487,
-      "end": 23553,
+      "start": 23583,
+      "end": 23649,
       "value": "<table><thead><tr><th>数学含义</th><th>输入方式</th></tr></thead><tbody>",
       "type": "string"
     },
     {
-      "start": 23562,
-      "end": 23566,
+      "start": 23658,
+      "end": 23662,
       "value": "乘法",
       "type": "string"
     },
     {
-      "start": 23568,
-      "end": 23578,
+      "start": 23664,
+      "end": 23674,
       "value": "2*x 或 2x",
       "type": "string"
     },
     {
-      "start": 23582,
-      "end": 23586,
+      "start": 23678,
+      "end": 23682,
       "value": "分数",
       "type": "string"
     },
     {
-      "start": 23605,
-      "end": 23609,
+      "start": 23701,
+      "end": 23705,
       "value": "次幂",
       "type": "string"
     },
     {
-      "start": 23629,
-      "end": 23634,
+      "start": 23725,
+      "end": 23730,
       "value": "平方根",
       "type": "string"
     },
     {
-      "start": 23658,
-      "end": 23668,
+      "start": 23754,
+      "end": 23764,
       "value": "自然对数与绝对值",
       "type": "string"
     },
     {
-      "start": 23686,
-      "end": 23693,
+      "start": 23782,
+      "end": 23789,
       "value": "反三角函数",
       "type": "string"
     },
     {
-      "start": 23724,
-      "end": 23732,
+      "start": 23820,
+      "end": 23828,
       "value": "指数与圆周率",
       "type": "string"
     },
     {
-      "start": 23764,
-      "end": 23770,
+      "start": 23860,
+      "end": 23866,
       "value": "积分常数",
       "type": "string"
     },
     {
-      "start": 23772,
-      "end": 23782,
+      "start": 23868,
+      "end": 23878,
       "value": "+ C（可省略）",
       "type": "string"
     },
     {
-      "start": 23883,
-      "end": 23951,
+      "start": 23979,
+      "end": 24047,
       "value": "</tbody></table><p>不定积分用多点导数检查，允许相差常数的答案。定积分检查数值，微分方程的初值解检查函数值和导数。",
       "type": "string"
     },
     {
-      "start": 23958,
-      "end": 24006,
+      "start": 24054,
+      "end": 24102,
       "value": "此检查是练习反馈，不能验证完整证明，也不能代替老师对过程的评分。错误格式不计入错题。</p>",
       "type": "string"
     },
     {
-      "start": 24038,
-      "end": 24049,
+      "start": 24134,
+      "end": 24145,
       "value": "题库说明与官方资料",
       "type": "string"
     },
     {
-      "start": 24051,
-      "end": 24079,
+      "start": 24147,
+      "end": 24175,
       "value": "<p>这是个人学习练习工具，非 UW 官方产品。当前共 ",
       "type": "template"
     },
     {
-      "start": 24097,
-      "end": 25084,
+      "start": 24193,
+      "end": 25180,
       "value": " 道原创练习，并附 Midterm 2 和 Final 模拟卷。题型、分值与步骤数参考以下官方材料。</p><ul><li><a target=\"_blank\" rel=\"noopener\" href=\"https://sites.math.washington.edu/~m125/Quizzes/Q8.php\">UW MATH 125 · Midterm 2 官方试卷档案 ↗</a></li><li><a target=\"_blank\" rel=\"noopener\" href=\"https://sites.math.washington.edu/~m125/Quizzes/week8/win25_Camacho_mid2.pdf\">Winter 2025 · Camacho Midterm 2 ↗</a></li><li><a target=\"_blank\" rel=\"noopener\" href=\"https://sites.math.washington.edu/~m125/Quizzes/week8/aut24_pezzoli_mid2.pdf\">Autumn 2024 · Pezzoli Midterm 2 ↗</a></li><li><a target=\"_blank\" rel=\"noopener\" href=\"https://sites.math.washington.edu/~m125/Quizzes/Q10.php\">UW MATH 125 · Final 官方试卷档案 ↗</a></li><li><a target=\"_blank\" rel=\"noopener\" href=\"https://sites.math.washington.edu/~m125/index.php\">Autumn 2026 官方课程安排 ↗</a></li></ul><p>不同教师与学期的范围可能不同。考试范围以你所在班级的公告为准。</p><p>练习进度、草稿和错题只保存在当前浏览器，不会同步到其他设备。清除浏览器数据会删除这些记录。公开链接可供任何人使用。</p><div class=\"data-controls\"><button class=\"secondary\" id=\"export-data\">导出练习记录</button></div>",
       "type": "template"
     }
@@ -8676,6 +8682,1294 @@
       "start": 5369,
       "end": 5374,
       "value": "已答 ",
+      "type": "string"
+    }
+  ],
+  "math125-materials-data.js": [
+    {
+      "start": 61,
+      "end": 65,
+      "value": "基础",
+      "type": "string"
+    },
+    {
+      "start": 79,
+      "end": 83,
+      "value": "速查",
+      "type": "string"
+    },
+    {
+      "start": 98,
+      "end": 107,
+      "value": "分数与指数运算",
+      "type": "string"
+    },
+    {
+      "start": 125,
+      "end": 129,
+      "value": "先修",
+      "type": "string"
+    },
+    {
+      "start": 357,
+      "end": 361,
+      "value": "基础",
+      "type": "string"
+    },
+    {
+      "start": 375,
+      "end": 379,
+      "value": "速查",
+      "type": "string"
+    },
+    {
+      "start": 394,
+      "end": 405,
+      "value": "单位圆与三角恒等式",
+      "type": "string"
+    },
+    {
+      "start": 423,
+      "end": 427,
+      "value": "先修",
+      "type": "string"
+    },
+    {
+      "start": 664,
+      "end": 668,
+      "value": "基础",
+      "type": "string"
+    },
+    {
+      "start": 682,
+      "end": 686,
+      "value": "复习",
+      "type": "string"
+    },
+    {
+      "start": 701,
+      "end": 713,
+      "value": "微积分 I 基础回顾",
+      "type": "string"
+    },
+    {
+      "start": 731,
+      "end": 735,
+      "value": "先修",
+      "type": "string"
+    },
+    {
+      "start": 958,
+      "end": 962,
+      "value": "基础",
+      "type": "string"
+    },
+    {
+      "start": 976,
+      "end": 980,
+      "value": "速查",
+      "type": "string"
+    },
+    {
+      "start": 995,
+      "end": 1011,
+      "value": "微积分 I 与 II 公式表",
+      "type": "string"
+    },
+    {
+      "start": 1029,
+      "end": 1033,
+      "value": "综合",
+      "type": "string"
+    },
+    {
+      "start": 1271,
+      "end": 1277,
+      "value": "积分基础",
+      "type": "string"
+    },
+    {
+      "start": 1291,
+      "end": 1295,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 1310,
+      "end": 1319,
+      "value": "原函数与加速度",
+      "type": "string"
+    },
+    {
+      "start": 1576,
+      "end": 1582,
+      "value": "积分基础",
+      "type": "string"
+    },
+    {
+      "start": 1596,
+      "end": 1600,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 1615,
+      "end": 1623,
+      "value": "面积与黎曼和",
+      "type": "string"
+    },
+    {
+      "start": 1870,
+      "end": 1876,
+      "value": "积分基础",
+      "type": "string"
+    },
+    {
+      "start": 1890,
+      "end": 1894,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 1909,
+      "end": 1924,
+      "value": "定积分与微积分基本定理 I",
+      "type": "string"
+    },
+    {
+      "start": 2181,
+      "end": 2187,
+      "value": "积分基础",
+      "type": "string"
+    },
+    {
+      "start": 2201,
+      "end": 2205,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 2220,
+      "end": 2238,
+      "value": "微积分基本定理 II 与不定积分",
+      "type": "string"
+    },
+    {
+      "start": 2500,
+      "end": 2506,
+      "value": "积分基础",
+      "type": "string"
+    },
+    {
+      "start": 2520,
+      "end": 2524,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 2539,
+      "end": 2549,
+      "value": "净变化与换元积分",
+      "type": "string"
+    },
+    {
+      "start": 2807,
+      "end": 2813,
+      "value": "积分基础",
+      "type": "string"
+    },
+    {
+      "start": 2827,
+      "end": 2831,
+      "value": "速查",
+      "type": "string"
+    },
+    {
+      "start": 2846,
+      "end": 2854,
+      "value": "基本原函数表",
+      "type": "string"
+    },
+    {
+      "start": 3118,
+      "end": 3124,
+      "value": "积分基础",
+      "type": "string"
+    },
+    {
+      "start": 3138,
+      "end": 3142,
+      "value": "复习",
+      "type": "string"
+    },
+    {
+      "start": 3157,
+      "end": 3164,
+      "value": "黎曼和图解",
+      "type": "string"
+    },
+    {
+      "start": 3415,
+      "end": 3421,
+      "value": "积分基础",
+      "type": "string"
+    },
+    {
+      "start": 3435,
+      "end": 3439,
+      "value": "速查",
+      "type": "string"
+    },
+    {
+      "start": 3454,
+      "end": 3463,
+      "value": "黎曼和计算步骤",
+      "type": "string"
+    },
+    {
+      "start": 3743,
+      "end": 3749,
+      "value": "积分基础",
+      "type": "string"
+    },
+    {
+      "start": 3763,
+      "end": 3767,
+      "value": "复习",
+      "type": "string"
+    },
+    {
+      "start": 3782,
+      "end": 3793,
+      "value": "换元法的概念与原理",
+      "type": "string"
+    },
+    {
+      "start": 4058,
+      "end": 4064,
+      "value": "积分基础",
+      "type": "string"
+    },
+    {
+      "start": 4078,
+      "end": 4082,
+      "value": "复习",
+      "type": "string"
+    },
+    {
+      "start": 4097,
+      "end": 4108,
+      "value": "第 5 章综合复习",
+      "type": "string"
+    },
+    {
+      "start": 4351,
+      "end": 4357,
+      "value": "积分应用",
+      "type": "string"
+    },
+    {
+      "start": 4371,
+      "end": 4375,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 4390,
+      "end": 4400,
+      "value": "两曲线之间的面积",
+      "type": "string"
+    },
+    {
+      "start": 4644,
+      "end": 4650,
+      "value": "积分应用",
+      "type": "string"
+    },
+    {
+      "start": 4664,
+      "end": 4668,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 4683,
+      "end": 4696,
+      "value": "截面、圆盘与垫圈求体积",
+      "type": "string"
+    },
+    {
+      "start": 4954,
+      "end": 4960,
+      "value": "积分应用",
+      "type": "string"
+    },
+    {
+      "start": 4974,
+      "end": 4978,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 4993,
+      "end": 5001,
+      "value": "圆柱壳求体积",
+      "type": "string"
+    },
+    {
+      "start": 5255,
+      "end": 5261,
+      "value": "积分应用",
+      "type": "string"
+    },
+    {
+      "start": 5275,
+      "end": 5279,
+      "value": "复习",
+      "type": "string"
+    },
+    {
+      "start": 5294,
+      "end": 5305,
+      "value": "面积与体积综合复习",
+      "type": "string"
+    },
+    {
+      "start": 5554,
+      "end": 5560,
+      "value": "积分应用",
+      "type": "string"
+    },
+    {
+      "start": 5574,
+      "end": 5578,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 5593,
+      "end": 5604,
+      "value": "变力做功与应用建模",
+      "type": "string"
+    },
+    {
+      "start": 5857,
+      "end": 5863,
+      "value": "积分应用",
+      "type": "string"
+    },
+    {
+      "start": 5877,
+      "end": 5881,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 5896,
+      "end": 5906,
+      "value": "做功与函数平均值",
+      "type": "string"
+    },
+    {
+      "start": 6167,
+      "end": 6173,
+      "value": "积分应用",
+      "type": "string"
+    },
+    {
+      "start": 6187,
+      "end": 6191,
+      "value": "速查",
+      "type": "string"
+    },
+    {
+      "start": 6206,
+      "end": 6215,
+      "value": "做功模型速查表",
+      "type": "string"
+    },
+    {
+      "start": 6466,
+      "end": 6472,
+      "value": "积分技巧",
+      "type": "string"
+    },
+    {
+      "start": 6486,
+      "end": 6490,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 6505,
+      "end": 6511,
+      "value": "分部积分",
+      "type": "string"
+    },
+    {
+      "start": 6757,
+      "end": 6763,
+      "value": "积分技巧",
+      "type": "string"
+    },
+    {
+      "start": 6777,
+      "end": 6781,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 6796,
+      "end": 6802,
+      "value": "三角积分",
+      "type": "string"
+    },
+    {
+      "start": 7055,
+      "end": 7061,
+      "value": "积分技巧",
+      "type": "string"
+    },
+    {
+      "start": 7075,
+      "end": 7079,
+      "value": "复习",
+      "type": "string"
+    },
+    {
+      "start": 7094,
+      "end": 7103,
+      "value": "三角积分复习表",
+      "type": "string"
+    },
+    {
+      "start": 7357,
+      "end": 7363,
+      "value": "积分技巧",
+      "type": "string"
+    },
+    {
+      "start": 7377,
+      "end": 7381,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 7396,
+      "end": 7409,
+      "value": "三角积分与三角代换导入",
+      "type": "string"
+    },
+    {
+      "start": 7696,
+      "end": 7702,
+      "value": "积分技巧",
+      "type": "string"
+    },
+    {
+      "start": 7716,
+      "end": 7720,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 7735,
+      "end": 7741,
+      "value": "三角代换",
+      "type": "string"
+    },
+    {
+      "start": 7993,
+      "end": 7999,
+      "value": "积分技巧",
+      "type": "string"
+    },
+    {
+      "start": 8013,
+      "end": 8017,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 8032,
+      "end": 8040,
+      "value": "部分分式分解",
+      "type": "string"
+    },
+    {
+      "start": 8284,
+      "end": 8290,
+      "value": "积分技巧",
+      "type": "string"
+    },
+    {
+      "start": 8304,
+      "end": 8308,
+      "value": "复习",
+      "type": "string"
+    },
+    {
+      "start": 8323,
+      "end": 8332,
+      "value": "三角代换复习表",
+      "type": "string"
+    },
+    {
+      "start": 8590,
+      "end": 8596,
+      "value": "积分技巧",
+      "type": "string"
+    },
+    {
+      "start": 8610,
+      "end": 8614,
+      "value": "速查",
+      "type": "string"
+    },
+    {
+      "start": 8629,
+      "end": 8641,
+      "value": "三角恒等式与代换模板",
+      "type": "string"
+    },
+    {
+      "start": 8938,
+      "end": 8944,
+      "value": "积分技巧",
+      "type": "string"
+    },
+    {
+      "start": 8958,
+      "end": 8962,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 8977,
+      "end": 8988,
+      "value": "积分策略与综合选法",
+      "type": "string"
+    },
+    {
+      "start": 9240,
+      "end": 9246,
+      "value": "积分技巧",
+      "type": "string"
+    },
+    {
+      "start": 9260,
+      "end": 9264,
+      "value": "复习",
+      "type": "string"
+    },
+    {
+      "start": 9279,
+      "end": 9289,
+      "value": "积分技巧综合复习",
+      "type": "string"
+    },
+    {
+      "start": 9559,
+      "end": 9565,
+      "value": "积分技巧",
+      "type": "string"
+    },
+    {
+      "start": 9579,
+      "end": 9583,
+      "value": "速查",
+      "type": "string"
+    },
+    {
+      "start": 9598,
+      "end": 9609,
+      "value": "积分方法选择流程图",
+      "type": "string"
+    },
+    {
+      "start": 9887,
+      "end": 9896,
+      "value": "数值与反常积分",
+      "type": "string"
+    },
+    {
+      "start": 9910,
+      "end": 9914,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 9929,
+      "end": 9938,
+      "value": "数值积分与近似",
+      "type": "string"
+    },
+    {
+      "start": 10185,
+      "end": 10194,
+      "value": "数值与反常积分",
+      "type": "string"
+    },
+    {
+      "start": 10208,
+      "end": 10212,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 10227,
+      "end": 10233,
+      "value": "反常积分",
+      "type": "string"
+    },
+    {
+      "start": 10477,
+      "end": 10486,
+      "value": "数值与反常积分",
+      "type": "string"
+    },
+    {
+      "start": 10500,
+      "end": 10504,
+      "value": "复习",
+      "type": "string"
+    },
+    {
+      "start": 10519,
+      "end": 10531,
+      "value": "数值积分与敛散性复习",
+      "type": "string"
+    },
+    {
+      "start": 10802,
+      "end": 10809,
+      "value": "期末后半程",
+      "type": "string"
+    },
+    {
+      "start": 10823,
+      "end": 10827,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 10842,
+      "end": 10846,
+      "value": "弧长",
+      "type": "string"
+    },
+    {
+      "start": 11082,
+      "end": 11089,
+      "value": "期末后半程",
+      "type": "string"
+    },
+    {
+      "start": 11103,
+      "end": 11107,
+      "value": "复习",
+      "type": "string"
+    },
+    {
+      "start": 11122,
+      "end": 11137,
+      "value": "第 8、9 章期末综合复习",
+      "type": "string"
+    },
+    {
+      "start": 11412,
+      "end": 11419,
+      "value": "期末后半程",
+      "type": "string"
+    },
+    {
+      "start": 11433,
+      "end": 11437,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 11452,
+      "end": 11462,
+      "value": "微分方程与方向场",
+      "type": "string"
+    },
+    {
+      "start": 11731,
+      "end": 11738,
+      "value": "期末后半程",
+      "type": "string"
+    },
+    {
+      "start": 11752,
+      "end": 11756,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 11771,
+      "end": 11780,
+      "value": "可分离微分方程",
+      "type": "string"
+    },
+    {
+      "start": 12038,
+      "end": 12045,
+      "value": "期末后半程",
+      "type": "string"
+    },
+    {
+      "start": 12059,
+      "end": 12063,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 12078,
+      "end": 12090,
+      "value": "增长、衰减与冷却模型",
+      "type": "string"
+    },
+    {
+      "start": 12349,
+      "end": 12356,
+      "value": "期末后半程",
+      "type": "string"
+    },
+    {
+      "start": 12370,
+      "end": 12374,
+      "value": "讲义",
+      "type": "string"
+    },
+    {
+      "start": 12389,
+      "end": 12402,
+      "value": "混合问题与空气阻力模型",
+      "type": "string"
+    },
+    {
+      "start": 12661,
+      "end": 12667,
+      "value": "考试复习",
+      "type": "string"
+    },
+    {
+      "start": 12681,
+      "end": 12685,
+      "value": "复习",
+      "type": "string"
+    },
+    {
+      "start": 12700,
+      "end": 12711,
+      "value": "期中 1 复习笔记",
+      "type": "string"
+    },
+    {
+      "start": 12964,
+      "end": 12970,
+      "value": "考试复习",
+      "type": "string"
+    },
+    {
+      "start": 12984,
+      "end": 12988,
+      "value": "复习",
+      "type": "string"
+    },
+    {
+      "start": 13003,
+      "end": 13016,
+      "value": "期中 2 历史复习笔记",
+      "type": "string"
+    },
+    {
+      "start": 13291,
+      "end": 13297,
+      "value": "考试复习",
+      "type": "string"
+    },
+    {
+      "start": 13311,
+      "end": 13315,
+      "value": "速查",
+      "type": "string"
+    },
+    {
+      "start": 13330,
+      "end": 13338,
+      "value": "期末复习清单",
+      "type": "string"
+    },
+    {
+      "start": 13356,
+      "end": 13360,
+      "value": "综合",
+      "type": "string"
+    },
+    {
+      "start": 13585,
+      "end": 13591,
+      "value": "积分基础",
+      "type": "string"
+    },
+    {
+      "start": 13605,
+      "end": 13611,
+      "value": "考前练习",
+      "type": "string"
+    },
+    {
+      "start": 13626,
+      "end": 13635,
+      "value": "原函数考前练习",
+      "type": "string"
+    },
+    {
+      "start": 13895,
+      "end": 13901,
+      "value": "积分基础",
+      "type": "string"
+    },
+    {
+      "start": 13915,
+      "end": 13921,
+      "value": "考前练习",
+      "type": "string"
+    },
+    {
+      "start": 13936,
+      "end": 13950,
+      "value": "定积分与基本定理考前练习",
+      "type": "string"
+    },
+    {
+      "start": 14227,
+      "end": 14233,
+      "value": "积分基础",
+      "type": "string"
+    },
+    {
+      "start": 14247,
+      "end": 14253,
+      "value": "考前练习",
+      "type": "string"
+    },
+    {
+      "start": 14268,
+      "end": 14281,
+      "value": "基本定理与换元考前练习",
+      "type": "string"
+    },
+    {
+      "start": 14553,
+      "end": 14559,
+      "value": "积分应用",
+      "type": "string"
+    },
+    {
+      "start": 14573,
+      "end": 14579,
+      "value": "考前练习",
+      "type": "string"
+    },
+    {
+      "start": 14594,
+      "end": 14605,
+      "value": "面积与体积考前练习",
+      "type": "string"
+    },
+    {
+      "start": 14873,
+      "end": 14879,
+      "value": "积分应用",
+      "type": "string"
+    },
+    {
+      "start": 14893,
+      "end": 14899,
+      "value": "考前练习",
+      "type": "string"
+    },
+    {
+      "start": 14914,
+      "end": 14926,
+      "value": "做功与平均值考前练习",
+      "type": "string"
+    },
+    {
+      "start": 15201,
+      "end": 15207,
+      "value": "积分技巧",
+      "type": "string"
+    },
+    {
+      "start": 15221,
+      "end": 15227,
+      "value": "考前练习",
+      "type": "string"
+    },
+    {
+      "start": 15242,
+      "end": 15257,
+      "value": "分部积分与三角代换考前练习",
+      "type": "string"
+    },
+    {
+      "start": 15546,
+      "end": 15552,
+      "value": "积分技巧",
+      "type": "string"
+    },
+    {
+      "start": 15566,
+      "end": 15572,
+      "value": "考前练习",
+      "type": "string"
+    },
+    {
+      "start": 15587,
+      "end": 15602,
+      "value": "部分分式与综合选法考前练习",
+      "type": "string"
+    },
+    {
+      "start": 15897,
+      "end": 15904,
+      "value": "期末后半程",
+      "type": "string"
+    },
+    {
+      "start": 15918,
+      "end": 15924,
+      "value": "考前练习",
+      "type": "string"
+    },
+    {
+      "start": 15939,
+      "end": 15950,
+      "value": "弧长与质心考前练习",
+      "type": "string"
+    },
+    {
+      "start": 16226,
+      "end": 16233,
+      "value": "期末后半程",
+      "type": "string"
+    },
+    {
+      "start": 16247,
+      "end": 16253,
+      "value": "考前练习",
+      "type": "string"
+    },
+    {
+      "start": 16268,
+      "end": 16278,
+      "value": "微分方程考前练习",
+      "type": "string"
+    },
+    {
+      "start": 16551,
+      "end": 16557,
+      "value": "积分基础",
+      "type": "string"
+    },
+    {
+      "start": 16571,
+      "end": 16577,
+      "value": "配套练习",
+      "type": "string"
+    },
+    {
+      "start": 16592,
+      "end": 16600,
+      "value": "基本积分练习",
+      "type": "string"
+    },
+    {
+      "start": 16880,
+      "end": 16884,
+      "value": "答案",
+      "type": "string"
+    },
+    {
+      "start": 17012,
+      "end": 17018,
+      "value": "积分基础",
+      "type": "string"
+    },
+    {
+      "start": 17032,
+      "end": 17038,
+      "value": "配套练习",
+      "type": "string"
+    },
+    {
+      "start": 17053,
+      "end": 17062,
+      "value": "换元法挑战测验",
+      "type": "string"
+    },
+    {
+      "start": 17334,
+      "end": 17338,
+      "value": "答案",
+      "type": "string"
+    },
+    {
+      "start": 17472,
+      "end": 17478,
+      "value": "积分应用",
+      "type": "string"
+    },
+    {
+      "start": 17492,
+      "end": 17498,
+      "value": "配套练习",
+      "type": "string"
+    },
+    {
+      "start": 17513,
+      "end": 17530,
+      "value": "选择 dx 或 dy 专项练习",
+      "type": "string"
+    },
+    {
+      "start": 17794,
+      "end": 17798,
+      "value": "答案",
+      "type": "string"
+    },
+    {
+      "start": 17930,
+      "end": 17936,
+      "value": "积分应用",
+      "type": "string"
+    },
+    {
+      "start": 17950,
+      "end": 17956,
+      "value": "配套练习",
+      "type": "string"
+    },
+    {
+      "start": 17971,
+      "end": 17979,
+      "value": "做功应用练习",
+      "type": "string"
+    },
+    {
+      "start": 18245,
+      "end": 18249,
+      "value": "答案",
+      "type": "string"
+    },
+    {
+      "start": 18380,
+      "end": 18386,
+      "value": "积分应用",
+      "type": "string"
+    },
+    {
+      "start": 18400,
+      "end": 18406,
+      "value": "配套练习",
+      "type": "string"
+    },
+    {
+      "start": 18421,
+      "end": 18430,
+      "value": "历史考试做功题",
+      "type": "string"
+    },
+    {
+      "start": 18706,
+      "end": 18710,
+      "value": "答案",
+      "type": "string"
+    },
+    {
+      "start": 18851,
+      "end": 18857,
+      "value": "积分应用",
+      "type": "string"
+    },
+    {
+      "start": 18871,
+      "end": 18877,
+      "value": "配套练习",
+      "type": "string"
+    },
+    {
+      "start": 18892,
+      "end": 18899,
+      "value": "做功挑战题",
+      "type": "string"
+    },
+    {
+      "start": 19177,
+      "end": 19181,
+      "value": "答案",
+      "type": "string"
+    },
+    {
+      "start": 19310,
+      "end": 19316,
+      "value": "积分技巧",
+      "type": "string"
+    },
+    {
+      "start": 19330,
+      "end": 19336,
+      "value": "配套练习",
+      "type": "string"
+    },
+    {
+      "start": 19351,
+      "end": 19362,
+      "value": "分部积分进阶与挑战",
+      "type": "string"
+    },
+    {
+      "start": 19649,
+      "end": 19658,
+      "value": "前 7 题答案",
+      "type": "string"
+    },
+    {
+      "start": 19808,
+      "end": 19818,
+      "value": "5 道挑战题答案",
+      "type": "string"
+    },
+    {
+      "start": 19953,
+      "end": 19959,
+      "value": "积分技巧",
+      "type": "string"
+    },
+    {
+      "start": 19973,
+      "end": 19979,
+      "value": "配套练习",
+      "type": "string"
+    },
+    {
+      "start": 19994,
+      "end": 20010,
+      "value": "历史期中 2：30 道积分题",
+      "type": "string"
+    },
+    {
+      "start": 20307,
+      "end": 20311,
+      "value": "答案",
+      "type": "string"
+    },
+    {
+      "start": 20461,
+      "end": 20467,
+      "value": "积分技巧",
+      "type": "string"
+    },
+    {
+      "start": 20481,
+      "end": 20487,
+      "value": "配套练习",
+      "type": "string"
+    },
+    {
+      "start": 20502,
+      "end": 20514,
+      "value": "11 道综合积分练习",
+      "type": "string"
+    },
+    {
+      "start": 20792,
+      "end": 20796,
+      "value": "答案",
+      "type": "string"
+    },
+    {
+      "start": 20931,
+      "end": 20937,
+      "value": "积分技巧",
+      "type": "string"
+    },
+    {
+      "start": 20951,
+      "end": 20957,
+      "value": "配套练习",
+      "type": "string"
+    },
+    {
+      "start": 20972,
+      "end": 20984,
+      "value": "12 道综合积分练习",
+      "type": "string"
+    },
+    {
+      "start": 21271,
+      "end": 21275,
+      "value": "答案",
+      "type": "string"
+    }
+  ],
+  "math125-materials.js": [
+    {
+      "start": 1163,
+      "end": 1174,
+      "value": " 组精选资料 · ",
+      "type": "string"
+    },
+    {
+      "start": 1220,
+      "end": 1231,
+      "value": " 份 PDF · ",
+      "type": "string"
+    },
+    {
+      "start": 1246,
+      "end": 1252,
+      "value": " 个分类",
+      "type": "string"
+    },
+    {
+      "start": 1995,
+      "end": 2000,
+      "value": "显示 ",
+      "type": "string"
+    },
+    {
+      "start": 2032,
+      "end": 2038,
+      "value": " 组资料",
+      "type": "string"
+    },
+    {
+      "start": 2136,
+      "end": 2158,
+      "value": "没有匹配的资料，请调整搜索词或重置筛选。",
+      "type": "string"
+    },
+    {
+      "start": 2856,
+      "end": 2871,
+      "value": " 页 · 英文原版 PDF",
+      "type": "string"
+    },
+    {
+      "start": 3000,
+      "end": 3008,
+      "value": "题目 PDF",
+      "type": "string"
+    },
+    {
+      "start": 3009,
+      "end": 3017,
+      "value": "打开 PDF",
       "type": "string"
     }
   ],

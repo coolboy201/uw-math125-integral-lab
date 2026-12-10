@@ -101,6 +101,7 @@ function renderSidebar() {
     "<nav class=\"drawer-topics\" aria-label=\"Choose an integration topic\">" + topicListHTML() + '</nav>' +
     "<div class=\"drawer-label\">Course resources</div>" +
     "<a class=\"resource-link\" href=\"stewart-review.html\">Review notes<span>Notes and review PDFs</span></a>" +
+    "<a class=\"resource-link\" href=\"math125-materials.html\">Official materials<span>Notes, test preparation and solutions</span></a>" +
     "<a class=\"resource-link\" href=\"chapters.html\">Chapter exercises<span>Practice by Stewart chapter</span></a>" +
     "<div class=\"drawer-foot\"><button id=\"drawer-about\" class=\"text-button\" type=\"button\">Question bank description and official information ↗</button>" +
     '<button id="drawer-export" class="secondary" type="button">'+StudyTools.t("Export progress (JSON)",'Export progress (JSON)')+'</button><button id="drawer-import" class="secondary" type="button">'+StudyTools.t("Import progress",'Import progress')+'</button><small>'+StudyTools.t("Records stay in this browser; back up regularly.",'Records stay in this browser; back up regularly.')+'</small></div>';
